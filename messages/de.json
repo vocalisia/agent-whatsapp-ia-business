@@ -534,7 +534,9 @@
           "title": "Cal.com-Integration",
           "description": "Intelligente Terminbuchung direkt in WhatsApp."
         }
-      ]
+      ],
+      "contentBodyTitle": "Den Einsatz im Unternehmen vorbereiten",
+      "contentBody": "Legen Sie zuerst fest, welche Kundenfragen der Agent beantworten soll und wann ein Mitarbeiter übernimmt. Stellen Sie dafür aktuelle Produktinformationen, Öffnungszeiten und freigegebene Antworten zusammen. Benennen Sie eine Person, die diese Inhalte pflegt.\n\nPrüfen Sie vor dem Start typische Anfragen, unklare Nachrichten und Fälle, in denen Informationen fehlen. Testen Sie auch die Übergabe an Ihr Team. Eine Terminbuchung oder Änderung im CRM sollte erst bestätigt werden, wenn das angebundene System sie tatsächlich übernommen hat.\n\nBesprechen Sie im Erstgespräch die benötigten Sprachen, vorhandenen Systeme und Zuständigkeiten. So lässt sich der konkrete Umfang der Einrichtung gemeinsam festlegen."
     },
     "common": {
       "auditGratuit": "Kostenloses Audit",

@@ -1,3 +1,5 @@
+import PortfolioMotionScript from "next/script";
+import "./portfolio-motion.css";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import dynamic from "next/dynamic";
@@ -5,6 +7,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { Onest, Outfit } from "next/font/google";
 import { routing } from "@/lib/i18n/routing";
+import { PUBLIC_AUTHOR_ID } from "@/lib/seo";
 import "../globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -157,7 +160,7 @@ export default async function LocaleLayout({
               "foundingDate": "2025-08-15",
               "founder": {
                 "@type": "Person",
-                "@id": "https://agentic-whatsup.com/#person-laurent-duplat",
+                "@id": PUBLIC_AUTHOR_ID,
                 "name": "Laurent Duplat",
               },
               "address": {
@@ -221,7 +224,7 @@ export default async function LocaleLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
-              "@id": "https://agentic-whatsup.com/#person-laurent-duplat",
+              "@id": PUBLIC_AUTHOR_ID,
               "name": "Laurent Duplat",
               "url": `https://agentic-whatsup.com/${locale}/auteur/laurent-duplat`,
               "jobTitle": "Fondateur & Directeur de la publication",
@@ -334,7 +337,8 @@ export default async function LocaleLayout({
           }}
         />
         <SpeedInsights />
-      </body>
+      <PortfolioMotionScript id="portfolio-motion" src="/portfolio-motion.js" strategy="afterInteractive" data-portfolio-site="agentic-whatsup.com" data-portfolio-kind="formulaire" />
+</body>
     </html>
   );
 }

@@ -1,12 +1,14 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { isRedirectedBlogSlug } from "./blog-redirects";
 
 // v2026-05-26
 const BLOG_DIR = path.join(process.cwd(), "content/blog");
 const LOCALE_DIRS = ["en", "de", "nl"];
 export const BLOG_LOCALES = ["fr", "en", "de", "nl"] as const;
 export type BlogLocale = (typeof BLOG_LOCALES)[number];
+const PUBLIC_PRICING_ARTICLE_SLUG = "combien-coute-agent-ia-whatsapp-2026";
 const BLOCKED_PRICING_SLUG_RE = /(cost|pricing|price|kosten|prix|tarif|combien|cout|coute|co[uû]t|aio|llm-seo)/i;
 
 export interface HowToStep {
@@ -64,7 +66,14 @@ function repairMojibake(value: string): string {
   );
 }
 
-function sanitizePublicArticleMarkdown(value: string): string {
+function sanitizePublicArticleMarkdown(value: string, slug: string): string {
+  if (slug === PUBLIC_PRICING_ARTICLE_SLUG) return value.replace(/[\uFEFF]/g, "");
+  // Public-copy substitutions must never rewrite Markdown URL destinations.
+  const hrefs: string[] = [];
+  value = value.replace(/(\[[^\]\n]*\]\()([^\s)]*)([^)\n]*\))/g, (_match, open: string, href: string, tail: string) => {
+    const slot = hrefs.push(href) - 1;
+    return `${open}__AGENTIC_HREF_SLOT_${slot}__${tail}`;
+  });
   const twilioPricingKeyword = "__TWILIO_WHATSAPP_PRICING_KEYWORD__";
   let clean = value
     .replace(/[\uFEFF]/g, "")
@@ -100,7 +109,7 @@ function sanitizePublicArticleMarkdown(value: string): string {
 
   clean = clean.replace(new RegExp(twilioPricingKeyword, "g"), "pricing");
 
-  return clean;
+  return clean.replace(/__AGENTIC_HREF_SLOT_(\d+)__/g, (match, slot: string) => hrefs[Number(slot)] ?? match);
 }
 
 function normalizeBlogLocale(locale?: string): BlogLocale {
@@ -127,7 +136,7 @@ function readPost(slug: string, locale?: string): { meta: PostMeta; content: str
 
   for (const filePath of candidates) {
     if (fs.existsSync(filePath)) {
-      const raw = sanitizePublicArticleMarkdown(repairMojibake(fs.readFileSync(filePath, "utf8")));
+      const raw = sanitizePublicArticleMarkdown(repairMojibake(fs.readFileSync(filePath, "utf8")), slug);
       const { data, content } = matter(raw);
       return { meta: { slug, ...data } as PostMeta, content };
     }
@@ -161,11 +170,15 @@ export function getPostBySlug(slug: string, locale?: string): { meta: PostMeta; 
 }
 
 export function isBlockedPricingSlug(slug: string): boolean {
-  return BLOCKED_PRICING_SLUG_RE.test(slug);
+  return slug !== PUBLIC_PRICING_ARTICLE_SLUG && BLOCKED_PRICING_SLUG_RE.test(slug);
 }
 
 export function hasLocalizedPost(slug: string, locale?: string): boolean {
-  return !isBlockedPricingSlug(slug) && fs.existsSync(getPostFilePath(slug, locale));
+  return (
+    !isBlockedPricingSlug(slug) &&
+    !(locale && isRedirectedBlogSlug(slug, locale)) &&
+    fs.existsSync(getPostFilePath(slug, locale))
+  );
 }
 
 export function getPostLocales(slug: string): BlogLocale[] {
@@ -180,7 +193,7 @@ export function getLocalizedSlugs(locale?: string): string[] {
     .readdirSync(dir)
     .filter((f) => f.endsWith(".mdx"))
     .map((f) => f.replace(/\.mdx$/, ""))
-    .filter((slug) => !isBlockedPricingSlug(slug));
+    .filter((slug) => !isBlockedPricingSlug(slug) && !isRedirectedBlogSlug(slug, blogLocale));
 }
 
 export function getAllSlugs(): string[] {

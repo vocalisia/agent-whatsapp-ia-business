@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PUBLIC_AUTHOR_ID } from "@/lib/seo";
 import { notFound, permanentRedirect } from "next/navigation";
 import {
   BLOG_LOCALES,
@@ -9,6 +10,7 @@ import {
   isBlockedPricingSlug,
 } from "@/lib/mdx";
 import { normalizeBlogMarkdownHref } from "@/lib/normalize-blog-href";
+import { isNoindexBlogPost, isPortfolioHref } from "@/lib/seo-prune";
 import {
   articleSeoLabels,
   getArticleClusterLinks,
@@ -17,6 +19,7 @@ import {
   toBlogLocale,
 } from "@/lib/blog-seo";
 import { MDXRemote } from "next-mdx-remote/rsc";
+import remarkGfm from "remark-gfm";
 import Link from "next/link";
 import type { MDXRemoteProps } from "next-mdx-remote/rsc";
 import { ArrowLeft, Clock, User } from "lucide-react";
@@ -31,7 +34,8 @@ export async function generateStaticParams() {
 }
 
 function getBlogLanguageAlternates(slug: string): Record<string, string> {
-  const postLocales = getPostLocales(slug);
+  // Only indexable locales belong in an hreflang cluster (noindex pages are pruned).
+  const postLocales = getPostLocales(slug).filter((locale) => !isNoindexBlogPost(slug, locale));
   const fallbackLocale = postLocales.includes("fr") ? "fr" : postLocales[0];
   return {
     ...Object.fromEntries(
@@ -79,6 +83,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
       title: meta.title,
       description: meta.description,
+      ...(isNoindexBlogPost(slug, locale) ? { robots: { index: false, follow: true } } : {}),
       alternates: {
         canonical: `https://agentic-whatsup.com/${locale}/blog/${slug}`,
         languages: getBlogLanguageAlternates(slug),
@@ -151,7 +156,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       const linkClass = "text-wa hover:underline";
       if (/^https?:\/\//i.test(out)) {
         return (
-          <a href={out} target="_blank" rel="noopener noreferrer" className={linkClass}>
+          <a
+            href={out}
+            target="_blank"
+            rel={isPortfolioHref(out) ? "nofollow noopener noreferrer" : "noopener noreferrer"}
+            className={linkClass}
+          >
             {children}
           </a>
         );
@@ -179,7 +189,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const authorJsonLd = authorName === "Laurent Duplat"
     ? {
         "@type": "Person",
-        "@id": "https://agentic-whatsup.com/fr/auteur/laurent-duplat",
+        "@id": PUBLIC_AUTHOR_ID,
         name: "Laurent Duplat",
         url: `https://agentic-whatsup.com/${locale}/auteur/laurent-duplat`,
         sameAs: ["https://www.linkedin.com/in/vocalisia/", "https://x.com/VocalisAi"],
@@ -347,7 +357,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       </h1>
 
       <div className="prose prose-invert max-w-none">
-        <MDXRemote source={post.content} components={mdxComponents} />
+        <MDXRemote source={post.content} components={mdxComponents} options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }} />
       </div>
 
       <div className="prose prose-invert max-w-none mt-12">

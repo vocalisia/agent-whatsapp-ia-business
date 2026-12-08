@@ -8,4 +8,4 @@ export function getResend(): Resend {
   return new Resend(key);
 }
 
-export const TO_EMAIL = "contact@vocalis.pro";
+export const TO_EMAIL = process.env.CONTACT_EMAIL || "contact@vocalis.pro";

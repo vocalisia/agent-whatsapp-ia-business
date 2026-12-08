@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, Mail } from "lucide-react";
-import { buildAlternates } from "@/lib/seo";
+import { buildAlternates, PUBLIC_AUTHOR_ID } from "@/lib/seo";
 
 const PERSON_URL = "https://agentic-whatsup.com/fr/auteur/laurent-duplat";
 
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 const personJsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
-  "@id": `${PERSON_URL}#person`,
+  "@id": PUBLIC_AUTHOR_ID,
   name: "Laurent Duplat",
   alternateName: "L. Duplat",
   url: PERSON_URL,

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowLeft, CheckCircle, MessageCircle } from "lucide-react";
 import { SECTEURS, getSecteur, getSecteurTranslation } from "@/lib/secteurs";
 import { getSecteurRich } from "@/lib/secteurs-rich";
+import { isNoindexSecteur } from "@/lib/seo-prune";
 
 const backLabels: Record<string, string> = {
   fr: "← Tous les secteurs",
@@ -43,20 +44,27 @@ export async function generateMetadata({
   if (!t) return {};
 
   const canonicalUrl = `https://agentic-whatsup.com/${locale}/secteurs/${secteur}`;
+  // Only indexable locales belong in an hreflang cluster (thin variants are noindex).
+  const indexableLocales = ["fr", "en", "de", "nl"].filter((l) => !isNoindexSecteur(secteur, l));
   const ogLocale = locale === "de" ? "de_DE" : locale === "nl" ? "nl_NL" : locale === "en" ? "en_US" : "fr_FR";
   return {
     title: t.metaTitle,
     description: t.metaDescription,
     keywords: `agent IA WhatsApp ${t.name}, automatisation WhatsApp ${t.name}, chatbot WhatsApp ${t.name}, agentic whatsup`,
-    robots: { index: true, follow: true },
+    robots: { index: !isNoindexSecteur(secteur, locale), follow: true },
     alternates: {
       canonical: canonicalUrl,
       languages: {
-        fr: `https://agentic-whatsup.com/fr/secteurs/${secteur}`,
-        en: `https://agentic-whatsup.com/en/secteurs/${secteur}`,
-        de: `https://agentic-whatsup.com/de/secteurs/${secteur}`,
-        nl: `https://agentic-whatsup.com/nl/secteurs/${secteur}`,
-        "x-default": `https://agentic-whatsup.com/fr/secteurs/${secteur}`,
+        ...Object.fromEntries(
+          indexableLocales.map((l) => [l, `https://agentic-whatsup.com/${l}/secteurs/${secteur}`])
+        ),
+        ...(indexableLocales.length > 0
+          ? {
+              "x-default": `https://agentic-whatsup.com/${
+                indexableLocales.includes("fr") ? "fr" : indexableLocales[0]
+              }/secteurs/${secteur}`,
+            }
+          : {}),
       },
     },
     openGraph: {

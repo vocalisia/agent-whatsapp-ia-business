@@ -86,11 +86,11 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
   };
 
   return (
-    <div className="min-h-screen">
+    <div className="w64-contact min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(contactPageJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       {/* Hero */}
-      <div className="relative overflow-hidden border-b border-surface-2">
+      <div className="w64-intro relative overflow-hidden border-b border-surface-2">
         <div className="absolute inset-0 bg-gradient-to-br from-wa/5 via-bg to-bg" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 text-center">
           <div className="inline-flex items-center gap-2 bg-wa/10 border border-wa/20 rounded-full px-4 py-1.5 text-wa text-sm font-medium mb-5">
@@ -107,16 +107,27 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
       </div>
 
       {/* Main grid */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-16">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12 items-start">
+      <div className="w64-content max-w-7xl mx-auto px-4 sm:px-6 py-10 sm:py-16">
+        <div className="w64-grid grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12 items-start">
+
+          {/* Right — iClosed widget */}
+          <div id="w64-calendar" className="w64-calendar lg:col-span-2">
+            <div className="rounded-2xl overflow-hidden border border-wa/20 shadow-[0_0_40px_rgba(37,211,102,0.08)]">
+              <div className="bg-surface px-5 py-3 border-b border-surface-2 flex items-center gap-3">
+                <div className="w-2 h-2 bg-wa rounded-full animate-pulse" />
+                <span className="text-sm font-medium text-white">{t("calTitle")}</span>
+                <span className="ml-auto text-xs text-slate-500">{t("calPowered")}</span>
+              </div>
+              <CalEmbed />
+            </div>
+          </div>
+
 
           {/* Left — context */}
-          <div className="lg:col-span-1 space-y-8">
+          <div className="w64-context lg:col-span-1 space-y-8">
             {/* What happens */}
-            <div>
-              <h2 className="text-xl font-bold text-white mb-4" style={{ fontFamily: "Onest, sans-serif" }}>
-                {t("whatTitle")}
-              </h2>
+            <details className="w64-details">
+              <summary>{t("whatTitle")}</summary>
               <ul className="space-y-3">
                 {bullets.map((b) => (
                   <li key={b} className="flex items-start gap-3 text-sm text-slate-300">
@@ -125,7 +136,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
                   </li>
                 ))}
               </ul>
-            </div>
+            </details>
 
             {/* Guarantees */}
             <div className="grid grid-cols-3 gap-3">
@@ -177,17 +188,6 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
             </div>
           </div>
 
-          {/* Right — iClosed widget */}
-          <div className="lg:col-span-2">
-            <div className="rounded-2xl overflow-hidden border border-wa/20 shadow-[0_0_40px_rgba(37,211,102,0.08)]">
-              <div className="bg-surface px-5 py-3 border-b border-surface-2 flex items-center gap-3">
-                <div className="w-2 h-2 bg-wa rounded-full animate-pulse" />
-                <span className="text-sm font-medium text-white">{t("calTitle")}</span>
-                <span className="ml-auto text-xs text-slate-500">{t("calPowered")}</span>
-              </div>
-              <CalEmbed />
-            </div>
-          </div>
 
         </div>
       </div>

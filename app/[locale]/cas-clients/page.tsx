@@ -496,12 +496,6 @@ export default async function CasClientsPage({ params }: { params: Promise<{ loc
         "author": { "@type": "Organization", "@id": "https://agentic-whatsup.com/#organization", "name": "AgenticWhatsup" },
         "publisher": { "@type": "Organization", "@id": "https://agentic-whatsup.com/#organization", "name": "AgenticWhatsup" },
         "mainEntityOfPage": { "@type": "WebPage", "@id": pageUrl },
-        "review": {
-          "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5 },
-          "author": { "@type": "Person", "name": cas.author },
-          "reviewBody": cas.quote,
-        },
       },
     })),
   };

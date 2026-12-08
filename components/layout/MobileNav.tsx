@@ -47,6 +47,8 @@ const offerEntries: OfferEntry[] = [
   },
 ];
 
+const pricingLabel: Record<Locale,string> = { fr: "Tarifs", en: "Pricing", de: "Preise", nl: "Prijzen" };
+
 const LABELS = {
   offersSection: { fr: "Offres spéciales", en: "Special offers", de: "Spezielle Angebote", nl: "Speciale aanbiedingen" },
   testAgent: { fr: "Tester l'Agent IA", en: "Try the AI Agent", de: "KI-Agent testen", nl: "Probeer AI-agent" },
@@ -128,6 +130,7 @@ export default function MobileNav() {
           <nav className="flex-1 overflow-y-auto overscroll-contain px-5 pt-4 pb-8">
             {/* Primary CTAs top */}
             <div className="flex flex-col gap-2.5 mb-5">
+              <Link href={`/${locale}/tarifs`} onClick={close} aria-current={isActive(`/${locale}/tarifs`) ? "page" : undefined} className="w65-price-menu">{getLocalized(pricingLabel,locale)}</Link>
               <Link
                 href={`/${locale}/demo`}
                 onClick={close}

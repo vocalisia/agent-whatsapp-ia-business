@@ -120,19 +120,20 @@ export async function POST(req: NextRequest) {
 
   try {
     const resend = getResend();
-    await resend.emails.send({
-      from: "AgenticWhatsup <onboarding@resend.dev>",
+    const confirmation = await resend.emails.send({
+      from: process.env.CONTACT_FROM_EMAIL || "AgenticWhatsup <onboarding@resend.dev>",
       to: clientEmail,
       subject: `✅ Session confirmée — regardez cette vidéo avant notre appel`,
       html,
     });
-    await resend.emails.send({
-      from: "AgenticWhatsup <onboarding@resend.dev>",
-      to: "contact@vocalis.pro",
+    const notification = await resend.emails.send({
+      from: process.env.CONTACT_FROM_EMAIL || "AgenticWhatsup <onboarding@resend.dev>",
+      to: process.env.CONTACT_EMAIL || "contact@vocalis.pro",
       replyTo: clientEmail,
       subject: `Nouvelle session AgenticWhatsup — ${clientName}`,
       html: `<h2>Nouvelle session réservée</h2><p><strong>Nom :</strong> ${clientName}</p><p><strong>Email :</strong> ${clientEmail}</p><p><strong>Date :</strong> ${formattedDate}</p>`,
     });
+    if (confirmation.error || !confirmation.data?.id || notification.error || !notification.data?.id) throw new Error("Email delivery failed");
     return NextResponse.json({ success: true });
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : "Unknown error";

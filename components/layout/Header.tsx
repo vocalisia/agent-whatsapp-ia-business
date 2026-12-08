@@ -5,6 +5,8 @@ import { MessageCircle, ChevronDown, Bot, UserCheck, Megaphone, Settings, Calend
 import { useTranslations, useLocale } from "next-intl";
 import MobileNav from "./MobileNav";
 
+const pricingLabel: Record<string,string> = { fr: "Tarifs", en: "Pricing", de: "Preise", nl: "Prijzen" };
+
 const serviceIcons: Record<string, React.ReactNode> = {
   "agent-ia-whatsapp": <Bot size={15} />,
   "qualification-leads": <UserCheck size={15} />,
@@ -94,7 +96,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-bg/95 backdrop-blur-md border-b border-surface">
+    <header className="w64-header fixed top-0 left-0 right-0 z-50 bg-bg/95 backdrop-blur-md border-b border-surface">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
         <div className="flex items-center gap-3">
           <Link href={`/${locale}`} className="flex items-center gap-2 font-bold text-lg sm:text-xl py-2 -my-2">
@@ -106,7 +108,7 @@ export default function Header() {
           <a
             href="https://vocalis.pro"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="nofollow noopener noreferrer"
             className="hidden sm:flex items-center gap-1.5 bg-surface border border-surface-2 hover:border-wa/40 rounded-full px-2.5 py-1 transition-colors group"
           >
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -118,7 +120,7 @@ export default function Header() {
             </span>
           </a>
         </div>
-        <nav className="hidden md:flex items-center gap-6">
+        <nav className="w64-desktop-nav hidden md:flex items-center gap-6">
           {/* Services dropdown */}
           <div ref={dropdownRef} className="relative">
             <button
@@ -160,6 +162,7 @@ export default function Header() {
               </div>
             )}
           </div>
+          <Link href={`/${locale}/tarifs`} className="w65-price-desktop">{pricingLabel[locale] || pricingLabel.fr}</Link>
           {links.map((l) => (
             <Link
               key={l.href}
@@ -170,7 +173,7 @@ export default function Header() {
             </Link>
           ))}
         </nav>
-        <div className="hidden md:flex items-center gap-3">
+        <div className="w64-desktop-actions hidden md:flex items-center gap-3">
           {/* Language switcher — SVG flags for cross-platform rendering */}
           <div className="flex items-center gap-0.5 bg-surface border border-surface-2 rounded-lg p-0.5">
             {([
@@ -239,8 +242,9 @@ export default function Header() {
             {t("audit")}
           </Link>
         </div>
+        <Link href={`/${locale}/tarifs`} className="w65-price-mobile">{pricingLabel[locale] || pricingLabel.fr}</Link>
         {/* Mobile language flags — visible directly in header bar */}
-        <div className="flex md:hidden items-center gap-1 mr-1">
+        <div className="w64-header-languages flex md:hidden items-center gap-1 mr-1">
           {([
             { code: "fr" as const },
             { code: "en" as const },
@@ -250,6 +254,7 @@ export default function Header() {
             <Link
               key={l.code}
               href={`/${l.code}`}
+              aria-label={({fr:"Français",en:"English",de:"Deutsch",nl:"Nederlands"})[l.code]}
               className={`p-1 rounded transition-opacity ${locale === l.code ? "opacity-100 ring-1 ring-wa/60 rounded" : "opacity-40 hover:opacity-80"}`}
             >
               <svg width="22" height="15" viewBox="0 0 18 12" className="rounded-[2px]">

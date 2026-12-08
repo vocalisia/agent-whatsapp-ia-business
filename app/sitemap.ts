@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { BLOG_LOCALES, getAllPosts, getPostLocales } from "@/lib/mdx";
+import { isNoindexBlogPost, isNoindexSecteur } from "@/lib/seo-prune";
 
 const BASE_URL = "https://agentic-whatsup.com";
 const locales = BLOG_LOCALES;
@@ -17,6 +18,7 @@ const STATIC_DATES: Record<string, string> = {
   "/cas-clients":                          "2026-06-03",
   "/secteurs":                             "2026-06-03",
   "/agent-commercial-whatsapp":            "2026-06-03",
+  "/tarifs":                              "2026-09-28",
   "/services/agent-sur-mesure":            "2026-06-03",
   "/services/automatisation":              "2026-06-03",
   "/services/marketing-hub":               "2026-06-03",
@@ -149,6 +151,7 @@ const pages = [
   { path: "/cas-clients", changeFrequency: "monthly" as const, priority: 0.85 },
   { path: "/secteurs", changeFrequency: "monthly" as const, priority: 0.8 },
   { path: "/agent-commercial-whatsapp", changeFrequency: "monthly" as const, priority: 0.9 },
+  { path: "/tarifs", changeFrequency: "monthly" as const, priority: 0.9 },
   { path: "/services/agent-sur-mesure", changeFrequency: "monthly" as const, priority: 0.85 },
   { path: "/services/automatisation", changeFrequency: "monthly" as const, priority: 0.8 },
   { path: "/services/marketing-hub", changeFrequency: "monthly" as const, priority: 0.8 },
@@ -187,7 +190,8 @@ function buildAlternates(path: string): Record<string, string> {
 }
 
 function buildBlogAlternates(slug: string): Record<string, string> {
-  const postLocales = getPostLocales(slug);
+  // Only indexable locales belong in an hreflang cluster (noindex pages are pruned).
+  const postLocales = getPostLocales(slug).filter((locale) => !isNoindexBlogPost(slug, locale));
   const fallbackLocale = postLocales.includes("fr") ? "fr" : postLocales[0];
   return {
     ...Object.fromEntries(
@@ -219,6 +223,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog posts - lastModified follows the editorial update date when available.
   for (const locale of locales) {
     for (const post of getAllPosts(locale)) {
+      if (isNoindexBlogPost(post.slug, locale)) continue;
       const lastModified = post.dateModified ?? post.date ?? "2026-01-01";
       entries.push({
         url: `${BASE_URL}/${locale}/blog/${post.slug}`,
@@ -235,14 +240,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Secteur pages - one entry per secteur, all locales as alternates
   for (const secteur of secteurSlugs) {
     const lastModified = SECTEUR_DATES[secteur] ?? "2025-10-01";
-    for (const locale of locales) {
+    const indexableLocales = locales.filter((locale) => !isNoindexSecteur(secteur, locale));
+    const secteurAlternates = {
+      ...Object.fromEntries(
+        indexableLocales.map((locale) => [locale, `${BASE_URL}/${locale}/secteurs/${secteur}`])
+      ),
+      ...(indexableLocales.length > 0
+        ? {
+            "x-default": `${BASE_URL}/${
+              indexableLocales.includes("fr") ? "fr" : indexableLocales[0]
+            }/secteurs/${secteur}`,
+          }
+        : {}),
+    };
+    for (const locale of indexableLocales) {
       entries.push({
         url: `${BASE_URL}/${locale}/secteurs/${secteur}`,
         lastModified,
         changeFrequency: "monthly",
         priority: 0.75,
         alternates: {
-          languages: buildAlternates(`/secteurs/${secteur}`),
+          languages: secteurAlternates,
         },
       });
     }

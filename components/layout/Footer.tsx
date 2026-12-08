@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { MessageCircle } from "lucide-react";
 import { useTranslations, useLocale } from "next-intl";
 
@@ -9,6 +10,7 @@ const casClientsLabel: Record<string, string> = { fr: "Cas clients", en: "Case s
 const securiteLabel: Record<string, string> = { fr: "Sécurité & RGPD", en: "Security & GDPR", de: "Sicherheit & DSGVO", nl: "Beveiliging & AVG" };
 const agentSurMesureLabel: Record<string, string> = { fr: "Agent sur-mesure", en: "Custom agent", de: "Maßgeschneiderter Agent", nl: "Maatwerk agent" };
 const agentCommercialLabel: Record<string, string> = { fr: "Agent commercial", en: "Sales agent", de: "Vertriebsagent", nl: "Sales agent" };
+const pricingLabel: Record<string, string> = { fr: "Tarifs", en: "Pricing", de: "Preise", nl: "Prijzen" };
 const automatisationLabel: Record<string, string> = { fr: "Automatisation", en: "Automation", de: "Automatisierung", nl: "Automatisering" };
 const marketingHubLabel: Record<string, string> = { fr: "Marketing Hub", en: "Marketing Hub", de: "Marketing Hub", nl: "Marketing Hub" };
 const authorLabel: Record<string, string> = { fr: "Auteur Laurent Duplat", en: "Author Laurent Duplat", de: "Autor Laurent Duplat", nl: "Auteur Laurent Duplat" };
@@ -17,6 +19,7 @@ const roiLabel: Record<string, string> = { fr: "Calculateur ROI", en: "ROI Calcu
 export default function Footer() {
   const t = useTranslations("footer");
   const locale = useLocale();
+  const isPayment = /^\/(?:fr|en|de|nl)\/paiement(?:\/|$)/.test(usePathname() || "");
   const waNumber = process.env.NEXT_PUBLIC_WA_NUMBER || "41799394222";
   const calLink = process.env.NEXT_PUBLIC_CAL_LINK || `/${locale}/contact`;
 
@@ -97,6 +100,11 @@ export default function Footer() {
             <li>
               <Link href={`/${locale}/agent-commercial-whatsapp`} className="hover:text-wa transition-colors">
                 {agentCommercialLabel[locale] ?? "Agent commercial"}
+              </Link>
+            </li>
+            <li>
+              <Link href={"/" + locale + "/tarifs"} className="hover:text-wa transition-colors">
+                {pricingLabel[locale] ?? "Tarifs"}
               </Link>
             </li>
           </ul>
@@ -186,8 +194,9 @@ export default function Footer() {
       <div className="border-t border-surface-2 py-4 text-center text-sm text-slate-500">
         © {new Date().getFullYear()} {t("copyright")}
       </div>
-      {/* Sticky mobile CTA */}
-      <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-bg border-t border-surface flex">
+      {isPayment && <style>{'[data-whatsapp-floating="true"]{display:none!important}'}</style>}
+      {/* Keep the payment fields clear of fixed contact controls. */}
+      {!isPayment && <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-bg border-t border-surface flex">
         <a
           href={`https://wa.me/${waNumber}`}
           target="_blank"
@@ -205,7 +214,7 @@ export default function Footer() {
         >
           {t("mobileBook")}
         </a>
-      </div>
+      </div>}
     </footer>
   );
 }

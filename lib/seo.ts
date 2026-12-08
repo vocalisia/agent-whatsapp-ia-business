@@ -1,4 +1,5 @@
 const BASE_URL = "https://agentic-whatsup.com";
+export const PUBLIC_AUTHOR_ID = `${BASE_URL}/#person-laurent-duplat`;
 const LOCALES = ["fr", "en", "de", "nl"] as const;
 
 type Alternates = {
