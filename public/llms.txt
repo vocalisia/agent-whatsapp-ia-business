@@ -296,3 +296,8 @@ Non. Le positionnement est celui d'un agent IA conversationnel capable de compre
 ### Quelle suite proposer aprÃ¨s lecture ?
 
 La prochaine Ã©tape commerciale est l'audit gratuit 30 min sur /contact, avec cadrage du besoin, des contraintes et du potentiel d'automatisation.
+
+## Machine-readable versions for AI assistants
+
+- [llms-full.txt](https://agentic-whatsup.com/llms-full.txt): every public page with a short summary and a link to its Markdown version.
+- [Markdown mirror](https://agentic-whatsup.com/md/fr.md): any public page is available as plain Markdown at `https://agentic-whatsup.com/md/<page-path>.md` (home page: `/md/fr.md`).
