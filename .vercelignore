@@ -7,6 +7,3 @@ coverage
 .env.local
 .env.*.local
 .git
-
-# sync 2026-12-07: in git but not live (kept out of uploads so a repo deploy matches production)
-/.gitignore
