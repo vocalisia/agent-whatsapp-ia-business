@@ -5,6 +5,7 @@ import { MessageCircle } from "lucide-react";
 import { useTranslations, useLocale } from "next-intl";
 
 const contactLabel: Record<string, string> = { fr: "Contact", en: "Contact", de: "Kontakt", nl: "Contact" };
+const charteLabel: Record<string, string> = { fr: "Charte éditoriale", en: "Editorial policy", de: "Redaktionelle Richtlinie", nl: "Redactioneel beleid" };
 const integrationsLabel: Record<string, string> = { fr: "Intégrations", en: "Integrations", de: "Integrationen", nl: "Integraties" };
 const casClientsLabel: Record<string, string> = { fr: "Cas clients", en: "Case studies", de: "Referenzen", nl: "Klantcases" };
 const securiteLabel: Record<string, string> = { fr: "Sécurité & RGPD", en: "Security & GDPR", de: "Sicherheit & DSGVO", nl: "Beveiliging & AVG" };
@@ -181,6 +182,11 @@ export default function Footer() {
             <li>
               <Link href={`/${locale}/cookies`} className="hover:text-wa transition-colors">
                 {locale === "nl" ? "Cookiebeleid" : locale === "de" ? "Cookie-Richtlinie" : locale === "en" ? "Cookie Policy" : "Cookies"}
+              </Link>
+            </li>
+            <li>
+              <Link href={`/${locale}/charte-editoriale`} className="hover:text-wa transition-colors">
+                {charteLabel[locale] ?? charteLabel.fr}
               </Link>
             </li>
             <li>

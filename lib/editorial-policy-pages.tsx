@@ -133,6 +133,15 @@ const POLICY_COPY: Record<EditorialPolicySlug, Record<Locale, Omit<PolicyCopy, "
   },
 };
 
+const POLICY_SLUGS: EditorialPolicySlug[] = ["charte-editoriale", "ethique", "corrections", "diversite"];
+
+const RELATED_LABEL: Record<Locale, string> = {
+  fr: "Nos autres engagements éditoriaux",
+  en: "Our other editorial commitments",
+  de: "Unsere weiteren redaktionellen Grundsätze",
+  nl: "Onze andere redactionele afspraken",
+};
+
 function normalizeLocale(locale: string): Locale {
   return LOCALES.includes(locale as Locale) ? (locale as Locale) : "fr";
 }
@@ -222,6 +231,20 @@ export function EditorialPolicyPage({ locale, policy }: { locale: string; policy
           </section>
         ))}
       </div>
+      <nav className="mt-12 border-t border-surface-2 pt-8" aria-label={RELATED_LABEL[currentLocale]}>
+        <h2 className="text-xl font-bold text-white mb-3" style={{ fontFamily: "Onest, sans-serif" }}>
+          {RELATED_LABEL[currentLocale]}
+        </h2>
+        <ul className="space-y-2 text-slate-300">
+          {POLICY_SLUGS.filter((slug) => slug !== policy).map((slug) => (
+            <li key={slug}>
+              <Link href={`/${currentLocale}/${slug}`} className="hover:text-wa transition-colors">
+                {POLICY_COPY[slug][currentLocale].title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
       <div className="mt-12 border-t border-surface-2 pt-8">
         <Link href={contactHref} className="inline-flex items-center justify-center rounded-xl bg-wa px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-wa/90">
           {copy.contactLabel}
