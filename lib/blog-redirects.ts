@@ -48,6 +48,18 @@ export const BLOG_SLUG_REDIRECTS: readonly BlogRedirect[] = [
   { locale: "de", from: "automate-whatsapp-replies-no-code", toLocale: "de", to: "whatsapp-antworten-automatisieren-ohne-code" },
   { locale: "nl", from: "automate-whatsapp-replies-no-code", toLocale: "nl", to: "whatsapp-antwoorden-automatiseren-zonder-code" },
   { locale: "fr", from: "automate-whatsapp-replies-no-code", toLocale: "fr", to: "automatiser-reponses-whatsapp-sans-code" }, // EN slug published under /fr, 404 with impressions
+  // --- 2026-12-10: crawled but not indexed, merged into the strongest page
+  { locale: "fr", from: "agent-vocal-ia-crm-rdv", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "agent-vocal-ia-ecommerce-sav", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "agent-vocal-ia-immobilier-qualification", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "agent-vocal-pme-standard-virtuel", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "chatbot-vocal-ia-base-connaissance", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "solution-agent-vocal-ia-choisir", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "solution-agent-vocal-ia-integration", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "voice-agent-ia-definition-usages", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "voice-agent-ia-qualite-kpi", toLocale: "fr", to: "agent-vocal-ia-vocalis-whatsapp" }, // voice-agent template series, 90% identical text
+  { locale: "fr", from: "whatsapp-b2b-prospection-automatisation", toLocale: "fr", to: "agent-ia-whatsapp-b2b-prospection" }, // same intent, kept URL is indexed
+  { locale: "de", from: "beste-whatsapp-ki-agenten-vergleich-2026", toLocale: "de", to: "meilleurs-agents-ia-whatsapp-comparatif-2026" }, // same intent, kept URL is indexed
 ];
 
 const redirectedKeys = new Set(BLOG_SLUG_REDIRECTS.map((r) => `${r.locale}/${r.from}`));

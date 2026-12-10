@@ -87,6 +87,11 @@ export default async function CrmAutomationPage({ params }: { params: Promise<{ 
         <p className="text-slate-400 text-xl max-w-2xl mx-auto">
           {t("crm.subtitle")}
         </p>
+        {t.has("crm.answer") && (
+          <p className="text-slate-300 text-base max-w-2xl mx-auto mt-4">
+            {t("crm.answer")}
+          </p>
+        )}
         <div className="flex flex-col sm:flex-row gap-3 justify-center mt-8">
           <Link
             href={`/${locale}/contact`}

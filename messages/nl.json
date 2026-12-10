@@ -379,6 +379,7 @@
     "crm": {
       "title": "CRM-automatisering",
       "subtitle": "Uw WhatsApp-agent werkt uw CRM in realtime bij. Geen handmatige invoer meer — elk gesprek verrijkt uw database.",
+      "answer": "CRM-automatisering koppelt uw WhatsApp-agent via webhooks aan HubSpot, Salesforce of Notion: naam, behoefte en kwalificatie uit het gesprek worden automatisch een contact of deal, en uw salesteam wordt alleen gewaarschuwd bij gekwalificeerde aanvragen.",
       "howTitle": "Hoe het werkt",
       "integrationsTitle": "Beschikbare integraties",
       "includedTitle": "Wat is inbegrepen",
