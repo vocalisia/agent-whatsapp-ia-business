@@ -379,6 +379,7 @@
     "crm": {
       "title": "Automatisation CRM",
       "subtitle": "Votre agent WhatsApp met à jour votre CRM en temps réel. Fini la saisie manuelle — chaque conversation enrichit votre base.",
+      "answer": "L'automatisation CRM relie votre agent WhatsApp à HubSpot, Salesforce ou Notion par webhook : le nom, le besoin et la qualification issus de la conversation créent automatiquement un contact ou une affaire, et votre équipe commerciale n'est alertée que pour les demandes qualifiées.",
       "howTitle": "Comment ça fonctionne",
       "integrationsTitle": "Intégrations disponibles",
       "includedTitle": "Ce qui est inclus",
