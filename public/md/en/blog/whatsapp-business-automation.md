@@ -96,7 +96,7 @@ Key things to know:
 - **Meta Business verification**: 2-5 business days, free. Requires a dedicated business phone number, not already in use on the consumer WhatsApp app.
 - **Message templates**: any business-initiated message outside the 24-hour service window must use a pre-approved template. Plan for 24-48h Meta approval per template.
 - **24-hour service window**: once a customer messages you, you can reply freely for 24h. After that, templates only.
-- **Message-based pricing (Meta side)**: billed per delivered template message since July 2025, varying by country and category. Separate from your platform/AI agent cost.
+- **Message-based pricing (Meta side)**: billed under Meta’s current message rates, varying by country and category. Separate from your platform/AI agent cost.
 - **Quality tiers**: new senders start at 250 unique conversations/24h. High-quality senders auto-upgrade to 1K, 10K, 100K+ tiers.
 
 ## Real ROI benchmarks for WhatsApp Business automation

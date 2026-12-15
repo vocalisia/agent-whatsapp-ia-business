@@ -144,7 +144,7 @@ Practical knowledge:
 - **Meta Business verification**: 2-5 business days, free, requires a dedicated phone number not used on consumer WhatsApp
 - **Message templates**: any business-initiated message outside the 24-hour service window uses a pre-approved template; allow 24-48h Meta approval per template
 - **24-hour service window**: once a customer messages you, you can reply freely for 24 hours; after that, templates only
-- **Meta pricing**: billed per delivered template message since July 2025; the rate varies by region and message category
+- **Meta pricing**: billed under Meta’s current message rates, the rate varies by region and message category
 - **Quality tiers**: new senders start at 250 unique conversations/24h, scale automatically to 1K → 10K → 100K+ as quality improves
 
 [WhatsApp Cloud API vs AI agent: technical differences →](https://agentic-whatsup.com/en/blog/whatsapp-cloud-api-vs-ai-agent)
