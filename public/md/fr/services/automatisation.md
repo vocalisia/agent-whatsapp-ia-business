@@ -42,7 +42,7 @@ Ex: commande passée sur Shopify
 
 Filtrez selon le montant, la zone géographique, le statut client, le type de produit. Seuls les bons clients reçoivent le bon message.
 
-Ex: montant > estimation personnalisee ET première commande
+Ex: montant supérieur à votre seuil ET première commande
 
 03
 

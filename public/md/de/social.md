@@ -60,7 +60,7 @@ Wer sind die 340 KMU genau?
 
 Durchschnittlicher ROI über die 340?
 
-4,2× in Jahr 1. Median: 47Kvalue Zusatzumsatz. Top 10%: +180Kvalue. Transparente Daten im Audit.
+4,2× in Jahr 1. Transparente Daten im Audit.
 
 Ist meine Branche abgedeckt?
 

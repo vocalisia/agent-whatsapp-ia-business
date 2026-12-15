@@ -60,7 +60,7 @@ Wie zijn die 340 KMO's precies?
 
 Gemiddelde ROI over de 340?
 
-4,2× in jaar 1. Mediaan: estimation personnaliseeextra omzet. Top 10%: gain mesureTransparante data tijdens audit.
+4,2× in jaar 1. Transparante data tijdens audit.
 
 Is mijn sector gedekt?
 

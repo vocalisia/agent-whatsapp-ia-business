@@ -1,6 +1,6 @@
 # WhatsApp AI-agent ROI-calculator | Becijferde KMO-winst | AgenticWhatsup
 
-> Bereken precies hoeveel een WhatsApp AI-agent oplevert op uw business. Gemiddeld: estimation personnalisee Gratis audit + 90-dagen ROI-projectie.
+> Bereken precies hoeveel een WhatsApp AI-agent oplevert op uw business. Gratis audit + 90-dagen ROI-projectie.
 
 Source: https://agentic-whatsup.com/nl/roi
 
@@ -8,9 +8,9 @@ Source: https://agentic-whatsup.com/nl/roi
 
 Voor KMO's met ≥ 10 verloren leads/week
 
-# Recupereer estimation personnaliseedie uw team verliest op WhatsApp
+# Recupereer de omzetdie uw team verliest op WhatsApp
 
-Elk onbeantwoord bericht = estimation personnaliseeverloren omzet. Onze AI antwoordt 100%, 24/7, kwalificeert leads en vult uw agenda — terwijl uw concurrenten slapen.
+Elk onbeantwoord bericht is een verkoop die u kunt mislopen. Onze AI antwoordt 100%, 24/7, kwalificeert leads en vult uw agenda — terwijl uw concurrenten slapen.
 
 Mijn ROI berekenenROI becijferd in 30 min
 
@@ -20,7 +20,7 @@ Live in 14 dagen
 
 ## Becijfer wat u echt elke week verliest
 
-### estimation personnalisee bericht
+### Genegeerde berichten, gemiste verkopen
 
 Gemiddelde mand × conversieratio. Uw data bevestigt. We becijferen het op uw echte business.
 
@@ -34,9 +34,9 @@ Klanten sturen spraakberichten. Niemand luistert. Deals verloren in stilte.
 
 ## De simpele berekening die alles verandert
 
-### gain mesure× 12 berichten/dag
+### Beantwoorde berichten × gemiddelde mand
 
-Haalt genegeerde leads terug. estimation personnalisee = estimation personnalisee Conservatief.
+Haalt genegeerde leads terug. De winst wordt berekend met uw eigen cijfers.
 
 ### −23u/week teamlast
 
@@ -54,9 +54,9 @@ Audit van uw WhatsApp-flow, identificatie omzetlekken, 90-dagen projectie. Nul v
 
 ## Veelgestelde vragen
 
-estimation personnalisee — realistisch of marketing?
+Is de ROI-projectie realistisch of marketing?
 
-Conservatief. Basis: 50 berichten/dag × 47% genegeerd × estimation personnaliseemand. Onze klanten overschrijden vaak estimation personnaliseein jaar 1. Uw cijfer wordt live berekend op UW business.
+Ze vertrekt van uw cijfers: berichten per dag, aandeel zonder antwoord, gemiddelde mand en conversieratio. We maken de berekening samen met u, voor uw bedrijf.
 
 Hoe zit het met de prijs?
 
@@ -70,7 +70,7 @@ Hoelang tot cash?
 
 Eerste gekwalificeerde boekingen vanaf dag 14. Positieve ROI tussen dag 30 en 60. Real-time dashboard.
 
-## Elke dag = estimation personnalisee× genegeerde leads
+## Elke dag blijven leads zonder antwoord
 
 Live ROI-calculator op uw business in 30 min. Nul engagement. Enkel cijfers.
 

@@ -30,7 +30,7 @@ const SLIDES = [
       stats: [
         { value: "67%", label: "des clients n'achètent pas si la réponse dépasse 1h" },
         { value: "3×", label: "plus de ventes avec un suivi automatique immédiat" },
-        { value: "estimation personnalisee", label: "de coût humain une fois l'agent déployé" },
+        { value: "24/7", label: "des réponses, même hors des heures d'ouverture" },
       ],
     },
   },

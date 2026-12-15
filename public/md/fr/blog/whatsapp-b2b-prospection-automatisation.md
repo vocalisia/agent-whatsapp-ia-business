@@ -105,7 +105,7 @@ Avant l'agent IA, la prospection WhatsApp B2B était chronophage : chaque répon
 
 - Négociation et objections scope/scope
 
-- Deals > 50Kvalue ou cycles de vente > 90 jours
+- Deals à forte valeur ou cycles de vente > 90 jours
 
 - Situations sensibles (client mécontent, litige, escalade)
 

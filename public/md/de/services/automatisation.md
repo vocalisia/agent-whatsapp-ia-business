@@ -42,7 +42,7 @@ Z.B.: Bestellung auf Shopify aufgegeben
 
 Filtern nach Betrag, Region, Kundenstatus, Produkttyp. Nur die richtigen Kunden erhalten die richtige Nachricht.
 
-Z.B.: Betrag > estimation personnalisee UND Erstbestellung
+Z.B.: Betrag über Ihrem Schwellenwert UND Erstbestellung
 
 03
 

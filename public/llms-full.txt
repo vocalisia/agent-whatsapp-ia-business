@@ -493,10 +493,10 @@
 
 ## Roi
 
-- [Calculateur ROI Agent IA WhatsApp | Rentabilité chiffrée par PME | AgenticWhatsup](https://agentic-whatsup.com/fr/roi): Calculez précisément combien vous rapporte un agent IA WhatsApp sur votre business. Gains moyens : 47Kvalue/an. Audit gratuit + projection ROI 90 jours. ([md](https://agentic-whatsup.com/md/fr/roi.md))
-- [WhatsApp AI Agent ROI Calculator | Quantified SMB returns | AgenticWhatsup](https://agentic-whatsup.com/en/roi): Precisely calculate how much a WhatsApp AI agent can return on your business. Avg gains: estimation personnalisee Free audit + 90-day ROI projection. ([md](https://agentic-whatsup.com/md/en/roi.md))
-- [WhatsApp KI-Agent ROI-Rechner | Berechneter KMU-Gewinn | AgenticWhatsup](https://agentic-whatsup.com/de/roi): Berechnen Sie präzise, was ein WhatsApp-KI-Agent für Ihr Business bringt. Durchschnitt: estimation personnalisee Kostenloses Audit + 90-Tage-ROI-Prognose. ([md](https://agentic-whatsup.com/md/de/roi.md))
-- [WhatsApp AI-agent ROI-calculator | Becijferde KMO-winst | AgenticWhatsup](https://agentic-whatsup.com/nl/roi): Bereken precies hoeveel een WhatsApp AI-agent oplevert op uw business. Gemiddeld: estimation personnalisee Gratis audit + 90-dagen ROI-projectie. ([md](https://agentic-whatsup.com/md/nl/roi.md))
+- [Calculateur ROI Agent IA WhatsApp | Rentabilité chiffrée par PME | AgenticWhatsup](https://agentic-whatsup.com/fr/roi): Calculez précisément combien vous rapporte un agent IA WhatsApp sur votre business. Audit gratuit + projection ROI 90 jours. ([md](https://agentic-whatsup.com/md/fr/roi.md))
+- [WhatsApp AI Agent ROI Calculator | Quantified SMB returns | AgenticWhatsup](https://agentic-whatsup.com/en/roi): Precisely calculate how much a WhatsApp AI agent can return on your business. Free audit + 90-day ROI projection. ([md](https://agentic-whatsup.com/md/en/roi.md))
+- [WhatsApp KI-Agent ROI-Rechner | Berechneter KMU-Gewinn | AgenticWhatsup](https://agentic-whatsup.com/de/roi): Berechnen Sie präzise, was ein WhatsApp-KI-Agent für Ihr Business bringt. Kostenloses Audit + 90-Tage-ROI-Prognose. ([md](https://agentic-whatsup.com/md/de/roi.md))
+- [WhatsApp AI-agent ROI-calculator | Becijferde KMO-winst | AgenticWhatsup](https://agentic-whatsup.com/nl/roi): Bereken precies hoeveel een WhatsApp AI-agent oplevert op uw business. Gratis audit + 90-dagen ROI-projectie. ([md](https://agentic-whatsup.com/md/nl/roi.md))
 
 ## Urgent
 

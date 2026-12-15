@@ -1,6 +1,6 @@
 # WhatsApp KI-Agent ROI-Rechner | Berechneter KMU-Gewinn | AgenticWhatsup
 
-> Berechnen Sie präzise, was ein WhatsApp-KI-Agent für Ihr Business bringt. Durchschnitt: estimation personnalisee Kostenloses Audit + 90-Tage-ROI-Prognose.
+> Berechnen Sie präzise, was ein WhatsApp-KI-Agent für Ihr Business bringt. Kostenloses Audit + 90-Tage-ROI-Prognose.
 
 Source: https://agentic-whatsup.com/de/roi
 
@@ -8,9 +8,9 @@ Source: https://agentic-whatsup.com/de/roi
 
 Für KMU mit ≥ 10 verlorenen Leads/Woche
 
-# Holen Sie estimation personnalisee zurückdie Ihr Team auf WhatsApp verliert
+# Holen Sie den Umsatz zurück,die Ihr Team auf WhatsApp verliert
 
-Jede unbeantwortete Nachricht = estimation personnalisee verlorener Umsatz. Unsere KI antwortet zu 100%, 24/7, qualifiziert Leads und füllt Ihren Kalender — während Ihre Konkurrenten schlafen.
+Jede unbeantwortete Nachricht kann ein verlorener Verkauf sein. Unsere KI antwortet zu 100%, 24/7, qualifiziert Leads und füllt Ihren Kalender — während Ihre Konkurrenten schlafen.
 
 Meinen ROI berechnenROI in 30 Min. berechnet
 
@@ -20,7 +20,7 @@ Live in 14 Tagen
 
 ## Berechnen Sie, was Sie jede Woche wirklich verlieren
 
-### estimation personnalisee pro ignorierter Nachricht
+### Ignorierte Nachrichten, verlorene Verkäufe
 
 Durchschnittswarenkorb × Conversion-Rate. Ihre internen Daten bestätigen es. Wir berechnen es live auf Ihr Business.
 
@@ -34,9 +34,9 @@ Kunden senden Sprachnachrichten. Niemand hört zu. Deals lautlos verloren.
 
 ## Die einfache Rechnung, die alles ändert
 
-### gain mesure × 12 Nachrichten/Tag
+### Beantwortete Nachrichten × Warenkorb
 
-Holt Leads zurück, die Ihr Team ignoriert. estimation personnalisee = estimation personnalisee Konservativ.
+Holt Leads zurück, die Ihr Team ignoriert. Der Gewinn wird mit Ihren eigenen Zahlen berechnet.
 
 ### −23 Std./Woche Teamlast
 
@@ -54,9 +54,9 @@ Audit Ihres WhatsApp-Flows, Identifikation von Umsatzlöchern, 90-Tage-Prognose.
 
 ## Häufige Fragen
 
-Die estimation personnalisee — realistisch oder Marketing?
+Ist die ROI-Prognose realistisch oder Marketing?
 
-Konservativ. Basis: 50 Nachrichten/Tag × 47% ignoriert × estimation personnalisee Warenkorb. Unsere Kunden überschreiten oft 70Kvalue im 1. Jahr. Ihre Zahl wird live auf IHR Business berechnet.
+Sie beruht auf Ihren Zahlen: Nachrichten pro Tag, Anteil ohne Antwort, durchschnittlicher Warenkorb und Conversion-Rate. Wir rechnen gemeinsam mit Ihnen, für Ihr Unternehmen.
 
 Wie läuft es preislich ab?
 
@@ -70,7 +70,7 @@ Wie lange bis zum Cash?
 
 Erste qualifizierte Termine ab Tag 14. Positiver ROI zwischen Tag 30 und 60. Echtzeit-Dashboard.
 
-## Jeder Tag = estimation personnalisee × ignorierte Leads
+## Jeden Tag bleiben Leads ohne Antwort
 
 Live-ROI-Kalkulation auf Ihr Business in 30 Min. Null Verpflichtung. Nur Zahlen.
 

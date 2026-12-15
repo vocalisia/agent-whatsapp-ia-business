@@ -60,7 +60,7 @@ Who exactly are these 340 SMBs?
 
 Average ROI observed across the 340?
 
-4.2× in year 1 (total cost vs recovered revenue). Median: estimation personnaliseeadditional revenue. Top 10%: gain mesureTransparent data shared during audit.
+4.2× in year 1 (total cost vs recovered revenue). Transparent data shared during audit.
 
 Is my vertical covered?
 

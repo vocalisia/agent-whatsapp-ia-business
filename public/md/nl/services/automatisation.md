@@ -42,7 +42,7 @@ Bijv.: bestelling geplaatst op Shopify
 
 Filter op bedrag, regio, klantstatus, producttype. Alleen de juiste klanten ontvangen het juiste bericht.
 
-Bijv.: bedrag > estimation personnaliseeEN eerste bestelling
+Bijv.: bedrag boven uw drempel EN eerste bestelling
 
 03
 

@@ -42,7 +42,7 @@ E.g.: order placed on Shopify
 
 Filter by amount, region, customer status, product type. Only the right customers receive the right message.
 
-E.g.: amount > estimation personnaliseeAND first order
+E.g.: amount above your threshold AND first order
 
 03
 

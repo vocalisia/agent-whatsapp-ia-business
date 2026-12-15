@@ -60,7 +60,7 @@ De 10 à 250 salariés, tous secteurs B2B (immo, santé, SaaS, logistique, RH, f
 
 Quel ROI moyen observé sur ces 340 ?
 
-4.2× en année 1 (coût total vs revenus récupérés). Médiane : 47Kvalue de CA additionnel. Top 10% : +180Kvalue. Données transparentes partagées pendant l'audit.
+4.2× en année 1 (coût total vs revenus récupérés). Données transparentes partagées pendant l'audit.
 
 Mon secteur est-il déjà couvert ?
 

@@ -1,6 +1,6 @@
 # WhatsApp AI Agent ROI Calculator | Quantified SMB returns | AgenticWhatsup
 
-> Precisely calculate how much a WhatsApp AI agent can return on your business. Avg gains: estimation personnalisee Free audit + 90-day ROI projection.
+> Precisely calculate how much a WhatsApp AI agent can return on your business. Free audit + 90-day ROI projection.
 
 Source: https://agentic-whatsup.com/en/roi
 
@@ -8,9 +8,9 @@ Source: https://agentic-whatsup.com/en/roi
 
 For SMBs losing ≥ 10 leads/week
 
-# Recover estimation personnaliseeyour team is losing on WhatsApp
+# Recover the salesyour team is losing on WhatsApp
 
-Every unanswered message = estimation personnaliseein lost revenue. Our AI answers 100%, 24/7, qualifies leads and fills your calendar — while your competitors sleep.
+Every unanswered message is a sale you may be losing. Our AI answers 100%, 24/7, qualifies leads and fills your calendar — while your competitors sleep.
 
 Calculate my ROIROI quantified in 30 min
 
@@ -20,7 +20,7 @@ Live in 14 days
 
 ## Let's quantify what you actually lose each week
 
-### estimation personnalisee message
+### Ignored messages, lost sales
 
 Average basket × average conversion rate. Your internals will confirm. We calculate it on your actual business.
 
@@ -34,9 +34,9 @@ Customers send voice messages. No one listens. Deals lost in silence.
 
 ## The simple math that changes everything
 
-### gain mesure× 12 msg/day
+### Recovered messages × average basket
 
-Recovers leads your team ignores. estimation personnalisee recaptured = estimation personnalisee Conservative estimate.
+Recovers leads your team ignores. The gain is calculated with your own figures.
 
 ### −23h/week team load
 
@@ -54,9 +54,9 @@ Audit of your WhatsApp flow, revenue leak identification, 90-day projection. Zer
 
 ## Frequently asked questions
 
-estimation personnalisee — real or marketing hype?
+Is the ROI projection real or marketing hype?
 
-Conservative. Based on 50 msg/day × 47% ignored × estimation personnaliseeavg basket. Our clients often exceed estimation personnaliseein year one. Your number will be live-calculated on YOUR business.
+It starts from your own figures: messages received per day, share left unanswered, average basket and conversion rate. We run the calculation with you, on your business.
 
 What about pricing?
 
@@ -70,7 +70,7 @@ Time to see cash?
 
 First qualified bookings from day 14. Positive ROI between day 30 and 60 based on volume. Real-time dashboard tracks every euro.
 
-## Every day that passes = estimation personnalisee× ignored leads
+## Every day that passes, leads go unanswered
 
 Live ROI calculator on your business in 30 minutes. Zero commitment, zero pushy sales. Just numbers.
 

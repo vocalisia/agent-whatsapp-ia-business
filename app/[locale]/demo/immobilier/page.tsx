@@ -88,7 +88,7 @@ const suggestedPhrases = [
   "Combien vaut mon bien ?",
   "Quels biens sont disponibles ?",
   "Je veux planifier une visite",
-  "Simuler un crédit de estimation personnalisee",
+  "Simuler un crédit immobilier",
   "Quels documents pour acheter ?",
   "Quel est le DPE du bien ?",
   "Quels sont les frais de notaire ?",

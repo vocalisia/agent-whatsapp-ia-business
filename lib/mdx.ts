@@ -66,7 +66,15 @@ function repairMojibake(value: string): string {
   );
 }
 
-function sanitizePublicArticleMarkdown(value: string, slug: string): string {
+// Wording shown when an amount is hidden, in the language of the article.
+const HIDDEN_AMOUNT_COPY: Record<BlogLocale, string> = {
+  fr: "un montant à définir",
+  en: "an amount to be confirmed",
+  de: "ein individueller Betrag",
+  nl: "een nader te bepalen bedrag",
+};
+
+function sanitizePublicArticleMarkdown(value: string, slug: string, locale: BlogLocale): string {
   if (slug === PUBLIC_PRICING_ARTICLE_SLUG) return value.replace(/[\uFEFF]/g, "");
   // Public-copy substitutions must never rewrite Markdown URL destinations.
   const hrefs: string[] = [];
@@ -82,7 +90,8 @@ function sanitizePublicArticleMarkdown(value: string, slug: string): string {
     .replace(/[$€£]\s*[\d][\d\s.,]*(?:\s*(?:HT|TTC|\/\s?mois|par mois|per month|\/mo))?/gi, "cadrage sur audit")
     .replace(/[\d][\d\s.,]*\s*(?:€|EUR|CHF|USD|GBP|dollars?|euros?|francs suisses?|francs|£)(?:\s*(?:HT|TTC|\/\s?mois|par mois|per month|\/mo))?/gi, "cadrage sur audit")
     .replace(/\bestimation personnalis(?:ée|ee)\b/gi, "cadrage sur audit")
-    .replace(/\b(?:à partir de|a partir de|starts at|from|ab|vanaf)\s+cadrage sur audit/gi, "cadrage sur audit");
+    .replace(/\b(?:à partir de|a partir de|starts at|from|ab|vanaf)\s+cadrage sur audit/gi, "cadrage sur audit")
+    .replace(/cadrage sur audit/g, HIDDEN_AMOUNT_COPY[locale]);
 
   clean = clean
     .replace(/##\s+Combien ça coûte\s*\??/gi, "## Cadrer le budget sans mauvaise surprise")
@@ -93,10 +102,6 @@ function sanitizePublicArticleMarkdown(value: string, slug: string): string {
     .replace(/##\s+.*?\b(?:tarifs?|prix)\b.*$/gim, "## Cadrer le projet sans mauvaise surprise")
     .replace(/##\s+.*?\b(?:kosten|preise?)\b.*$/gim, "## Projektumfang sauber klären")
     .replace(/##\s+.*?\b(?:prijzen|prijs|tarieven)\b.*$/gim, "## Project helder kaderen")
-    .replace(/\b(?:pricing|price list|prices?|costs?)\b/gi, "scope")
-    .replace(/\b(?:tarifs?|tarifaire|tarification|prix)\b/gi, "cadrage")
-    .replace(/\b(?:preise?|kosten|kostet)\b/gi, "Umfang")
-    .replace(/\b(?:prijzen|prijs|tarieven|kosten)\b/gi, "scope")
     .replace(/\[Combien co[ûu]te[^\]]*\]\([^)]+\)/gi, "[Audit gratuit 30 min](/fr/contact)")
     .replace(/\[How much[^\]]*\]\([^)]+\)/gi, "[Book a personalized audit](/en/contact)")
     .replace(/\[Wie viel kostet[^\]]*\]\([^)]+\)/gi, "[Kostenloses Audit buchen](/de/contact)")
@@ -136,7 +141,8 @@ function readPost(slug: string, locale?: string): { meta: PostMeta; content: str
 
   for (const filePath of candidates) {
     if (fs.existsSync(filePath)) {
-      const raw = sanitizePublicArticleMarkdown(repairMojibake(fs.readFileSync(filePath, "utf8")), slug);
+      const fileLocale = normalizeBlogLocale(path.basename(path.dirname(filePath)));
+      const raw = sanitizePublicArticleMarkdown(repairMojibake(fs.readFileSync(filePath, "utf8")), slug, fileLocale);
       const { data, content } = matter(raw);
       return { meta: { slug, ...data } as PostMeta, content };
     }

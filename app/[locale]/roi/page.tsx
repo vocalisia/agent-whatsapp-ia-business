@@ -9,22 +9,22 @@ const META: Record<Locale, { title: string; description: string }> = {
   fr: {
     title: "Calculateur ROI Agent IA WhatsApp | Rentabilité chiffrée par PME",
     description:
-      "Calculez précisément combien vous rapporte un agent IA WhatsApp sur votre business. Gains moyens : 47Kvalue/an. Audit gratuit + projection ROI 90 jours.",
+      "Calculez précisément combien vous rapporte un agent IA WhatsApp sur votre business. Audit gratuit + projection ROI 90 jours.",
   },
   en: {
     title: "WhatsApp AI Agent ROI Calculator | Quantified SMB returns",
     description:
-      "Precisely calculate how much a WhatsApp AI agent can return on your business. Avg gains: estimation personnalisee Free audit + 90-day ROI projection.",
+      "Precisely calculate how much a WhatsApp AI agent can return on your business. Free audit + 90-day ROI projection.",
   },
   de: {
     title: "WhatsApp KI-Agent ROI-Rechner | Berechneter KMU-Gewinn",
     description:
-      "Berechnen Sie präzise, was ein WhatsApp-KI-Agent für Ihr Business bringt. Durchschnitt: estimation personnalisee Kostenloses Audit + 90-Tage-ROI-Prognose.",
+      "Berechnen Sie präzise, was ein WhatsApp-KI-Agent für Ihr Business bringt. Kostenloses Audit + 90-Tage-ROI-Prognose.",
   },
   nl: {
     title: "WhatsApp AI-agent ROI-calculator | Becijferde KMO-winst",
     description:
-      "Bereken precies hoeveel een WhatsApp AI-agent oplevert op uw business. Gemiddeld: estimation personnalisee Gratis audit + 90-dagen ROI-projectie.",
+      "Bereken precies hoeveel een WhatsApp AI-agent oplevert op uw business. Gratis audit + 90-dagen ROI-projectie.",
   },
 };
 
@@ -32,16 +32,16 @@ const COPY: Record<Locale, LandingCopy> = {
   fr: {
     hero: {
       badge: "Pour PME perdant ≥ 10 leads/semaine",
-      title1: "Récupérez estimation personnalisee",
+      title1: "Récupérez les ventes",
       title2: "que votre équipe laisse filer sur WhatsApp",
       subtitle:
-        "Chaque message sans réponse = estimation personnalisee de CA perdu. Notre IA répond à 100%, 24/7, qualifie vos leads et remplit votre agenda — pendant que vos concurrents dorment.",
+        "Chaque message sans réponse est une vente que vous risquez de perdre. Notre IA répond à 100%, 24/7, qualifie vos leads et remplit votre agenda — pendant que vos concurrents dorment.",
       trust: ["ROI chiffré en 30 min", "Garantie 90 jours", "Déployé en 14 jours"],
     },
     painTitle: "Chiffrez ce que vous perdez vraiment chaque semaine",
     painItems: [
       {
-        title: "estimation personnalisee ignoré",
+        title: "Des messages ignorés, des ventes perdues",
         desc: "Panier moyen × taux conversion moyen. Vos stats internes confirmeront. On le chiffre sur ton business.",
       },
       {
@@ -56,8 +56,8 @@ const COPY: Record<Locale, LandingCopy> = {
     valueTitle: "Le calcul simple qui change tout",
     valueItems: [
       {
-        title: "gain mesure × 12 messages/jour",
-        desc: "Reprend les leads que votre équipe ignore. estimation personnalisee récupérés = estimation personnalisee Conservateur.",
+        title: "Messages repris × panier moyen",
+        desc: "Reprend les leads que votre équipe ignore. Le gain se calcule avec vos propres chiffres.",
       },
       {
         title: "−23h/semaine équipe",
@@ -75,8 +75,8 @@ const COPY: Record<Locale, LandingCopy> = {
     faqTitle: "Réponses aux questions qui reviennent",
     faq: [
       {
-        q: "Le chiffre estimation personnalisee, c'est réaliste ou du marketing ?",
-        a: "Conservateur. Calcul basé sur 50 messages/jour × 47% non traités × estimation personnalisee panier moyen. Nos clients dépassent souvent 70Kvalue la 1ère année. Ton chiffre sera calculé live sur TON business.",
+        q: "La projection de ROI, c'est réaliste ou du marketing ?",
+        a: "Elle part de tes chiffres : messages reçus par jour, part laissée sans réponse, panier moyen et taux de conversion. Le calcul est fait avec toi, sur ton activité.",
       },
       {
         q: "Comment ça se passe côté investissement ?",
@@ -91,7 +91,7 @@ const COPY: Record<Locale, LandingCopy> = {
         a: "Premiers RDV qualifiés dès J+14. ROI positif entre J+30 et J+60 selon volume. Dashboard temps réel pour suivre chaque euro.",
       },
     ],
-    finalCtaTitle: "Chaque jour qui passe = estimation personnalisee × nombre de leads ignorés",
+    finalCtaTitle: "Chaque jour qui passe, des leads restent sans réponse",
     finalCtaDesc:
       "La calculette ROI est live sur ton business dans 30 minutes. Zéro engagement, zéro commercial agressif. Juste des chiffres.",
     finalCtaBtn: "Réserver mon calcul ROI",
@@ -99,16 +99,16 @@ const COPY: Record<Locale, LandingCopy> = {
   en: {
     hero: {
       badge: "For SMBs losing ≥ 10 leads/week",
-      title1: "Recover estimation personnalisee",
+      title1: "Recover the sales",
       title2: "your team is losing on WhatsApp",
       subtitle:
-        "Every unanswered message = estimation personnaliseein lost revenue. Our AI answers 100%, 24/7, qualifies leads and fills your calendar — while your competitors sleep.",
+        "Every unanswered message is a sale you may be losing. Our AI answers 100%, 24/7, qualifies leads and fills your calendar — while your competitors sleep.",
       trust: ["ROI quantified in 30 min", "90-day guarantee", "Live in 14 days"],
     },
     painTitle: "Let's quantify what you actually lose each week",
     painItems: [
       {
-        title: "estimation personnalisee message",
+        title: "Ignored messages, lost sales",
         desc: "Average basket × average conversion rate. Your internals will confirm. We calculate it on your actual business.",
       },
       {
@@ -123,8 +123,8 @@ const COPY: Record<Locale, LandingCopy> = {
     valueTitle: "The simple math that changes everything",
     valueItems: [
       {
-        title: "gain mesure× 12 msg/day",
-        desc: "Recovers leads your team ignores. estimation personnalisee recaptured = estimation personnalisee Conservative estimate.",
+        title: "Recovered messages × average basket",
+        desc: "Recovers leads your team ignores. The gain is calculated with your own figures.",
       },
       {
         title: "−23h/week team load",
@@ -142,8 +142,8 @@ const COPY: Record<Locale, LandingCopy> = {
     faqTitle: "Frequently asked questions",
     faq: [
       {
-        q: "estimation personnalisee — real or marketing hype?",
-        a: "Conservative. Based on 50 msg/day × 47% ignored × estimation personnaliseeavg basket. Our clients often exceed estimation personnaliseein year one. Your number will be live-calculated on YOUR business.",
+        q: "Is the ROI projection real or marketing hype?",
+        a: "It starts from your own figures: messages received per day, share left unanswered, average basket and conversion rate. We run the calculation with you, on your business.",
       },
       {
         q: "What about pricing?",
@@ -158,7 +158,7 @@ const COPY: Record<Locale, LandingCopy> = {
         a: "First qualified bookings from day 14. Positive ROI between day 30 and 60 based on volume. Real-time dashboard tracks every euro.",
       },
     ],
-    finalCtaTitle: "Every day that passes = estimation personnalisee× ignored leads",
+    finalCtaTitle: "Every day that passes, leads go unanswered",
     finalCtaDesc:
       "Live ROI calculator on your business in 30 minutes. Zero commitment, zero pushy sales. Just numbers.",
     finalCtaBtn: "Book my ROI calculation",
@@ -166,16 +166,16 @@ const COPY: Record<Locale, LandingCopy> = {
   de: {
     hero: {
       badge: "Für KMU mit ≥ 10 verlorenen Leads/Woche",
-      title1: "Holen Sie estimation personnalisee zurück",
+      title1: "Holen Sie den Umsatz zurück,",
       title2: "die Ihr Team auf WhatsApp verliert",
       subtitle:
-        "Jede unbeantwortete Nachricht = estimation personnalisee verlorener Umsatz. Unsere KI antwortet zu 100%, 24/7, qualifiziert Leads und füllt Ihren Kalender — während Ihre Konkurrenten schlafen.",
+        "Jede unbeantwortete Nachricht kann ein verlorener Verkauf sein. Unsere KI antwortet zu 100%, 24/7, qualifiziert Leads und füllt Ihren Kalender — während Ihre Konkurrenten schlafen.",
       trust: ["ROI in 30 Min. berechnet", "90-Tage-Garantie", "Live in 14 Tagen"],
     },
     painTitle: "Berechnen Sie, was Sie jede Woche wirklich verlieren",
     painItems: [
       {
-        title: "estimation personnalisee pro ignorierter Nachricht",
+        title: "Ignorierte Nachrichten, verlorene Verkäufe",
         desc: "Durchschnittswarenkorb × Conversion-Rate. Ihre internen Daten bestätigen es. Wir berechnen es live auf Ihr Business.",
       },
       {
@@ -190,8 +190,8 @@ const COPY: Record<Locale, LandingCopy> = {
     valueTitle: "Die einfache Rechnung, die alles ändert",
     valueItems: [
       {
-        title: "gain mesure × 12 Nachrichten/Tag",
-        desc: "Holt Leads zurück, die Ihr Team ignoriert. estimation personnalisee = estimation personnalisee Konservativ.",
+        title: "Beantwortete Nachrichten × Warenkorb",
+        desc: "Holt Leads zurück, die Ihr Team ignoriert. Der Gewinn wird mit Ihren eigenen Zahlen berechnet.",
       },
       {
         title: "−23 Std./Woche Teamlast",
@@ -209,8 +209,8 @@ const COPY: Record<Locale, LandingCopy> = {
     faqTitle: "Häufige Fragen",
     faq: [
       {
-        q: "Die estimation personnalisee — realistisch oder Marketing?",
-        a: "Konservativ. Basis: 50 Nachrichten/Tag × 47% ignoriert × estimation personnalisee Warenkorb. Unsere Kunden überschreiten oft 70Kvalue im 1. Jahr. Ihre Zahl wird live auf IHR Business berechnet.",
+        q: "Ist die ROI-Prognose realistisch oder Marketing?",
+        a: "Sie beruht auf Ihren Zahlen: Nachrichten pro Tag, Anteil ohne Antwort, durchschnittlicher Warenkorb und Conversion-Rate. Wir rechnen gemeinsam mit Ihnen, für Ihr Unternehmen.",
       },
       {
         q: "Wie läuft es preislich ab?",
@@ -225,7 +225,7 @@ const COPY: Record<Locale, LandingCopy> = {
         a: "Erste qualifizierte Termine ab Tag 14. Positiver ROI zwischen Tag 30 und 60. Echtzeit-Dashboard.",
       },
     ],
-    finalCtaTitle: "Jeder Tag = estimation personnalisee × ignorierte Leads",
+    finalCtaTitle: "Jeden Tag bleiben Leads ohne Antwort",
     finalCtaDesc:
       "Live-ROI-Kalkulation auf Ihr Business in 30 Min. Null Verpflichtung. Nur Zahlen.",
     finalCtaBtn: "ROI-Berechnung buchen",
@@ -233,16 +233,16 @@ const COPY: Record<Locale, LandingCopy> = {
   nl: {
     hero: {
       badge: "Voor KMO's met ≥ 10 verloren leads/week",
-      title1: "Recupereer estimation personnalisee",
+      title1: "Recupereer de omzet",
       title2: "die uw team verliest op WhatsApp",
       subtitle:
-        "Elk onbeantwoord bericht = estimation personnaliseeverloren omzet. Onze AI antwoordt 100%, 24/7, kwalificeert leads en vult uw agenda — terwijl uw concurrenten slapen.",
+        "Elk onbeantwoord bericht is een verkoop die u kunt mislopen. Onze AI antwoordt 100%, 24/7, kwalificeert leads en vult uw agenda — terwijl uw concurrenten slapen.",
       trust: ["ROI becijferd in 30 min", "90-dagen garantie", "Live in 14 dagen"],
     },
     painTitle: "Becijfer wat u echt elke week verliest",
     painItems: [
       {
-        title: "estimation personnalisee bericht",
+        title: "Genegeerde berichten, gemiste verkopen",
         desc: "Gemiddelde mand × conversieratio. Uw data bevestigt. We becijferen het op uw echte business.",
       },
       {
@@ -257,8 +257,8 @@ const COPY: Record<Locale, LandingCopy> = {
     valueTitle: "De simpele berekening die alles verandert",
     valueItems: [
       {
-        title: "gain mesure× 12 berichten/dag",
-        desc: "Haalt genegeerde leads terug. estimation personnalisee = estimation personnalisee Conservatief.",
+        title: "Beantwoorde berichten × gemiddelde mand",
+        desc: "Haalt genegeerde leads terug. De winst wordt berekend met uw eigen cijfers.",
       },
       {
         title: "−23u/week teamlast",
@@ -276,8 +276,8 @@ const COPY: Record<Locale, LandingCopy> = {
     faqTitle: "Veelgestelde vragen",
     faq: [
       {
-        q: "estimation personnalisee — realistisch of marketing?",
-        a: "Conservatief. Basis: 50 berichten/dag × 47% genegeerd × estimation personnaliseemand. Onze klanten overschrijden vaak estimation personnaliseein jaar 1. Uw cijfer wordt live berekend op UW business.",
+        q: "Is de ROI-projectie realistisch of marketing?",
+        a: "Ze vertrekt van uw cijfers: berichten per dag, aandeel zonder antwoord, gemiddelde mand en conversieratio. We maken de berekening samen met u, voor uw bedrijf.",
       },
       {
         q: "Hoe zit het met de prijs?",
@@ -292,7 +292,7 @@ const COPY: Record<Locale, LandingCopy> = {
         a: "Eerste gekwalificeerde boekingen vanaf dag 14. Positieve ROI tussen dag 30 en 60. Real-time dashboard.",
       },
     ],
-    finalCtaTitle: "Elke dag = estimation personnalisee× genegeerde leads",
+    finalCtaTitle: "Elke dag blijven leads zonder antwoord",
     finalCtaDesc: "Live ROI-calculator op uw business in 30 min. Nul engagement. Enkel cijfers.",
     finalCtaBtn: "ROI-berekening boeken",
   },

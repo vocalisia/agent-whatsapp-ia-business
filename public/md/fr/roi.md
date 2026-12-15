@@ -1,6 +1,6 @@
 # Calculateur ROI Agent IA WhatsApp | Rentabilité chiffrée par PME | AgenticWhatsup
 
-> Calculez précisément combien vous rapporte un agent IA WhatsApp sur votre business. Gains moyens : 47Kvalue/an. Audit gratuit + projection ROI 90 jours.
+> Calculez précisément combien vous rapporte un agent IA WhatsApp sur votre business. Audit gratuit + projection ROI 90 jours.
 
 Source: https://agentic-whatsup.com/fr/roi
 
@@ -8,9 +8,9 @@ Source: https://agentic-whatsup.com/fr/roi
 
 Pour PME perdant ≥ 10 leads/semaine
 
-# Récupérez estimation personnaliseeque votre équipe laisse filer sur WhatsApp
+# Récupérez les ventesque votre équipe laisse filer sur WhatsApp
 
-Chaque message sans réponse = estimation personnalisee de CA perdu. Notre IA répond à 100%, 24/7, qualifie vos leads et remplit votre agenda — pendant que vos concurrents dorment.
+Chaque message sans réponse est une vente que vous risquez de perdre. Notre IA répond à 100%, 24/7, qualifie vos leads et remplit votre agenda — pendant que vos concurrents dorment.
 
 Calculer mon ROIROI chiffré en 30 min
 
@@ -20,7 +20,7 @@ Déployé en 14 jours
 
 ## Chiffrez ce que vous perdez vraiment chaque semaine
 
-### estimation personnalisee ignoré
+### Des messages ignorés, des ventes perdues
 
 Panier moyen × taux conversion moyen. Vos stats internes confirmeront. On le chiffre sur ton business.
 
@@ -34,9 +34,9 @@ Les clients envoient des vocaux WhatsApp. Personne n'écoute. Deals perdus en si
 
 ## Le calcul simple qui change tout
 
-### gain mesure × 12 messages/jour
+### Messages repris × panier moyen
 
-Reprend les leads que votre équipe ignore. estimation personnalisee récupérés = estimation personnalisee Conservateur.
+Reprend les leads que votre équipe ignore. Le gain se calcule avec vos propres chiffres.
 
 ### −23h/semaine équipe
 
@@ -54,9 +54,9 @@ Audit de vos flux WhatsApp, identification des fuites de CA, projection chiffré
 
 ## Réponses aux questions qui reviennent
 
-Le chiffre estimation personnalisee, c'est réaliste ou du marketing ?
+La projection de ROI, c'est réaliste ou du marketing ?
 
-Conservateur. Calcul basé sur 50 messages/jour × 47% non traités × estimation personnalisee panier moyen. Nos clients dépassent souvent 70Kvalue la 1ère année. Ton chiffre sera calculé live sur TON business.
+Elle part de tes chiffres : messages reçus par jour, part laissée sans réponse, panier moyen et taux de conversion. Le calcul est fait avec toi, sur ton activité.
 
 Comment ça se passe côté investissement ?
 
@@ -70,7 +70,7 @@ Combien de temps pour voir du cash ?
 
 Premiers RDV qualifiés dès J+14. ROI positif entre J+30 et J+60 selon volume. Dashboard temps réel pour suivre chaque euro.
 
-## Chaque jour qui passe = estimation personnalisee × nombre de leads ignorés
+## Chaque jour qui passe, des leads restent sans réponse
 
 La calculette ROI est live sur ton business dans 30 minutes. Zéro engagement, zéro commercial agressif. Juste des chiffres.
 
