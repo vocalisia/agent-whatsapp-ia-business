@@ -183,7 +183,7 @@ const restaurantKeywords: Record<string, string[]> = {
   avis: ["avis", "review", "note", "etoile", "commentaire", "feedback", "google avis"],
   evenement: ["evenement", "anniversaire", "prive", "groupe", "seminaire", "mariage", "fete", "team building"],
   fidelite: ["fidelite", "loyalty", "point", "programme", "club", "avantage", "reduction"],
-  "carte vin": ["vin", "wine", "bouteille", "champagne", "rouge", "blanc", "sommelier", "cepage"],
+  "carte vin": ["carte des vins", "vin", "wine", "bouteille", "champagne", "rouge", "blanc", "sommelier", "cepage"],
   vegetarien: ["vegetarien", "vegan", "veggie", "legume", "vegetal", "sans viande", "plant based"],
   "annuler reservation": ["annuler", "annulation", "modifier", "changer", "deplacer", "reporter", "no show"],
   "contact chef": ["chef", "cuisine", "cuisinier", "traiteur", "cours cuisine", "special"],

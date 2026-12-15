@@ -171,7 +171,7 @@ const restaurantKeywordsNL: Record<string, string[]> = {
   hallo: ["hallo", "hoi", "hey", "goedemorgen", "goedenavond", "hi", "hello"],
   reservering: ["reserveren", "reservering", "tafel", "couvert", "plaatsen", "booking"],
   menu: ["menu", "kaart", "gerecht", "voorgerecht", "dessert", "formule", "suggestie", "specialiteit"],
-  allergenen: ["allergeen", "allergie", "gluten", "lactose", "intolerantie", "noten", "pinda"],
+  allergenen: ["glutenvrij", "allergeen", "allergie", "gluten", "lactose", "intolerantie", "noten", "pinda"],
   openingsuren: ["openingsuren", "uur", "opening", "gesloten", "open", "wanneer", "adres", "parking"],
   afhalen: ["afhalen", "bezorging", "thuisbezorging", "delivery", "uber eats", "deliveroo", "takeaway"],
   bestelling: ["bestellen", "bestelling", "meenemen", "afhaalbestelling", "take-away", "click collect"],

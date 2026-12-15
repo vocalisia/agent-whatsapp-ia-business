@@ -186,7 +186,7 @@ const sectorKeywords: Record<string, string[]> = {
     "nacht", "beschikbaarheid",
   ],
   kamers: [
-    "kamer", "suite", "penthouse", "categorie", "kamerstype",
+    "welke kamertypes", "kamer", "suite", "penthouse", "categorie", "kamerstype",
     "klassiek", "superior", "prestige",
   ],
   kamertarieven: [
@@ -235,7 +235,7 @@ const sectorKeywords: Record<string, string[]> = {
     "verjaardag", "bloemen", "champagne", "hulp",
   ],
   groep: [
-    "groep", "seminarie", "conferentie", "bruiloft", "evenement",
+    "seminar", "groep", "seminarie", "conferentie", "bruiloft", "evenement",
     "event", "receptie", "vergadering", "team",
   ],
 };

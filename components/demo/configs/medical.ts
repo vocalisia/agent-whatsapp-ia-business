@@ -173,7 +173,7 @@ const MEDICAL_KEYWORDS: Record<string, string[]> = {
   "carte vitale": ["carte vitale", "secu", "securite sociale", "remboursement", "tiers payant", "mutuelle", "financement", "finance", "paiement", "payer", "facilite", "mensualite", "credit"],
   vaccin: ["vaccin", "vaccination", "rappel vaccin", "grippe", "covid", "carnet vaccinal", "injection"],
   certificat: ["certificat", "attestation", "arret travail", "sport", "aptitude", "medical"],
-  "suivi traitement": ["suivi", "traitement", "observance", "rappel medicament", "posologie", "effets secondaires"],
+  "suivi traitement": ["rappel de mes medicaments", "suivi", "traitement", "observance", "rappel medicament", "posologie", "effets secondaires"],
   "photo symptome": ["photo", "image", "symptome", "bouton", "rougeur", "eruption", "envoyer photo", "peau"],
   "annuler rdv": ["annuler", "reporter", "deplacer", "changer rdv", "modifier rdv", "decaler"],
 };

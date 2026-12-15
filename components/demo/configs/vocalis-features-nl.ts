@@ -228,7 +228,7 @@ export const VOCALIS_KEYWORDS_NL: Record<string, string[]> = {
   "stem klonen": ["klonen", "kloon", "clone", "tts", "elevenlabs", "cartesia"],
   talen: ["taal", "talen", "engels", "spaans", "duits", "italiaans", "meertalig", "polyglot"],
   "flow builder": ["flow", "builder", "boom", "logica", "vertakking"],
-  automatisering: ["automatisering", "automation", "workflow", "no-code", "nocode", "trigger", "getriggerd"],
+  automatisering: ["hoe werkt het", "automatisering", "automation", "workflow", "no-code", "nocode", "trigger", "getriggerd"],
   webhook: ["webhook", "api", "rest", "json", "endpoint", "programm"],
   crm: ["crm", "hubspot", "salesforce", "pipedrive", "gohighlevel", "zoho", "zapier", "make", "integratie"],
   telefonie: ["telefonie", "oproep", "telefoon", "bellen", "sip", "pbx", "voip", "inkomend", "uitgaand"],

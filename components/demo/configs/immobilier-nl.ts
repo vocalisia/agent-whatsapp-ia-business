@@ -219,7 +219,7 @@ const IMMOBILIER_KEYWORDS_NL: Record<string, string[]> = {
     "bezichtiging", "bezichtigen", "woning bekijken", "tijdslot",
   ],
   waardebepaling: [
-    "waardebepaling", "waarderen", "waarde", "hoeveel waard", "prijs m²",
+    "woning waard", "waardebepaling", "waarderen", "waarde", "hoeveel waard", "prijs m²",
     "evalueren", "evaluatie", "prijs per meter",
   ],
   financiering: [

@@ -1,5 +1,6 @@
 "use client";
 import { useState, useRef, useEffect, useCallback } from "react";
+import { useLocale, useTranslations } from "next-intl";
 import {
   Send,
   CheckCheck,
@@ -13,6 +14,7 @@ import {
   Smile,
 } from "lucide-react";
 import { sanitizeBotResponse, sanitizeQuickReplies, sanitizeSimulatorCopy } from "./publicCopy";
+import { findBotResponse } from "./findBotResponse";
 
 /* ─── Public types ─── */
 
@@ -53,31 +55,6 @@ function getTimestamp(): string {
   return `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
 }
 
-function findBotResponse(input: string, config: SimulatorConfig): BotResponse {
-  const normalized = input
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .trim();
-
-  // Direct intent match
-  for (const [key, response] of Object.entries(config.intents)) {
-    if (normalized === key || normalized.includes(key)) {
-      return response;
-    }
-  }
-
-  // Keyword match
-  for (const [intent, keywords] of Object.entries(config.keywords)) {
-    if (keywords.some((kw) => normalized.includes(kw))) {
-      const response = config.intents[intent];
-      if (response) return response;
-    }
-  }
-
-  return config.fallback;
-}
-
 /* ─── Sub-components ─── */
 
 function TypingIndicator({ avatar }: { avatar?: string }) {
@@ -104,7 +81,22 @@ function TypingIndicator({ avatar }: { avatar?: string }) {
 
 /* ─── Main component ─── */
 
-export default function WhatsAppSimulator({ config }: { config: SimulatorConfig }) {
+const TODAY_LABEL: Record<string, string> = {
+  fr: "Aujourd'hui",
+  en: "Today",
+  de: "Heute",
+  nl: "Vandaag",
+};
+
+interface WhatsAppSimulatorProps {
+  config: SimulatorConfig;
+  /** Product answers shared by every sector, used only when no sector answer fits. */
+  genericIntents?: readonly string[];
+}
+
+export default function WhatsAppSimulator({ config, genericIntents }: WhatsAppSimulatorProps) {
+  const locale = useLocale();
+  const tSim = useTranslations("simulator");
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: "welcome",
@@ -142,7 +134,7 @@ export default function WhatsAppSimulator({ config }: { config: SimulatorConfig 
       setQuickReplies([]);
       setIsTyping(true);
 
-      const response = sanitizeBotResponse(findBotResponse(text, config));
+      const response = sanitizeBotResponse(findBotResponse(text, config, genericIntents));
 
       setTimeout(() => {
         setIsTyping(false);
@@ -156,7 +148,7 @@ export default function WhatsAppSimulator({ config }: { config: SimulatorConfig 
         setQuickReplies(response.quickReplies ?? []);
       }, response.delay);
     },
-    [isTyping, config]
+    [isTyping, config, genericIntents]
   );
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -194,7 +186,7 @@ export default function WhatsAppSimulator({ config }: { config: SimulatorConfig 
               </div>
               <div className="flex items-center gap-1">
                 <div className="w-1.5 h-1.5 bg-wa rounded-full animate-pulse" />
-                <span className="text-[10px] text-wa">en ligne</span>
+                <span className="text-[10px] text-wa">{tSim("online")}</span>
               </div>
             </div>
             <div className="flex items-center gap-3">
@@ -215,7 +207,7 @@ export default function WhatsAppSimulator({ config }: { config: SimulatorConfig 
           >
             <div className="flex justify-center mb-1">
               <span className="bg-surface-2/80 text-[10px] text-slate-400 px-3 py-1 rounded-lg">
-                Aujourd&apos;hui
+                {TODAY_LABEL[locale] ?? TODAY_LABEL.fr}
               </span>
             </div>
 
@@ -294,7 +286,7 @@ export default function WhatsAppSimulator({ config }: { config: SimulatorConfig 
                 type="text"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
-                placeholder="Tapez un message..."
+                placeholder={tSim("placeholder")}
                 className="flex-1 bg-transparent text-sm text-white placeholder-slate-500 outline-none"
                 disabled={isTyping}
               />

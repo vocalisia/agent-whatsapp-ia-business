@@ -222,7 +222,7 @@ const ECOMMERCE_KEYWORDS_NL: Record<string, string[]> = {
     "bezorgd", "status", "nummer", "track", "verzending", "verzonden",
   ],
   retour: [
-    "retour", "terugsturen", "ruilen", "omruil", "terugbrengen",
+    "artikel retourneren", "retour", "terugsturen", "ruilen", "omruil", "terugbrengen",
     "terugbetaling", "terugstorting", "retourlabel",
   ],
   maatgids: [
@@ -234,7 +234,7 @@ const ECOMMERCE_KEYWORDS_NL: Record<string, string[]> = {
     "uitverkocht", "niet meer", "hoeveel",
   ],
   productfoto: [
-    "foto", "afbeelding", "defect", "beschadigd", "kapot",
+    "foto van mijn product", "foto", "afbeelding", "defect", "beschadigd", "kapot",
     "gat", "scheur", "vlek", "foto sturen", "kwaliteitsprobleem",
   ],
   kortingscode: [
@@ -242,7 +242,7 @@ const ECOMMERCE_KEYWORDS_NL: Record<string, string[]> = {
     "korting", "sale", "uitverkoop", "percentage", "deal",
   ],
   bezorging: [
-    "bezorging", "levering", "bezorgtijd", "verzendkosten",
+    "levertijd", "bezorging", "levering", "bezorgtijd", "verzendkosten",
     "vervoerder", "postnl", "adres", "afhaalpunt",
   ],
   betaling: [
@@ -262,7 +262,7 @@ const ECOMMERCE_KEYWORDS_NL: Record<string, string[]> = {
     "commentaar", "feedback", "ster", "aanbevelen", "tevreden",
   ],
   catalogus: [
-    "catalogus", "collectie", "nieuw", "product", "artikel",
+    "outfit", "catalogus", "collectie", "nieuw", "product", "artikel",
     "kleding", "jurk", "broek", "jas", "tas", "schoen",
     "bekijken", "bladeren",
   ],

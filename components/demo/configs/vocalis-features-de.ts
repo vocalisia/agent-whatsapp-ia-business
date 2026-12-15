@@ -7,7 +7,7 @@ import type { BotResponse, QuickReply } from "../WhatsAppSimulator";
 
 export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
   sprache: {
-    text: "Unsere KI versteht Sprachnachrichten!\n\n**3 verfugbare Modi:**\n\n**Pipeline** — Transkription → LLM → TTS\nVolle Kontrolle, alle Stimmen inkl. geklonter\n\n**Speech-to-Speech** — Ultra-niedrige Latenz\nDirekte Stimme, ohne Zwischentext\n\n**Dualplex** — Hybrid-Modus (empfohlen)\nQuasi-sofortige Antwort + ElevenLabs-Stimme\n\nGenauigkeit > 98% in 10+ Sprachen.",
+    text: "Unsere KI versteht Sprachnachrichten!\n\n**3 verfügbare Modi:**\n\n**Pipeline** — Transkription → LLM → TTS\nVolle Kontrolle, alle Stimmen inkl. geklonter\n\n**Speech-to-Speech** — Ultra-niedrige Latenz\nDirekte Stimme, ohne Zwischentext\n\n**Dualplex** — Hybrid-Modus (empfohlen)\nQuasi-sofortige Antwort + ElevenLabs-Stimme\n\nGenauigkeit > 98% in 10+ Sprachen.",
     delay: 2200,
     quickReplies: [
       { label: "Stimmklonung?", value: "stimmklonung" },
@@ -16,16 +16,16 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   stimmklonung: {
-    text: "Klonen Sie Ihre Stimme oder erstellen Sie eine einzigartige!\n\n**3 TTS-Anbieter:**\n- **ElevenLabs** — Mehrere Samples, 1+ Min.\n- **Cartesia** — 1 Audiodatei, min. 10 Sek.\n- **Cartesia Sonic 3** — Emotionskontrolle in Echtzeit (Tonfall, Intensitat, Ausdruck)\n\n**Einstellbare Parameter:**\n- Temperatur (0.0-1.0)\n- Tonfall: formell, locker, warm, autoritar\n\nIhr Agent spricht mit IHRER Markenstimme.",
+    text: "Klonen Sie Ihre Stimme oder erstellen Sie eine einzigartige!\n\n**3 TTS-Anbieter:**\n- **ElevenLabs** — Mehrere Samples, 1+ Min.\n- **Cartesia** — 1 Audiodatei, min. 10 Sek.\n- **Cartesia Sonic 3** — Emotionskontrolle in Echtzeit (Tonfall, Intensität, Ausdruck)\n\n**Einstellbare Parameter:**\n- Temperatur (0.0-1.0)\n- Tonfall: formell, locker, warm, autoritär\n\nIhr Agent spricht mit IHRER Markenstimme.",
     delay: 2000,
     quickReplies: [
       { label: "Wie funktioniert es?", value: "wie funktioniert es" },
-      { label: "Unterstutzte Sprachen", value: "sprachen" },
+      { label: "Unterstützte Sprachen", value: "sprachen" },
       { label: "Preise", value: "preis" },
     ],
   },
   sprachen: {
-    text: "Unterstutzte Sprachen:\n\n- Deutsch (+ regionale Akzente)\n- Englisch (US, UK, australisch)\n- Spanisch (iberisch + lateinamerikanisch)\n- Franzosisch, Italienisch, Niederlandisch\n- Norwegisch, Russisch, Schwedisch, Finnisch\n\n**Automatisches Code-Switching:**\nDer Agent erkennt die Sprache des Kunden mitten im Gesprach und wechselt automatisch — keine zusatzliche Konfiguration!",
+    text: "Unterstützte Sprachen:\n\n- Deutsch (+ regionale Akzente)\n- Englisch (US, UK, australisch)\n- Spanisch (iberisch + lateinamerikanisch)\n- Französisch, Italienisch, Niederländisch\n- Norwegisch, Russisch, Schwedisch, Finnisch\n\n**Automatisches Code-Switching:**\nDer Agent erkennt die Sprache des Kunden mitten im Gespräch und wechselt automatisch — keine zusätzliche Konfiguration!",
     delay: 1800,
     quickReplies: [
       { label: "Preise", value: "preis" },
@@ -33,7 +33,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   "flow builder": {
-    text: "Mit dem **Flow Builder** gestalten Sie die Gesprachslogik:\n\n- Visuelle Entscheidungsbaume\n- Multi-Kanal-Routing (Sprache, SMS, WhatsApp)\n- Bedingungen und Verzweigungen\n- Durch Schlusselworter ausgeloste Aktionen\n- Der Kunde wahlt seinen Interaktionskanal\n\nKein Code — alles per Drag-and-Drop.",
+    text: "Mit dem **Flow Builder** gestalten Sie die Gesprächslogik:\n\n- Visuelle Entscheidungsbäume\n- Multi-Kanal-Routing (Sprache, SMS, WhatsApp)\n- Bedingungen und Verzweigungen\n- Durch Schlüsselwörter ausgelöste Aktionen\n- Der Kunde wählt seinen Interaktionskanal\n\nKein Code — alles per Drag-and-Drop.",
     delay: 2000,
     quickReplies: [
       { label: "Automatisierung?", value: "automatisierung" },
@@ -42,7 +42,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   automatisierung: {
-    text: "Vollstandige No-Code-Automatisierung:\n\n**Ausloser:**\n- Anrufende\n- Ziel erreicht\n- Neues Gesprach\n- Lead-Aktualisierung\n\n**Aktionen:**\n- CRM-Sync (HubSpot, Salesforce, Pipedrive, GoHighLevel)\n- E-Mail, SMS, Slack\n- Google Sheets\n- Custom HTTP-API\n- Lead-Erstellung in anderer Kampagne\n\nVisueller Workflow, kein Code.",
+    text: "Vollständige No-Code-Automatisierung:\n\n**Auslöser:**\n- Anrufende\n- Ziel erreicht\n- Neues Gespräch\n- Lead-Aktualisierung\n\n**Aktionen:**\n- CRM-Sync (HubSpot, Salesforce, Pipedrive, GoHighLevel)\n- E-Mail, SMS, Slack\n- Google Sheets\n- Custom HTTP-API\n- Lead-Erstellung in anderer Kampagne\n\nVisueller Workflow, kein Code.",
     delay: 2200,
     quickReplies: [
       { label: "Webhook API", value: "webhook" },
@@ -51,7 +51,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   webhook: {
-    text: "REST API + Webhooks:\n\n**Webhooks:**\n- Konfig pro Assistent/Kampagne\n- Events: call.ended, Lead-Updates\n- JSON-Payload: ID, Dauer, Transkript, Variablen\n\n**REST API:**\n- Vollstandige programmatische Kontrolle\n- Assistenten, Kampagnen, Leads, Anrufe\n- Token-Authentifizierung\n- Aktion \"Make a Call\" ohne Kampagne\n\nIntegrieren Sie Vocalis in jedes System.",
+    text: "REST API + Webhooks:\n\n**Webhooks:**\n- Konfig pro Assistent/Kampagne\n- Events: call.ended, Lead-Updates\n- JSON-Payload: ID, Dauer, Transkript, Variablen\n\n**REST API:**\n- Vollständige programmatische Kontrolle\n- Assistenten, Kampagnen, Leads, Anrufe\n- Token-Authentifizierung\n- Aktion \"Make a Call\" ohne Kampagne\n\nIntegrieren Sie Vocalis in jedes System.",
     delay: 2000,
     quickReplies: [
       { label: "CRM-Integrationen", value: "crm" },
@@ -59,7 +59,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   crm: {
-    text: "Native CRM-Integrationen:\n\n- **HubSpot** — Bidirektionale Synchronisation\n- **Salesforce** — Leads + Aktivitaten\n- **Pipedrive** — Automatische Deals\n- **GoHighLevel** — Vollintegration\n- **Zoho** — CRM + Automatisierung\n- **Google Sheets** — Echtzeit-Export\n- **Zapier** — 5000+ Apps\n- **Make** — Fortgeschrittene Workflows\n- **REST API** — Custom-Integration\n\nAlle Leads, Transkripte und Ergebnisse automatisch synchronisiert.",
+    text: "Native CRM-Integrationen:\n\n- **HubSpot** — Bidirektionale Synchronisation\n- **Salesforce** — Leads + Aktivitäten\n- **Pipedrive** — Automatische Deals\n- **GoHighLevel** — Vollintegration\n- **Zoho** — CRM + Automatisierung\n- **Google Sheets** — Echtzeit-Export\n- **Zapier** — 5000+ Apps\n- **Make** — Fortgeschrittene Workflows\n- **REST API** — Custom-Integration\n\nAlle Leads, Transkripte und Ergebnisse automatisch synchronisiert.",
     delay: 2000,
     quickReplies: [
       { label: "Termin buchen", value: "termin" },
@@ -67,7 +67,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   telefonie: {
-    text: "Vollstandige KI-Telefonie:\n\n**Eingehende Anrufe** — 24/7 Auto-Antwort\n**Ausgehende Anrufe** — Automatisierte Prospektkontakte\n**Massenanrufe** — Paralleles Volumen\n\n**Funktionen:**\n- Anrufbeantworter-Erkennung + Sprachnachricht\n- Mid-Call-Weiterleitung an Mensch\n- DTMF (Tastenfeld)\n- SIP/PBX-Integration\n- Verifizierte Anrufer-ID\n- Konfigurierbare Max-Dauer (20-1200 Sek.)\n\nNummern DE, US, UK, EU",
+    text: "Vollständige KI-Telefonie:\n\n**Eingehende Anrufe** — 24/7 Auto-Antwort\n**Ausgehende Anrufe** — Automatisierte Prospektkontakte\n**Massenanrufe** — Paralleles Volumen\n\n**Funktionen:**\n- Anrufbeantworter-Erkennung + Sprachnachricht\n- Mid-Call-Weiterleitung an Mensch\n- DTMF (Tastenfeld)\n- SIP/PBX-Integration\n- Verifizierte Anrufer-ID\n- Konfigurierbare Max-Dauer (20-1200 Sek.)\n\nNummern DE, US, UK, EU",
     delay: 2200,
     quickReplies: [
       { label: "Auch SMS?", value: "sms" },
@@ -75,7 +75,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   sms: {
-    text: "SMS-Funktionen:\n\n- SMS senden und empfangen\n- Erganzung zu WhatsApp\n- Auslosung per Automatisierung\n- Anpassbare Templates\n- Zustellbarkeits-Tracking\n\nSMS + WhatsApp + Sprache = vollstandige Omnichannel-Abdeckung.",
+    text: "SMS-Funktionen:\n\n- SMS senden und empfangen\n- Ergänzung zu WhatsApp\n- Auslösung per Automatisierung\n- Anpassbare Templates\n- Zustellbarkeits-Tracking\n\nSMS + WhatsApp + Sprache = vollständige Omnichannel-Abdeckung.",
     delay: 1600,
     quickReplies: [
       { label: "WhatsApp Funktionen", value: "whatsapp features" },
@@ -83,7 +83,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   "whatsapp features": {
-    text: "WhatsApp Business-Funktionen:\n\n- **Meta-Templates** vorgenehmigt\n- **KI-Gesprache** automatisiert 24/7\n- **24-Stunden-Fenster** + Template-Follow-up\n- **Lead-Qualifizierung** + pradiktives Scoring\n- **Zahlungslinks** + Vertrage + Bestatigungen\n- **Warenkorb-Recovery** (verlassener Warenkorb)\n- **Automatisches Nurturing** (Verkaufsseiten, Masterclass)\n- **Intelligentes Upselling**\n- **Automatisiertes Kunden-Onboarding**\n- **Reaktivierung** schlafender CRM-Leads\n- **Integration** Meta Ads / Google Ads",
+    text: "WhatsApp Business-Funktionen:\n\n- **Meta-Templates** vorgenehmigt\n- **KI-Gesprache** automatisiert 24/7\n- **24-Stunden-Fenster** + Template-Follow-up\n- **Lead-Qualifizierung** + prädiktives Scoring\n- **Zahlungslinks** + Verträge + Bestätigungen\n- **Warenkorb-Recovery** (verlassener Warenkorb)\n- **Automatisches Nurturing** (Verkaufsseiten, Masterclass)\n- **Intelligentes Upselling**\n- **Automatisiertes Kunden-Onboarding**\n- **Reaktivierung** schlafender CRM-Leads\n- **Integration** Meta Ads / Google Ads",
     delay: 2400,
     quickReplies: [
       { label: "Meta-Templates?", value: "templates" },
@@ -100,7 +100,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   scoring: {
-    text: "Pradiktives Lead-Scoring:\n\n**15+ B2B-Kriterien** analysiert:\n- Erkannte Kaufabsicht\n- Emotionaler Tonfall analysiert\n- Engagement im Gesprach\n- Antworten auf Schlusselfragen\n\n**Score > 80** → Hot Lead → sofortige Benachrichtigung\n**Score 50-80** → Warm Lead → Auto-Nurturing\n**Score < 50** → Cold Lead → Bildungsinhalte\n\nDynamisches Scripting angepasst an das Prospektprofil.",
+    text: "Prädiktives Lead-Scoring:\n\n**15+ B2B-Kriterien** analysiert:\n- Erkannte Kaufabsicht\n- Emotionaler Tonfall analysiert\n- Engagement im Gespräch\n- Antworten auf Schlüsselfragen\n\n**Score > 80** → Hot Lead → sofortige Benachrichtigung\n**Score 50-80** → Warm Lead → Auto-Nurturing\n**Score < 50** → Cold Lead → Bildungsinhalte\n\nDynamisches Scripting angepasst an das Prospektprofil.",
     delay: 2000,
     quickReplies: [
       { label: "CRM-Sync", value: "crm" },
@@ -109,7 +109,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   kampagnen: {
-    text: "Kampagnenverwaltung:\n\n- **Ausgehende Anrufgruppen** mit zugewiesenem Assistenten\n- **Automatisches Retry** bis Ziel erreicht\n- **Anrufbeantworter-Erkennung** + Auto-Ruckruf\n- **Zielvariable** (markiert Lead als bearbeitet)\n- **Backup-Kontakte** (alternative Nummern)\n- **Tagliche Ausgabenobergrenze**\n- **Pause/Fortsetzung** Kampagnen\n- **Lead-Import** CSV mit Spaltenzuordnung\n- **Injektion dynamischer Variablen** in den Prompt\n\n**Lead-Status:** Erstellt → In Bearbeitung → Abgeschlossen / Fehlgeschlagen\nKanban-Ansicht mit Drag-and-Drop.",
+    text: "Kampagnenverwaltung:\n\n- **Ausgehende Anrufgruppen** mit zugewiesenem Assistenten\n- **Automatisches Retry** bis Ziel erreicht\n- **Anrufbeantworter-Erkennung** + Auto-Ruckruf\n- **Zielvariable** (markiert Lead als bearbeitet)\n- **Backup-Kontakte** (alternative Nummern)\n- **Tägliche Ausgabenobergrenze**\n- **Pause/Fortsetzung** Kampagnen\n- **Lead-Import** CSV mit Spaltenzuordnung\n- **Injektion dynamischer Variablen** in den Prompt\n\n**Lead-Status:** Erstellt → In Bearbeitung → Abgeschlossen / Fehlgeschlagen\nKanban-Ansicht mit Drag-and-Drop.",
     delay: 2400,
     quickReplies: [
       { label: "Dashboards", value: "dashboards" },
@@ -125,7 +125,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   "wissensdatenbank": {
-    text: "KI-Wissensdatenbanken:\n\n- **Unterstutzte Formate:** PDF, Texte, FAQ, Produktkataloge, Preislisten\n- **Individuelle Verwaltung** — Hinzufugen/Loschen ohne vollstandigen Reimport\n- **Dynamische Updates** — Teile bearbeiten\n- **Automatische Abfrage** wenn relevante Frage erkannt\n- **Kombiniert mit System-Prompt** fur komplexe Antworten\n\nIhr Agent kennt ALLES uber Ihr Geschaft.",
+    text: "KI-Wissensdatenbanken:\n\n- **Unterstützte Formate:** PDF, Texte, FAQ, Produktkataloge, Preislisten\n- **Individuelle Verwaltung** — Hinzufügen/Loschen ohne vollständigen Reimport\n- **Dynamische Updates** — Teile bearbeiten\n- **Automatische Abfrage** wenn relevante Frage erkannt\n- **Kombiniert mit System-Prompt** für komplexe Antworten\n\nIhr Agent kennt ALLES über Ihr Geschäft.",
     delay: 2000,
     quickReplies: [
       { label: "Flow Builder", value: "flow builder" },
@@ -133,7 +133,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   widget: {
-    text: "Integrierbares Web-Widget:\n\n- **Text-Chat** oder **Sprachanruf** aus dem Browser\n- Parameter: assistantId, Position, Farbe, Sprache\n- **Responsive** mobil + Desktop\n- **Auto-Lead-Erstellung** im CRM mit Formulardaten\n- **Auslosung von Automatisierungen** bei jedem Gesprach\n- Installation: 1 JS-Snippet vor </body>\n\nIhre Webbesucher werden zu qualifizierten Leads.",
+    text: "Integrierbares Web-Widget:\n\n- **Text-Chat** oder **Sprachanruf** aus dem Browser\n- Parameter: assistantId, Position, Farbe, Sprache\n- **Responsive** mobil + Desktop\n- **Auto-Lead-Erstellung** im CRM mit Formulardaten\n- **Auslösung von Automatisierungen** bei jedem Gespräch\n- Installation: 1 JS-Snippet vor </body>\n\nIhre Webbesucher werden zu qualifizierten Leads.",
     delay: 1800,
     quickReplies: [
       { label: "Termin buchen", value: "termin" },
@@ -141,7 +141,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   kalender: {
-    text: "Kalender-Integrationen:\n\n- **Cal.com** — Vollstandige Konfiguration\n- **Calendly** — Bidirektionale Sync\n- **GoHighLevel** — Vollintegration\n- **Google Kalender** — Lesen/Schreiben\n- **Outlook** — Synchronisation\n\nDer Agent pruft Verfugbarkeiten in Echtzeit, schlagt Termine vor und bestatigt automatisch.",
+    text: "Kalender-Integrationen:\n\n- **Cal.com** — Vollständige Konfiguration\n- **Calendly** — Bidirektionale Sync\n- **GoHighLevel** — Vollintegration\n- **Google Kalender** — Lesen/Schreiben\n- **Outlook** — Synchronisation\n\nDer Agent prüft Verfügbarkeiten in Echtzeit, schlägt Termine vor und bestätigt automatisch.",
     delay: 1800,
     quickReplies: [
       { label: "Termin buchen", value: "termin" },
@@ -149,7 +149,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   dsgvo: {
-    text: "Sicherheit und Compliance:\n\n**DSGVO** — 100% konform\n- Daten in Europa gehostet\n- Ende-zu-Ende-Verschlusselung\n- Automatisiertes Recht auf Vergessenwerden\n- Bloctel-Konformitat (Frankreich)\n\n**Datenaufbewahrung:**\n- Pro Kunde konfigurierbar\n- Dauerhafte Loschung moglich\n- Rechtliche Prufung ausgehender Nummern\n\n**API-Sicherheit:**\n- Token-Authentifizierung\n- Dokumentierte Sicherheitsempfehlungen",
+    text: "Sicherheit und Compliance:\n\n**DSGVO** — 100% konform\n- Daten in Europa gehostet\n- Ende-zu-Ende-Verschlusselung\n- Automatisiertes Recht auf Vergessenwerden\n- Bloctel-Konformitat (Frankreich)\n\n**Datenaufbewahrung:**\n- Pro Kunde konfigurierbar\n- Dauerhafte Löschung möglich\n- Rechtliche Prüfung ausgehender Nummern\n\n**API-Sicherheit:**\n- Token-Authentifizierung\n- Dokumentierte Sicherheitsempfehlungen",
     delay: 2000,
     quickReplies: [
       { label: "Termin buchen", value: "termin" },
@@ -157,7 +157,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   preis: {
-    text: "Der Preis hangt von Ihrem WhatsApp-Volumen, CRM-Integrationen und Optionen ab.\n\nWir erstellen ein personalisiertes Angebot wahrend Ihres **kostenlosen Strategiegesprachs** (30 Min.).\n\nSie erhalten:\n- Einen bezifferten Aktionsplan\n- Eine auf Ihre Branche zugeschnittene Demo\n- Eine 90-Tage-ROI-Prognose\n\nUnverbindlich. Buchen Sie Ihren Termin.",
+    text: "Der Preis hängt von Ihrem WhatsApp-Volumen, CRM-Integrationen und Optionen ab.\n\nWir erstellen ein personalisiertes Angebot während Ihres **kostenlosen Strategiegesprächs** (30 Min.).\n\nSie erhalten:\n- Einen bezifferten Aktionsplan\n- Eine auf Ihre Branche zugeschnittene Demo\n- Eine 90-Tage-ROI-Prognose\n\nUnverbindlich. Buchen Sie Ihren Termin.",
     delay: 2000,
     quickReplies: [
       { label: "30 Min. buchen", value: "termin" },
@@ -166,7 +166,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   testversion: {
-    text: "Ja! Wir bieten ein **kostenloses Audit** von 30 Minuten an.\n\nWahrend dieses Anrufs:\n1. Wir analysieren Ihre Bedurfnisse\n2. Wir zeigen Ihnen den Agenten in Aktion fur IHREN Anwendungsfall\n3. Wir geben Ihnen einen konkreten Aktionsplan\n\nUnverbindlich. Mochten Sie einen Termin buchen?",
+    text: "Ja! Wir bieten ein **kostenloses Audit** von 30 Minuten an.\n\nWährend dieses Anrufs:\n1. Wir analysieren Ihre Bedürfnisse\n2. Wir zeigen Ihnen den Agenten in Aktion für IHREN Anwendungsfall\n3. Wir geben Ihnen einen konkreten Aktionsplan\n\nUnverbindlich. Möchten Sie einen Termin buchen?",
     delay: 1800,
     quickReplies: [
       { label: "Ja, buchen!", value: "termin" },
@@ -182,7 +182,7 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   termin: {
-    text: "Buchen Sie Ihr kostenloses Audit:\n\n**Nachste Termine:**\n- Montag 21. April — 10:00 oder 14:00\n- Dienstag 22. April — 9:00 oder 16:00\n- Mittwoch 23. April — 11:00\n\nWelcher Termin passt Ihnen?",
+    text: "Buchen Sie Ihr kostenloses Audit:\n\n**Nächste Termine:**\n- Montag 21. April — 10:00 oder 14:00\n- Dienstag 22. April — 9:00 oder 16:00\n- Mittwoch 23. April — 11:00\n\nWelcher Termin passt Ihnen?",
     delay: 2000,
     quickReplies: [
       { label: "Montag 10:00", value: "termin bestatigen" },
@@ -191,14 +191,14 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   "termin bestatigen": {
-    text: "Termin bestatigt!\n\n**Datum:** Montag 21. April 2026\n**Uhrzeit:** 10:00 (MEZ)\n**Dauer:** 30 Min.\n**Format:** Video Google Meet\n\nSie erhalten:\n- Bestatigungs-E-Mail\n- WhatsApp-Erinnerung Tag -1\n- WhatsApp-Erinnerung Stunde -1\n\nBis bald!",
+    text: "Termin bestätigt!\n\n**Datum:** Montag 21. April 2026\n**Uhrzeit:** 10:00 (MEZ)\n**Dauer:** 30 Min.\n**Format:** Video Google Meet\n\nSie erhalten:\n- Bestätigungs-E-Mail\n- WhatsApp-Erinnerung Tag -1\n- WhatsApp-Erinnerung Stunde -1\n\nBis bald!",
     delay: 2200,
     quickReplies: [
       { label: "Danke!", value: "danke" },
     ],
   },
   "anderer termin": {
-    text: "Hier sind weitere Verfugbarkeiten:\n\n- Donnerstag 24. April — 10:00, 14:00, 17:00\n- Freitag 25. April — 9:00, 11:00\n- Montag 28. April — 10:00, 15:00\n\nOder geben Sie Ihre Praferenz an!",
+    text: "Hier sind weitere Verfügbarkeiten:\n\n- Donnerstag 24. April — 10:00, 14:00, 17:00\n- Freitag 25. April — 9:00, 11:00\n- Montag 28. April — 10:00, 15:00\n\nOder geben Sie Ihre Präferenz an!",
     delay: 1600,
     quickReplies: [
       { label: "Donnerstag 14:00", value: "termin bestatigen" },
@@ -206,12 +206,12 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
     ],
   },
   danke: {
-    text: "Gerne! Bis ganz bald.\n\nIn der Zwischenzeit konnen Sie gerne unsere anderen Branchen-Demos erkunden.",
+    text: "Gerne! Bis ganz bald.\n\nIn der Zwischenzeit können Sie gerne unsere anderen Branchen-Demos erkunden.",
     delay: 1200,
     quickReplies: [{ label: "Neu starten", value: "guten tag" }],
   },
   fragen: {
-    text: "Stellen Sie mir jede Frage:\n\n- Funktionen (Sprache, WhatsApp, Telefonie)\n- Stimmklonung & Stimmen\n- Flow Builder & Automatisierung\n- CRM-Integrationen\n- Sicherheit & DSGVO\n- Preise & Bindung\n\nIch weiss alles uber Vocalis AI!",
+    text: "Stellen Sie mir jede Frage:\n\n- Funktionen (Sprache, WhatsApp, Telefonie)\n- Stimmklonung & Stimmen\n- Flow Builder & Automatisierung\n- CRM-Integrationen\n- Sicherheit & DSGVO\n- Preise & Bindung\n\nIch weiß alles über Vocalis AI!",
     delay: 1200,
     quickReplies: [
       { label: "Stimmklonung", value: "stimmklonung" },
@@ -224,11 +224,11 @@ export const VOCALIS_INTENTS_DE: Record<string, BotResponse> = {
 
 /** Gemeinsame Schlusselworter, die auf Vocalis-Plattformfunktionen abbilden */
 export const VOCALIS_KEYWORDS_DE: Record<string, string[]> = {
-  sprache: ["sprache", "stimme", "audio", "mikro", "voice", "whisper", "transkri", "sprechen", "vocal"],
+  sprache: ["sprachnachricht", "sprache", "stimme", "audio", "mikro", "voice", "whisper", "transkri", "sprechen", "vocal"],
   stimmklonung: ["klonung", "klon", "klonen", "tts", "elevenlabs", "cartesia", "stimmklon"],
   sprachen: ["sprache", "englisch", "spanisch", "franzosisch", "italienisch", "mehrsprachig", "polyglott", "languages"],
   "flow builder": ["flow", "builder", "baum", "logik", "verzweigung"],
-  automatisierung: ["automatisierung", "automation", "workflow", "no-code", "nocode", "ausloser", "trigger"],
+  automatisierung: ["wie funktioniert es", "automatisierung", "automation", "workflow", "no-code", "nocode", "ausloser", "trigger"],
   webhook: ["webhook", "api", "rest", "json", "endpoint", "programm"],
   crm: ["crm", "hubspot", "salesforce", "pipedrive", "gohighlevel", "zoho", "zapier", "make", "integration"],
   telefonie: ["telefonie", "anruf", "telefon", "sip", "pbx", "voip", "eingehend", "ausgehend"],

@@ -281,7 +281,7 @@ const ASSURANCE_KEYWORDS_NL: Record<string, string[]> = {
     "schade", "ongeluk", "aangifte", "melden", "botsing", "crash", "aanrijding",
   ],
   "foto schade": [
-    "foto", "afbeelding", "schade", "beschadiging", "foto sturen", "analyseren",
+    "foto van de schade", "foto", "afbeelding", "schade", "beschadiging", "foto sturen", "analyseren",
   ],
   "dossier opvolging": [
     "opvolging", "dossier", "status", "vordering", "referentie", "nummer", "sch-",

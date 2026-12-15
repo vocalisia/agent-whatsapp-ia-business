@@ -228,7 +228,7 @@ const ECOMMERCE_KEYWORDS: Record<string, string[]> = {
     "return label", "return slip",
   ],
   "size guide": [
-    "size", "sizing", "measurement", "measurements", "cm",
+    "which size", "size", "sizing", "measurement", "measurements", "cm",
     "small", "large", "fitted", "loose", "guide",
   ],
   stock: [
@@ -236,7 +236,7 @@ const ECOMMERCE_KEYWORDS: Record<string, string[]> = {
     "remaining", "out of stock", "sold out", "quantity",
   ],
   "product photo": [
-    "photo", "image", "defect", "defective", "damaged",
+    "photo of my product", "photo", "image", "defect", "defective", "damaged",
     "broken", "hole", "torn", "stain", "send photo",
     "quality issue",
   ],
@@ -269,7 +269,7 @@ const ECOMMERCE_KEYWORDS: Record<string, string[]> = {
     "recommend", "satisfied",
   ],
   catalogue: [
-    "catalogue", "catalog", "collection", "new arrival", "product",
+    "recommend an outfit", "outfit", "catalogue", "catalog", "collection", "new arrival", "product",
     "item", "clothing", "dress", "trousers", "jeans",
     "jacket", "bag", "shoes", "accessory",
     "browse", "explore",

@@ -173,7 +173,7 @@ const MEDICAL_KEYWORDS: Record<string, string[]> = {
   "insurance card": ["insurance", "nhs", "reimbursement", "direct billing", "card"],
   vaccination: ["vaccine", "vaccination", "booster", "flu", "covid", "vaccination record"],
   certificate: ["certificate", "sick note", "sports", "fitness", "medical letter"],
-  "treatment follow-up": ["follow-up", "treatment", "adherence", "medication reminder", "side effects"],
+  "treatment follow-up": ["reminder for my medication", "follow-up", "treatment", "adherence", "medication reminder", "side effects"],
   "symptom photo": ["photo", "image", "symptom", "rash", "redness", "send photo", "skin"],
   "cancel appointment": ["cancel", "reschedule", "change appointment", "postpone"],
 };

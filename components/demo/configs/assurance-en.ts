@@ -300,7 +300,7 @@ const ASSURANCE_KEYWORDS: Record<string, string[]> = {
   certificate: ["certificate", "proof of insurance", "evidence"],
   "insurance card": ["insurance card", "international card", "car insurance card"],
   cancellation: [
-    "cancel", "cancellation", "terminate", "stop", "leave",
+    "cancel my policy", "cancel", "cancellation", "terminate", "stop", "leave",
   ],
   "policy modification": [
     "modify", "modification", "change", "add driver", "update",

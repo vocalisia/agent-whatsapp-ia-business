@@ -189,7 +189,7 @@ const sectorKeywords: Record<string, string[]> = {
     "injonction", "formel",
   ],
   divorce: [
-    "divorce", "separation", "garde enfant", "pension alimentaire",
+    "divorce amiable", "divorce", "separation", "garde enfant", "pension alimentaire",
     "prestation compensatoire", "conjugal",
   ],
   "creation entreprise": [

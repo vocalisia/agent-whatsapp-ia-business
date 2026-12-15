@@ -182,7 +182,7 @@ const sectorKeywords: Record<string, string[]> = {
     "provide", "prepare",
   ],
   "file tracking": [
-    "tracking", "progress", "where is", "reference", "case status",
+    "status of my case", "tracking", "progress", "where is", "reference", "case status",
     "update", "advancement",
   ],
   "legal emergency": [
@@ -202,7 +202,7 @@ const sectorKeywords: Record<string, string[]> = {
     "spousal support", "matrimonial",
   ],
   "company creation": [
-    "create", "formation", "company", "ltd", "llp",
+    "set up a company", "create", "formation", "company", "ltd", "llp",
     "sole trader", "articles", "companies house", "incorporate",
   ],
   lease: [

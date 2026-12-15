@@ -187,7 +187,7 @@ const sectorKeywords: Record<string, string[]> = {
     "aanleveren", "voorbereiden",
   ],
   "dossier opvolging": [
-    "opvolging", "voortgang", "waar staat", "referentie", "dossier stand",
+    "status van mijn dossier", "opvolging", "voortgang", "waar staat", "referentie", "dossier stand",
     "progressie",
   ],
   "juridische noodsituatie": [
@@ -207,7 +207,7 @@ const sectorKeywords: Record<string, string[]> = {
     "compenserende vergoeding", "huwelijk",
   ],
   "bedrijf oprichten": [
-    "oprichten", "oprichting", "bedrijf", "vennootschap", "bv", "nv",
+    "bedrijf op te richten", "oprichten", "oprichting", "bedrijf", "vennootschap", "bv", "nv",
     "vzw", "statuten", "inschrijving",
   ],
   huurovereenkomst: [

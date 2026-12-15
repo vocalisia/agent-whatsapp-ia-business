@@ -264,7 +264,7 @@ const IMMOBILIER_KEYWORDS: Record<string, string[]> = {
     "visale", "caution",
   ],
   dpe: [
-    "dpe", "diagnostic", "energie", "performance energetique",
+    "dpe du bien", "dpe", "diagnostic", "energie", "performance energetique",
     "passoire", "amiante", "plomb", "carrez",
   ],
   "rdv agent": [

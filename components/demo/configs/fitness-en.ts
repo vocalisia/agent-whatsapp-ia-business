@@ -208,7 +208,7 @@ const sectorKeywords: Record<string, string[]> = {
   equipment: ["equipment", "machine", "gear", "gym floor", "weights", "treadmill", "bike"],
   sauna: ["sauna", "steam room", "spa", "wellness", "relaxation", "recovery"],
   "sign up": ["sign up", "register", "join", "start", "key fob", "membership card"],
-  freeze: ["freeze", "pause", "suspend", "cancel", "cancellation", "quit", "leave"],
+  freeze: ["freeze my membership", "freeze", "pause", "suspend", "cancel", "cancellation", "quit", "leave"],
   renewal: ["renewal", "renew", "annual", "extend", "contract", "expiry"],
 };
 

@@ -204,11 +204,11 @@ const sectorKeywordsNL: Record<string, string[]> = {
   voeding: ["voeding", "dieet", "calorieën", "eiwit", "maaltijd", "voedingsadvies", "gewicht", "macro"],
   "voortgang foto": ["foto", "voortgang", "voor na", "transformatie", "evolutie", "lichaamsanalyse", "body"],
   "les annuleren": ["annuleren", "annulering", "uitschrijven", "verwijderen"],
-  parrainage: ["parrainage", "sponsor", "vriend uitnodigen", "referral", "aanbevelen"],
+  parrainage: ["vriend aanbrengen", "parrainage", "sponsor", "vriend uitnodigen", "referral", "aanbevelen"],
   uitrusting: ["uitrusting", "machine", "materiaal", "installatie", "zaal", "gewichten", "loopband", "fiets"],
   sauna: ["sauna", "hammam", "spa", "welzijn", "ontspanning", "stoom", "douche"],
   inschrijving: ["inschrijven", "inschrijving", "aanmelden", "starten", "beginnen", "badge"],
-  bevriezing: ["bevriezen", "bevriezing", "pauzeren", "opschorten", "opzeggen", "opzegging", "stoppen"],
+  bevriezing: ["abonnement bevriezen", "bevriezen", "bevriezing", "pauzeren", "opschorten", "opzeggen", "opzegging", "stoppen"],
   verlenging: ["verlenging", "verlengen", "jaarlijks", "verlengeren", "contract", "vervaldatum"],
 };
 

@@ -261,7 +261,7 @@ const ECOMMERCE_KEYWORDS: Record<string, string[]> = {
     "securise", "facture", "financement", "finance", "credit", "pret", "mensualite",
   ],
   reclamation: [
-    "reclamation", "plainte", "probleme", "insatisfait",
+    "article abime", "reclamation", "plainte", "probleme", "insatisfait",
     "mecontent", "nul", "arnaque", "scandaleux",
     "inacceptable", "reclamer", "pas content",
   ],

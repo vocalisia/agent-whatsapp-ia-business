@@ -228,7 +228,7 @@ export const VOCALIS_KEYWORDS_EN: Record<string, string[]> = {
   "voice cloning": ["cloning", "clone", "tts", "elevenlabs", "cartesia"],
   languages: ["language", "english", "spanish", "german", "italian", "multilingual", "polyglot"],
   "flow builder": ["flow", "builder", "tree", "logic", "branching"],
-  automation: ["automation", "workflow", "no-code", "nocode", "trigger"],
+  automation: ["how it works", "automation", "workflow", "no-code", "nocode", "trigger"],
   webhook: ["webhook", "api", "rest", "json", "endpoint", "programm"],
   crm: ["crm", "hubspot", "salesforce", "pipedrive", "gohighlevel", "zoho", "zapier", "make", "integration"],
   telephony: ["telephony", "call", "phone", "sip", "pbx", "voip", "inbound", "outbound"],

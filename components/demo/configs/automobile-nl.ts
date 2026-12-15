@@ -192,7 +192,7 @@ const sectorKeywords: Record<string, string[]> = {
   proefrit: ["proefrit", "testrit", "testen", "test drive", "proefrijden", "rijden"],
   financiering: ["financiering", "krediet", "leasing", "lening", "maandlast", "huurprijs", "betalen", "lenen", "rente"],
   inruil: ["inruil", "inruilen", "terugverkopen", "verkopen", "schatten", "schatting", "waarde", "argus", "terugkoop"],
-  "voertuig foto": ["foto", "afbeelding", "staat", "kras", "carrosserie", "schade", "ongeluk", "botsing"],
+  "voertuig foto": ["foto van mijn auto", "foto", "afbeelding", "staat", "kras", "carrosserie", "schade", "ongeluk", "botsing"],
   onderhoud: ["onderhoud", "beurt", "olieverversing", "band", "rem", "airco", "uitlijning", "herstelling", "atelier", "technicus"],
   "onderhoud herinnering": ["herinnering", "waarschuwing", "melding", "vervaldatum", "volgend onderhoud"],
   garantie: ["garantie", "uitbreiding", "dekking", "panne", "claim", "verzekering panne"],

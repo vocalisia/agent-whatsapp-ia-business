@@ -3,7 +3,7 @@ import { mergeWithVocalisDE, createFallbackDE } from "./vocalis-features-de";
 
 const GENERAL_INTENTS_DE = {
   "guten tag": {
-    text: "Guten Tag! Ich bin der KI-Agent von AgenticWhatsup, angetrieben von **Vocalis AI**.\n\nIch kann Ihnen helfen mit:\n\n- Automatischer Lead-Qualifizierung\n- Terminbuchung fur Ihre Kunden\n- Analyse von Fotos und Dokumenten\n- FAQ-Antworten 24/7\n- KI-Telefonie (ein-/ausgehende Anrufe)\n- Stimmklonung & Mehrsprachigkeit\n\nWas mochten Sie wissen?",
+    text: "Guten Tag! Ich bin der KI-Agent von AgenticWhatsup, angetrieben von **Vocalis AI**.\n\nIch kann Ihnen helfen mit:\n\n- Automatischer Lead-Qualifizierung\n- Terminbuchung für Ihre Kunden\n- Analyse von Fotos und Dokumenten\n- FAQ-Antworten 24/7\n- KI-Telefonie (ein-/ausgehende Anrufe)\n- Stimmklonung & Mehrsprachigkeit\n\nWas möchten Sie wissen?",
     delay: 1800,
     quickReplies: [
       { label: "Wie funktioniert es?", value: "wie funktioniert es" },
@@ -22,7 +22,7 @@ const GENERAL_INTENTS_DE = {
     ],
   },
   "wie funktioniert es": {
-    text: "Unser KI-Agent funktioniert in 3 Schritten:\n\n**1. Anbindung** — Wir verbinden uns mit Ihrem WhatsApp Business + Telefonie in 48h\n\n**2. Training** — Die KI lernt Ihre Produkte, Services, FAQ uber die Wissensdatenbank\n\n**3. Autonomie** — Der Agent antwortet 24/7:\n   - WhatsApp: Text, Sprache, Fotos\n   - Telefon: ein-/ausgehende Anrufe\n   - Web: Chat/Sprach-Widget\n   - SMS: Omnichannel-Erganzung\n\n**+ Flow Builder** zum Gestalten der Logik\n**+ Dashboards** fur Echtzeit-Monitoring",
+    text: "Unser KI-Agent funktioniert in 3 Schritten:\n\n**1. Anbindung** — Wir verbinden uns mit Ihrem WhatsApp Business + Telefonie in 48h\n\n**2. Training** — Die KI lernt Ihre Produkte, Services, FAQ über die Wissensdatenbank\n\n**3. Autonomie** — Der Agent antwortet 24/7:\n   - WhatsApp: Text, Sprache, Fotos\n   - Telefon: ein-/ausgehende Anrufe\n   - Web: Chat/Sprach-Widget\n   - SMS: Omnichannel-Erganzung\n\n**+ Flow Builder** zum Gestalten der Logik\n**+ Dashboards** für Echtzeit-Monitoring",
     delay: 2400,
     quickReplies: [
       { label: "Flow Builder?", value: "flow builder" },
@@ -32,7 +32,7 @@ const GENERAL_INTENTS_DE = {
     ],
   },
   foto: {
-    text: "Unsere Vision-KI analysiert in Echtzeit:\n\n- Ausweisdokumente\n- Rechnungen und Bestellscheine\n- Fotos defekter Produkte\n- Immobilien\n- Schaden (Versicherungsfalle)\n- Fahrzeuge (Inzahlungnahme-Schatzung)\n\n**Die KI extrahiert die Daten, erstellt den Vorgang und benachrichtigt das Team — in 2 Sekunden.**",
+    text: "Unsere Vision-KI analysiert in Echtzeit:\n\n- Ausweisdokumente\n- Rechnungen und Bestellscheine\n- Fotos defekter Produkte\n- Immobilien\n- Schaden (Versicherungsfälle)\n- Fahrzeuge (Inzahlungnahme-Schatzung)\n\n**Die KI extrahiert die Daten, erstellt den Vorgang und benachrichtigt das Team — in 2 Sekunden.**",
     delay: 1800,
     quickReplies: [
       { label: "Auch Sprache?", value: "sprache" },
@@ -40,7 +40,7 @@ const GENERAL_INTENTS_DE = {
     ],
   },
   demo: {
-    text: "Hier ist, was ich zeigen kann:\n\n**1. WhatsApp Business**\nMeta-Templates, Nurturing, Warenkorb-Recovery\n\n**2. KI-Telefonie**\nEin-/ausgehende Anrufe, Mensch-Weiterleitung\n\n**3. Stimmklonung**\n3 TTS-Anbieter, Ihre Markenstimme\n\n**4. Flow Builder**\nVisuelle Gesprachslogik, kein Code\n\n**5. Pradiktives Scoring**\n15+ Kriterien, automatisches Routing\n\n**6. 10 Branchen**\nE-Commerce, Medizin, Restaurant, Auto...\n\nWas mochten Sie testen?",
+    text: "Hier ist, was ich zeigen kann:\n\n**1. WhatsApp Business**\nMeta-Templates, Nurturing, Warenkorb-Recovery\n\n**2. KI-Telefonie**\nEin-/ausgehende Anrufe, Mensch-Weiterleitung\n\n**3. Stimmklonung**\n3 TTS-Anbieter, Ihre Markenstimme\n\n**4. Flow Builder**\nVisuelle Gesprächslogik, kein Code\n\n**5. Prädiktives Scoring**\n15+ Kriterien, automatisches Routing\n\n**6. 10 Branchen**\nE-Commerce, Medizin, Restaurant, Auto...\n\nWas möchten Sie testen?",
     delay: 2200,
     quickReplies: [
       { label: "WhatsApp Funktionen", value: "whatsapp features" },
@@ -50,7 +50,7 @@ const GENERAL_INTENTS_DE = {
     ],
   },
   "kundenfalle": {
-    text: "Kundenergebnisse nach Branche:\n\n**Zahnarztpraxis** (Genf)\n- 70% weniger No-Shows, 200+ Termine/Monat\n\n**Immobilienagentur** (Paris)\n- 3x mehr qualifizierte Besichtigungen\n\n**Mode-E-Commerce** (Lyon)\n- Kundenservice 85% automatisiert, 4s Antwortzeit\n\n**Restaurant** (Zurich)\n- WhatsApp-Reservierungen +120%\n\n**Autohaus** (Brussel)\n- Lead-Qualifizierung x2, Probefahrten +45%\n\n**Anwaltskanzlei** (Genf)\n- Geplante Beratungen +60%",
+    text: "Kundenergebnisse nach Branche:\n\n**Zahnarztpraxis** (Genf)\n- 70% weniger No-Shows, 200+ Termine/Monat\n\n**Immobilienagentur** (Paris)\n- 3x mehr qualifizierte Besichtigungen\n\n**Mode-E-Commerce** (Lyon)\n- Kundenservice 85% automatisiert, 4s Antwortzeit\n\n**Restaurant** (Zürich)\n- WhatsApp-Reservierungen +120%\n\n**Autohaus** (Brüssel)\n- Lead-Qualifizierung x2, Probefahrten +45%\n\n**Anwaltskanzlei** (Genf)\n- Geplante Beratungen +60%",
     delay: 2400,
     quickReplies: [
       { label: "Meine Branche?", value: "branche" },
@@ -83,7 +83,7 @@ export const generalConfigDE: SimulatorConfig = {
   botName: "AgenticWhatsup",
   botAvatar: "AI",
   welcomeMessage:
-    "Willkommen! Ich bin der KI-Agent von AgenticWhatsup, angetrieben von **Vocalis AI**.\n\nGeben Sie eine Nachricht ein oder nutzen Sie die Vorschlage, um alle unsere Funktionen zu entdecken.",
+    "Willkommen! Ich bin der KI-Agent von AgenticWhatsup, angetrieben von **Vocalis AI**.\n\nGeben Sie eine Nachricht ein oder nutzen Sie die Vorschläge, um alle unsere Funktionen zu entdecken.",
   initialQuickReplies: [
     { label: "Guten Tag!", value: "guten tag" },
     { label: "WhatsApp Funktionen", value: "whatsapp features" },
