@@ -8,7 +8,7 @@ Source: https://agentic-whatsup.com/de/roi
 
 Für KMU mit ≥ 10 verlorenen Leads/Woche
 
-# Holen Sie den Umsatz zurück,die Ihr Team auf WhatsApp verliert
+# Holen Sie die Umsätze zurück,die Ihr Team auf WhatsApp verliert
 
 Jede unbeantwortete Nachricht kann ein verlorener Verkauf sein. Unsere KI antwortet zu 100%, 24/7, qualifiziert Leads und füllt Ihren Kalender — während Ihre Konkurrenten schlafen.
 

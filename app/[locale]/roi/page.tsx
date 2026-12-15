@@ -166,7 +166,7 @@ const COPY: Record<Locale, LandingCopy> = {
   de: {
     hero: {
       badge: "Für KMU mit ≥ 10 verlorenen Leads/Woche",
-      title1: "Holen Sie den Umsatz zurück,",
+      title1: "Holen Sie die Umsätze zurück,",
       title2: "die Ihr Team auf WhatsApp verliert",
       subtitle:
         "Jede unbeantwortete Nachricht kann ein verlorener Verkauf sein. Unsere KI antwortet zu 100%, 24/7, qualifiziert Leads und füllt Ihren Kalender — während Ihre Konkurrenten schlafen.",
