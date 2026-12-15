@@ -40,7 +40,7 @@ const restaurantIntentsNL = {
     ],
   },
   menu: {
-    text: "Hier is het **dagmenu**:\n\n**Voorgerechten:**\n- Pompoensoep met geroosterde hazelnoten — estimation personnalisee\n- Zalm tartaar, avocado, citrus — estimation personnalisee\n- Burrata, heirloom tomaten, pesto — estimation personnalisee\n\n**Hoofdgerechten:**\n- Zeebaarsfilet, safraanrisotto — estimation personnalisee\n- Lamsschouder 7u gestoofd, truffelmousseline — estimation personnalisee\n- Eekhoorntjesbrood risotto, 24 maanden Parmezaan — estimation personnalisee\n\n**Desserts:**\n- Chocolade fondant, vloeibaar hart — estimation personnalisee\n- Tarte tatin, verse room — estimation personnalisee\n- Selectie gerijpte kazen — estimation personnalisee\n\n**Compleet menu** (voor + hoofd + dessert): **estimation personnalisee**",
+    text: "Hier is het **dagmenu**:\n\n**Voorgerechten:**\n- Pompoensoep met geroosterde hazelnoten\n- Zalm tartaar, avocado, citrus\n- Burrata, heirloom tomaten, pesto\n\n**Hoofdgerechten:**\n- Zeebaarsfilet, safraanrisotto\n- Lamsschouder 7u gestoofd, truffelmousseline\n- Eekhoorntjesbrood risotto, 24 maanden Parmezaan\n\n**Desserts:**\n- Chocolade fondant, vloeibaar hart\n- Tarte tatin, verse room\n- Selectie gerijpte kazen\n\n**Compleet menu** (voor + hoofd + dessert): op aanvraag",
     delay: 2400,
     quickReplies: [
       { label: "Wijnkaart", value: "wijnkaart" },
@@ -68,7 +68,7 @@ const restaurantIntentsNL = {
     ],
   },
   afhalen: {
-    text: "Bezorg- en afhaalopties:\n\n**Partnerplatforms:**\n- **Uber Eats** — Levering 25-35 min\n- **Deliveroo** — Levering 20-30 min\n- **Takeaway** — Levering 30-40 min\n\n**Click & Collect:**\n- Hier bestellen, afhalen aan het restaurant\n- Klaar in 20 min\n- -10% op uw bestelling\n\n**Eigen bezorging:**\n- Straal 5 km, minimum estimation personnalisee\n- Bezorgkosten: estimation personnalisee\n- Gratis boven estimation personnalisee\n\nAfhaalkaart beschikbaar 7/7 van 11u30 tot 22u.",
+    text: "Bezorg- en afhaalopties:\n\n**Partnerplatforms:**\n- **Uber Eats** — Levering 25-35 min\n- **Deliveroo** — Levering 20-30 min\n- **Takeaway** — Levering 30-40 min\n\n**Click & Collect:**\n- Hier bestellen, afhalen aan het restaurant\n- Klaar in 20 min\n- -10% op uw bestelling\n\n**Eigen bezorging:**\n- Straal 5 km, minimumbestelling geldt\n- Bezorgkosten: getoond bij het afrekenen\n- Gratis vanaf een minimumbestelling\n\nAfhaalkaart beschikbaar 7/7 van 11u30 tot 22u.",
     delay: 2000,
     quickReplies: [
       { label: "Afhaalbestelling", value: "bestelling" },
@@ -77,7 +77,7 @@ const restaurantIntentsNL = {
     ],
   },
   bestelling: {
-    text: "Laten we uw afhaalbestelling plaatsen!\n\nOnze **best-sellers**:\n\n1. Gourmet truffelburger, huisgemaakte friet — estimation personnalisee\n2. Zalm poke bowl, edamame, avocado — estimation personnalisee\n3. Eekhoorntjesbroodrisotto (vegan mogelijk) — estimation personnalisee\n4. Caesar salade, gegrilde kip — estimation personnalisee\n5. Steak tartaar, dunne frieten — estimation personnalisee\n\n**Lunchformule** (hoofd + drank): estimation personnalisee\n\nGeef uw keuze op en ik bereken het totaal. Betaling via creditcard online of ter plaatse.",
+    text: "Laten we uw afhaalbestelling plaatsen!\n\nOnze **best-sellers**:\n\n1. Gourmet truffelburger, huisgemaakte friet\n2. Zalm poke bowl, edamame, avocado\n3. Eekhoorntjesbroodrisotto (vegan mogelijk)\n4. Caesar salade, gegrilde kip\n5. Steak tartaar, dunne frieten\n\n**Lunchformule** (hoofd + drank): op aanvraag\n\nGeef uw keuze op en ik bereken het totaal. Betaling via creditcard online of ter plaatse.",
     delay: 2200,
     quickReplies: [
       { label: "Burger + friet", value: "bestelling bevestigen" },
@@ -87,7 +87,7 @@ const restaurantIntentsNL = {
     ],
   },
   "bestelling bevestigen": {
-    text: "Bestelling geregistreerd!\n\n**Overzicht:**\n- 1x Gourmet truffelburger — estimation personnalisee\n- 1x Huisgemaakte friet — inbegrepen\n\n**Totaal:** estimation personnalisee\n\n**Ophalen:** Over 20 minuten\n**Adres:** Gastronomielaan 42, 1000 Brussel\n\nBetalingslink verstuurd via WhatsApp.\nU krijgt een melding wanneer het klaar is!",
+    text: "Bestelling geregistreerd!\n\n**Overzicht:**\n- 1x Gourmet truffelburger\n- 1x Huisgemaakte friet — inbegrepen\n\n**Totaal:** getoond bij het afrekenen\n\n**Ophalen:** Over 20 minuten\n**Adres:** Gastronomielaan 42, 1000 Brussel\n\nBetalingslink verstuurd via WhatsApp.\nU krijgt een melding wanneer het klaar is!",
     delay: 1800,
     quickReplies: [
       { label: "Bedankt!", value: "bedankt" },
@@ -112,7 +112,7 @@ const restaurantIntentsNL = {
     ],
   },
   evenement: {
-    text: "Privé-evenementen bij Gourmet IA:\n\n**Onze ruimten:**\n- **Privésalon** — 8-16 personen\n- **Gewelfd zaaltje** — 20-40 personen\n- **Geprivatiseerd terras** — 30-60 personen\n- **Volledig restaurant** — tot 80 personen\n\n**Gelegenheden:**\n- Verjaardagen, huwelijken, verlovingen\n- Seminaries, teambuilding\n- Zakendiner\n\n**Inbegrepen:**\n- Maatwerksteker van de Chef\n- Gepersonaliseerde decoratie\n- Toegewijd bedieningsteam\n- DJ / animatie op aanvraag\n\nBudget vanaf **estimation personnalisee**. Offerte binnen 24u.",
+    text: "Privé-evenementen bij Gourmet IA:\n\n**Onze ruimten:**\n- **Privésalon** — 8-16 personen\n- **Gewelfd zaaltje** — 20-40 personen\n- **Geprivatiseerd terras** — 30-60 personen\n- **Volledig restaurant** — tot 80 personen\n\n**Gelegenheden:**\n- Verjaardagen, huwelijken, verlovingen\n- Seminaries, teambuilding\n- Zakendiner\n\n**Inbegrepen:**\n- Maatwerksteker van de Chef\n- Gepersonaliseerde decoratie\n- Toegewijd bedieningsteam\n- DJ / animatie op aanvraag\n\nOfferte binnen 24u.",
     delay: 2400,
     quickReplies: [
       { label: "Offerte aanvragen", value: "afspraak" },
@@ -121,7 +121,7 @@ const restaurantIntentsNL = {
     ],
   },
   loyaliteit: {
-    text: "Loyaltyprogramma **Gourmet Club**:\n\n**Hoe werkt het:**\n- estimation personnalisee besteed = 1 punt\n- 100 punten = estimation personnalisee korting\n\n**Ledenvoordelen:**\n- Gratis dessert bij inschrijving\n- -15% op uw verjaardag\n- Prioriteitstoegang tot privé-avonden\n- Exclusieve proeverijen (wijnen, seizoensmenus)\n- Prioriteitsreservering in het weekend\n\n**Uw huidige saldo:** Schrijf u in om te beginnen sparen!\n\nGratis inschrijving, direct hier via WhatsApp.",
+    text: "Loyaltyprogramma **Gourmet Club**:\n\n**Hoe werkt het:**\n- Punten bij elke bestelling\n- 100 punten = korting\n\n**Ledenvoordelen:**\n- Gratis dessert bij inschrijving\n- -15% op uw verjaardag\n- Prioriteitstoegang tot privé-avonden\n- Exclusieve proeverijen (wijnen, seizoensmenus)\n- Prioriteitsreservering in het weekend\n\n**Uw huidige saldo:** Schrijf u in om te beginnen sparen!\n\nGratis inschrijving, direct hier via WhatsApp.",
     delay: 2000,
     quickReplies: [
       { label: "Inschrijven", value: "reservering bevestigen" },
@@ -130,7 +130,7 @@ const restaurantIntentsNL = {
     ],
   },
   wijnkaart: {
-    text: "Onze **wijnkaart**:\n\n**Witte wijnen:**\n- Chablis Premier Cru 2021 — estimation personnalisee value\n- Sancerre, Domaine Vacheron — estimation personnalisee value\n- Meursault 2020 — estimation personnalisee value\n\n**Rode wijnen:**\n- Saint-Émilion Grand Cru 2018 — estimation personnalisee value\n- Châteauneuf-du-Pape 2019 — estimation personnalisee value\n- Barolo DOCG 2017 — estimation personnalisee value\n\n**Champagnes:**\n- Veuve Clicquot Brut — estimation personnalisee\n- Dom Pérignon 2012 — estimation personnalisee\n- Ruinart Blanc de Blancs — estimation personnalisee\n\n**Gerechten-wijnbegeleiding:** Onze AI-sommelier stelt de perfecte combinatie voor op basis van uw menu.",
+    text: "Onze **wijnkaart**:\n\n**Witte wijnen:**\n- Chablis Premier Cru 2021\n- Sancerre, Domaine Vacheron\n- Meursault 2020\n\n**Rode wijnen:**\n- Saint-Émilion Grand Cru 2018\n- Châteauneuf-du-Pape 2019\n- Barolo DOCG 2017\n\n**Champagnes:**\n- Veuve Clicquot Brut\n- Dom Pérignon 2012\n- Ruinart Blanc de Blancs\n\n**Gerechten-wijnbegeleiding:** Onze AI-sommelier stelt de perfecte combinatie voor op basis van uw menu.",
     delay: 2200,
     quickReplies: [
       { label: "Begeleiding bij menu", value: "gerecht foto" },
@@ -139,7 +139,7 @@ const restaurantIntentsNL = {
     ],
   },
   vegetarisch: {
-    text: "Vegetarische & veganistische opties:\n\n**Vegetarisch:**\n- Burrata, heirloom tomaten, pesto — estimation personnalisee\n- Eekhoorntjesbroodrisotto, Parmezaan — estimation personnalisee\n- Huisgemaakte gnocchi, salie-botersaus — estimation personnalisee\n- Dunne groententaart van het seizoen — estimation personnalisee\n\n**Veganistisch:**\n- Tofu poke bowl, edamame, avocado — estimation personnalisee\n- Eekhoorntjesbroodrisotto (veganistische versie) — estimation personnalisee\n- Buddha bowl quinoa, geroosterde groenten — estimation personnalisee\n- Huisgemaakt versenfruitsorbetijs — estimation personnalisee\n\n**Op aanvraag:** Onze chef past elk gerecht van de kaart aan. Vermeld het bij de reservering!",
+    text: "Vegetarische & veganistische opties:\n\n**Vegetarisch:**\n- Burrata, heirloom tomaten, pesto\n- Eekhoorntjesbroodrisotto, Parmezaan\n- Huisgemaakte gnocchi, salie-botersaus\n- Dunne groententaart van het seizoen\n\n**Veganistisch:**\n- Tofu poke bowl, edamame, avocado\n- Eekhoorntjesbroodrisotto (veganistische versie)\n- Buddha bowl quinoa, geroosterde groenten\n- Huisgemaakt versenfruitsorbetijs\n\n**Op aanvraag:** Onze chef past elk gerecht van de kaart aan. Vermeld het bij de reservering!",
     delay: 2000,
     quickReplies: [
       { label: "Allergenen?", value: "allergenen" },

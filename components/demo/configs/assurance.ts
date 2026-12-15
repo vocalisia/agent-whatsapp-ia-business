@@ -36,7 +36,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   "sinistre eau": {
-    text: "**Degat des eaux - Etape 2/4**\n\nPour traiter votre declaration :\n\n1\ufe0f\u20e3 Origine de la fuite (toiture, canalisation, voisin...)\n2\ufe0f\u20e3 Pieces touchees\n3\ufe0f\u20e3 Estimation des degats\n4\ufe0f\u20e3 Constat amiable degat des eaux rempli ?\n\n\ud83d\udcdd N'oubliez pas de remplir le **constat amiable** avec votre voisin si applicable.\n\nVotre contrat habitation **HAB-7821** couvre les degats des eaux jusqu'a **15 000 \u20ac**.",
+    text: "**Degat des eaux - Etape 2/4**\n\nPour traiter votre declaration :\n\n1\ufe0f\u20e3 Origine de la fuite (toiture, canalisation, voisin...)\n2\ufe0f\u20e3 Pieces touchees\n3\ufe0f\u20e3 Estimation des degats\n4\ufe0f\u20e3 Constat amiable degat des eaux rempli ?\n\n\ud83d\udcdd N'oubliez pas de remplir le **constat amiable** avec votre voisin si applicable.\n\nVotre contrat habitation **HAB-7821** couvre les degats des eaux jusqu'au plafond du contrat.",
     delay: 2000,
     quickReplies: [
       { label: "\ud83d\udcf7 Envoyer photo", value: "photo sinistre" },
@@ -46,7 +46,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   "sinistre incendie": {
-    text: "**Incendie - Declaration urgente**\n\n\ud83d\udea8 Si l'incendie est en cours, appelez immediatement le **18** ou le **112**.\n\nUne fois en securite :\n1\ufe0f\u20e3 Ne touchez a rien avant le passage de l'expert\n2\ufe0f\u20e3 Conservez les objets endommages\n3\ufe0f\u20e3 Prenez des photos de tous les degats\n\nVotre contrat couvre les degats par incendie jusqu'a **150 000 \u20ac** (valeur a neuf).\n\nUn expert sera missionne sous **48h**.",
+    text: "**Incendie - Declaration urgente**\n\n\ud83d\udea8 Si l'incendie est en cours, appelez immediatement le **18** ou le **112**.\n\nUne fois en securite :\n1\ufe0f\u20e3 Ne touchez a rien avant le passage de l'expert\n2\ufe0f\u20e3 Conservez les objets endommages\n3\ufe0f\u20e3 Prenez des photos de tous les degats\n\nVotre contrat couvre les degats par incendie jusqu'au plafond du contrat.\n\nUn expert sera missionne sous **48h**.",
     delay: 2200,
     quickReplies: [
       { label: "\ud83c\udd98 Assistance urgente", value: "urgence" },
@@ -65,7 +65,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   "photo sinistre": {
-    text: "\ud83d\udcf7 **Analyse photo IA**\n\nEnvoyez-moi une photo du sinistre et notre IA analysera :\n\n\u2022 **Type de degat** detecte automatiquement\n\u2022 **Gravite** estimee (legere / moyenne / severe)\n\u2022 **Cout de reparation** estime\n\u2022 **Couverture** applicable a votre contrat\n\n---\n*Simulation :* \ud83d\udd0d Analyse en cours...\n\n\u2705 **Resultat** :\n\u2022 Type : Choc pare-chocs arriere\n\u2022 Gravite : Moyenne\n\u2022 Estimation : **1 200 \u20ac - 1 800 \u20ac**\n\u2022 Franchise applicable : **300 \u20ac**\n\u2022 Prise en charge estimee : **900 \u20ac - 1 500 \u20ac**\n\nSouhaitez-vous valider cette declaration ?",
+    text: "\ud83d\udcf7 **Analyse photo IA**\n\nEnvoyez-moi une photo du sinistre et notre IA analysera :\n\n\u2022 **Type de degat** detecte automatiquement\n\u2022 **Gravite** estimee (legere / moyenne / severe)\n\u2022 **Cout de reparation** estime\n\u2022 **Couverture** applicable a votre contrat\n\n---\n*Simulation :* \ud83d\udd0d Analyse en cours...\n\n\u2705 **Resultat** :\n\u2022 Type : Choc pare-chocs arriere\n\u2022 Gravite : Moyenne\n\u2022 Estimation : selon votre dossier\n\u2022 Franchise applicable : selon votre dossier\n\u2022 Prise en charge estimee : selon votre dossier\n\nSouhaitez-vous valider cette declaration ?",
     delay: 3000,
     quickReplies: [
       { label: "\u2705 Valider declaration", value: "declarer sinistre" },
@@ -75,7 +75,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   "suivi dossier": {
-    text: "\ud83d\udcca **Suivi de vos dossiers**\n\nVoici l'etat de vos dossiers en cours :\n\n**1. SIN-2026-03-6529** - Degat des eaux\n\u2022 Statut : \ud83d\udfe2 Expert missionne\n\u2022 RDV expert : 22/04/2026 a 10h\n\u2022 Estimation : 3 200 \u20ac\n\n**2. SIN-2026-01-4102** - Bris de glace\n\u2022 Statut : \u2705 Cloture - Rembourse\n\u2022 Montant verse : 450 \u20ac\n\u2022 Date virement : 18/02/2026\n\nPour un dossier specifique, envoyez-moi le **numero de reference** (ex: SIN-2026-XXXX).",
+    text: "\ud83d\udcca **Suivi de vos dossiers**\n\nVoici l'etat de vos dossiers en cours :\n\n**1. SIN-2026-03-6529** - Degat des eaux\n\u2022 Statut : \ud83d\udfe2 Expert missionne\n\u2022 RDV expert : 22/04/2026 a 10h\n\u2022 Estimation : selon votre dossier\n\n**2. SIN-2026-01-4102** - Bris de glace\n\u2022 Statut : \u2705 Cloture - Rembourse\n\u2022 Montant verse : selon votre dossier\n\u2022 Date virement : 18/02/2026\n\nPour un dossier specifique, envoyez-moi le **numero de reference** (ex: SIN-2026-XXXX).",
     delay: 2500,
     quickReplies: [
       { label: "Details dossier 6529", value: "suivi dossier" },
@@ -85,7 +85,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   devis: {
-    text: "\ud83d\udcb0 **Devis instantane**\n\nQuel type d'assurance vous interesse ?\n\n\ud83d\ude97 **Auto** - A partir de 28 \u20ac/mois\n\ud83c\udfe0 **Habitation** - A partir de 12 \u20ac/mois\n\ud83c\udfe5 **Sante / Mutuelle** - A partir de 35 \u20ac/mois\n\ud83d\udcbc **Pro / RC** - A partir de 19 \u20ac/mois\n\u2708\ufe0f **Voyage** - A partir de 8 \u20ac/voyage\n\nJe calcule votre tarif personnalise en 2 minutes !",
+    text: "\ud83d\udcb0 **Devis instantane**\n\nQuel type d'assurance vous interesse ?\n\n\ud83d\ude97 **Auto**\n\ud83c\udfe0 **Habitation**\n\ud83c\udfe5 **Sante / Mutuelle**\n\ud83d\udcbc **Pro / RC**\n\u2708\ufe0f **Voyage**\n\nJe calcule votre tarif personnalise en 2 minutes !",
     delay: 1800,
     quickReplies: [
       { label: "\ud83d\ude97 Devis auto", value: "devis auto" },
@@ -95,7 +95,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   "devis auto": {
-    text: "\ud83d\ude97 **Devis Auto Express**\n\nPour calculer votre tarif, j'ai besoin de :\n\n1\ufe0f\u20e3 Marque et modele du vehicule\n2\ufe0f\u20e3 Annee de mise en circulation\n3\ufe0f\u20e3 Kilometrage annuel\n4\ufe0f\u20e3 Date permis de conduire\n5\ufe0f\u20e3 Bonus/malus actuel\n\n---\n*Simulation* :\n\n\u2705 **Renault Clio V (2023)**\n\u2022 Tiers + : **32 \u20ac/mois**\n\u2022 Tous risques : **48 \u20ac/mois**\n\u2022 Bonus 0.50 applique\n\u2022 Franchise : 300 \u20ac (tiers+) / 150 \u20ac (TR)\n\n\ud83c\udf1f *-15% pour souscription en ligne !*",
+    text: "\ud83d\ude97 **Devis Auto Express**\n\nPour calculer votre tarif, j'ai besoin de :\n\n1\ufe0f\u20e3 Marque et modele du vehicule\n2\ufe0f\u20e3 Annee de mise en circulation\n3\ufe0f\u20e3 Kilometrage annuel\n4\ufe0f\u20e3 Date permis de conduire\n5\ufe0f\u20e3 Bonus/malus actuel\n\n---\n*Simulation* :\n\n\u2705 **Renault Clio V (2023)**\n\u2022 Tiers + : selon votre dossier\n\u2022 Tous risques : selon votre dossier\n\u2022 Bonus 0.50 applique\n\u2022 Franchise : selon votre dossier\n\n\ud83c\udf1f *-15% pour souscription en ligne !*",
     delay: 2500,
     quickReplies: [
       { label: "\u2705 Souscrire en ligne", value: "contrat" },
@@ -105,7 +105,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   "devis habitation": {
-    text: "\ud83c\udfe0 **Devis Habitation Express**\n\nQuelques infos pour votre tarif :\n\n1\ufe0f\u20e3 Type (appartement / maison)\n2\ufe0f\u20e3 Surface en m\u00b2\n3\ufe0f\u20e3 Nombre de pieces\n4\ufe0f\u20e3 Proprietaire ou locataire\n5\ufe0f\u20e3 Systeme d'alarme ?\n\n---\n*Simulation* : Appartement T3, 65m\u00b2, locataire\n\n\u2705 **Formule Essentielle** : 14 \u20ac/mois\n\u2705 **Formule Confort** : 22 \u20ac/mois\n\u2705 **Formule Premium** : 31 \u20ac/mois\n\nGaranties incluses : degat des eaux, incendie, vol, RC.",
+    text: "\ud83c\udfe0 **Devis Habitation Express**\n\nQuelques infos pour votre tarif :\n\n1\ufe0f\u20e3 Type (appartement / maison)\n2\ufe0f\u20e3 Surface en m\u00b2\n3\ufe0f\u20e3 Nombre de pieces\n4\ufe0f\u20e3 Proprietaire ou locataire\n5\ufe0f\u20e3 Systeme d'alarme ?\n\n---\n*Simulation* : Appartement T3, 65m\u00b2, locataire\n\n\u2705 **Formule Essentielle** : selon votre dossier\n\u2705 **Formule Confort** : selon votre dossier\n\u2705 **Formule Premium** : selon votre dossier\n\nGaranties incluses : degat des eaux, incendie, vol, RC.",
     delay: 2500,
     quickReplies: [
       { label: "Comparer formules", value: "garanties" },
@@ -115,7 +115,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   "devis sante": {
-    text: "\ud83c\udfe5 **Devis Sante / Mutuelle**\n\nPour un devis personnalise :\n\n1\ufe0f\u20e3 Nombre de personnes a couvrir\n2\ufe0f\u20e3 Age(s)\n3\ufe0f\u20e3 Regime (salarie, TNS, retraite)\n4\ufe0f\u20e3 Besoins specifiques (optique, dentaire, hospitalisation)\n\n---\n*Simulation* : 1 adulte, 35 ans, salarie\n\n\u2705 **Eco** : 38 \u20ac/mois\n\u2705 **Equilibre** : 55 \u20ac/mois\n\u2705 **Serenite** : 79 \u20ac/mois\n\n\ud83c\udf1f Prise en charge sous 48h, sans delai de carence.",
+    text: "\ud83c\udfe5 **Devis Sante / Mutuelle**\n\nPour un devis personnalise :\n\n1\ufe0f\u20e3 Nombre de personnes a couvrir\n2\ufe0f\u20e3 Age(s)\n3\ufe0f\u20e3 Regime (salarie, TNS, retraite)\n4\ufe0f\u20e3 Besoins specifiques (optique, dentaire, hospitalisation)\n\n---\n*Simulation* : 1 adulte, 35 ans, salarie\n\n\u2705 **Eco** : selon votre dossier\n\u2705 **Equilibre** : selon votre dossier\n\u2705 **Serenite** : selon votre dossier\n\n\ud83c\udf1f Prise en charge sous 48h, sans delai de carence.",
     delay: 2500,
     quickReplies: [
       { label: "Comparer formules", value: "garanties" },
@@ -125,7 +125,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   "devis pro": {
-    text: "\ud83d\udcbc **Devis Professionnel / RC Pro**\n\nVotre activite necessite une couverture adaptee :\n\n1\ufe0f\u20e3 Type d'activite (conseil, BTP, commerce...)\n2\ufe0f\u20e3 Chiffre d'affaires annuel\n3\ufe0f\u20e3 Nombre de salaries\n4\ufe0f\u20e3 Couvertures souhaitees\n\n---\n*Simulation* : Consultant IT, CA 120K\u20ac, 1 personne\n\n\u2705 **RC Pro** : 22 \u20ac/mois\n\u2705 **RC Pro + Cyber** : 38 \u20ac/mois\n\u2705 **Pack Integral** : 55 \u20ac/mois\n\nProtegez votre activite des aujourd'hui.",
+    text: "\ud83d\udcbc **Devis Professionnel / RC Pro**\n\nVotre activite necessite une couverture adaptee :\n\n1\ufe0f\u20e3 Type d'activite (conseil, BTP, commerce...)\n2\ufe0f\u20e3 Chiffre d'affaires annuel\n3\ufe0f\u20e3 Nombre de salaries\n4\ufe0f\u20e3 Couvertures souhaitees\n\n---\n*Simulation* : Consultant IT, 1 personne\n\n\u2705 **RC Pro** : selon votre dossier\n\u2705 **RC Pro + Cyber** : selon votre dossier\n\u2705 **Pack Integral** : selon votre dossier\n\nProtegez votre activite des aujourd'hui.",
     delay: 2500,
     quickReplies: [
       { label: "Garanties RC Pro", value: "garanties" },
@@ -134,7 +134,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   contrat: {
-    text: "\ud83d\udcc4 **Vos contrats AssurPlus**\n\n**1. Auto - Tous Risques** (n\u00b0 AP-AUT-782341)\n\u2022 Vehicule : Renault Clio V\n\u2022 Echeance : 15/09/2026\n\u2022 Prime : 576 \u20ac/an (48 \u20ac/mois)\n\u2022 Bonus : 0.50\n\n**2. Habitation - Confort** (n\u00b0 AP-HAB-7821)\n\u2022 Adresse : 12 rue des Lilas, 75011 Paris\n\u2022 Echeance : 01/01/2027\n\u2022 Prime : 264 \u20ac/an (22 \u20ac/mois)\n\nVous pouvez telecharger vos contrats ou les modifier en ligne.",
+    text: "\ud83d\udcc4 **Vos contrats AssurPlus**\n\n**1. Auto - Tous Risques** (n\u00b0 AP-AUT-782341)\n\u2022 Vehicule : Renault Clio V\n\u2022 Echeance : 15/09/2026\n\u2022 Prime : selon votre dossier\n\u2022 Bonus : 0.50\n\n**2. Habitation - Confort** (n\u00b0 AP-HAB-7821)\n\u2022 Adresse : 12 rue des Lilas, 75011 Paris\n\u2022 Echeance : 01/01/2027\n\u2022 Prime : selon votre dossier\n\nVous pouvez telecharger vos contrats ou les modifier en ligne.",
     delay: 2200,
     quickReplies: [
       { label: "\ud83d\udcbe Telecharger contrat", value: "contrat" },
@@ -184,7 +184,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   paiement: {
-    text: "\ud83d\udcb3 **Paiement & Echeances**\n\n**Prochain prelevement** :\n\u2022 Date : 01/05/2026\n\u2022 Montant : **70 \u20ac** (auto 48\u20ac + habitation 22\u20ac)\n\u2022 Moyen : CB se terminant par ****4521\n\n**Historique recent** :\n\u2022 01/04/2026 : 70 \u20ac \u2705\n\u2022 01/03/2026 : 70 \u20ac \u2705\n\u2022 01/02/2026 : 70 \u20ac \u2705\n\n**Options** :\n\u2022 Mensuel / Trimestriel / Annuel\n\u2022 Prelevement ou CB\n\u2022 Echeancier possible en cas de difficulte",
+    text: "\ud83d\udcb3 **Paiement & Echeances**\n\n**Prochain prelevement** :\n\u2022 Date : 01/05/2026\n\u2022 Montant : selon votre dossier\n\u2022 Moyen : CB se terminant par ****4521\n\n**Historique recent** :\n\u2022 01/04/2026 : payé \u2705\n\u2022 01/03/2026 : payé \u2705\n\u2022 01/02/2026 : payé \u2705\n\n**Options** :\n\u2022 Mensuel / Trimestriel / Annuel\n\u2022 Prelevement ou CB\n\u2022 Echeancier possible en cas de difficulte",
     delay: 2000,
     quickReplies: [
       { label: "Modifier moyen paiement", value: "modification contrat" },
@@ -204,7 +204,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   garanties: {
-    text: "\ud83d\udee1\ufe0f **Vos garanties - Contrat Tous Risques**\n\n**Couvertures incluses** :\n\u2022 \u2705 Responsabilite civile (illimitee)\n\u2022 \u2705 Dommages tous accidents\n\u2022 \u2705 Vol et tentative de vol\n\u2022 \u2705 Incendie et explosion\n\u2022 \u2705 Bris de glace\n\u2022 \u2705 Catastrophe naturelle\n\u2022 \u2705 Protection juridique (15 000 \u20ac)\n\u2022 \u2705 Assistance 0 km\n\n**Plafonds** :\n\u2022 Dommages materiels : **150 000 \u20ac**\n\u2022 Corporels : **Illimite**\n\u2022 Objets transportes : **1 500 \u20ac**",
+    text: "\ud83d\udee1\ufe0f **Vos garanties - Contrat Tous Risques**\n\n**Couvertures incluses** :\n\u2022 \u2705 Responsabilite civile (illimitee)\n\u2022 \u2705 Dommages tous accidents\n\u2022 \u2705 Vol et tentative de vol\n\u2022 \u2705 Incendie et explosion\n\u2022 \u2705 Bris de glace\n\u2022 \u2705 Catastrophe naturelle\n\u2022 \u2705 Protection juridique\n\u2022 \u2705 Assistance 0 km\n\n**Plafonds** :\n\u2022 Dommages materiels : selon votre dossier\n\u2022 Corporels : **Illimite**\n\u2022 Objets transportes : selon votre dossier",
     delay: 2200,
     quickReplies: [
       { label: "Ma franchise", value: "franchise" },
@@ -214,7 +214,7 @@ const ASSURANCE_INTENTS = {
     ],
   },
   franchise: {
-    text: "\ud83d\udcca **Franchise - Explication**\n\nLa franchise est le montant qui reste a votre charge lors d'un sinistre.\n\n**Vos franchises actuelles** :\n\n\ud83d\ude97 **Auto (Tous Risques)** :\n\u2022 Dommages : **150 \u20ac**\n\u2022 Vol : **300 \u20ac**\n\u2022 Bris de glace : **0 \u20ac** (franchise offerte)\n\n\ud83c\udfe0 **Habitation (Confort)** :\n\u2022 Degat des eaux : **200 \u20ac**\n\u2022 Vol : **300 \u20ac**\n\u2022 Catastrophe naturelle : **380 \u20ac** (fixe par arrete)\n\n\ud83d\udca1 **Astuce** : Augmenter votre franchise de 150 \u20ac peut reduire votre prime de **10-15%**.",
+    text: "\ud83d\udcca **Franchise - Explication**\n\nLa franchise est le montant qui reste a votre charge lors d'un sinistre.\n\n**Vos franchises actuelles** :\n\n\ud83d\ude97 **Auto (Tous Risques)** :\n\u2022 Dommages : selon votre dossier\n\u2022 Vol : selon votre dossier\n\u2022 Bris de glace : franchise offerte\n\n\ud83c\udfe0 **Habitation (Confort)** :\n\u2022 Degat des eaux : selon votre dossier\n\u2022 Vol : selon votre dossier\n\u2022 Catastrophe naturelle : fixée par arrêté\n\n\ud83d\udca1 **Astuce** : Augmenter votre franchise peut reduire votre prime de **10-15%**.",
     delay: 2200,
     quickReplies: [
       { label: "Modifier franchise", value: "modification contrat" },

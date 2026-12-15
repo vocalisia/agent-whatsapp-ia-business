@@ -61,7 +61,7 @@ const MEDICAL_INTENTS: Record<string, BotResponse> = {
     ],
   },
   teleconsultation: {
-    text: "\ud83d\udcf9 **Teleconsultation video**\n\nConsultez un medecin depuis chez vous :\n\n**Disponibilites teleconsultation :**\n\u2022 Dr. Martin — Aujourd'hui 17h, Demain 9h\n\u2022 Dr. Faure — Demain 14h, 16h30\n\n**Deroulement :**\n1\ufe0f\u20e3 Reservez un creneau\n2\ufe0f\u20e3 Lien video envoye par WhatsApp 10 min avant\n3\ufe0f\u20e3 Consultation securisee (15-20 min)\n4\ufe0f\u20e3 Ordonnance + compte-rendu envoyes apres\n\n**Tarif :** 25\u20ac (secteur 1) — Tiers payant possible\n**Remboursement :** 70% Secu + complement mutuelle\n\nQuel creneau vous convient ?",
+    text: "\ud83d\udcf9 **Teleconsultation video**\n\nConsultez un medecin depuis chez vous :\n\n**Disponibilites teleconsultation :**\n\u2022 Dr. Martin — Aujourd'hui 17h, Demain 9h\n\u2022 Dr. Faure — Demain 14h, 16h30\n\n**Deroulement :**\n1\ufe0f\u20e3 Reservez un creneau\n2\ufe0f\u20e3 Lien video envoye par WhatsApp 10 min avant\n3\ufe0f\u20e3 Consultation securisee (15-20 min)\n4\ufe0f\u20e3 Ordonnance + compte-rendu envoyes apres\n\n**Tarif :** conventionné (secteur 1) — Tiers payant possible\n**Remboursement :** 70% Secu + complement mutuelle\n\nQuel creneau vous convient ?",
     delay: 2200,
     quickReplies: [
       { label: "Dr. Martin 17h", value: "confirmer rdv med" },
@@ -100,7 +100,7 @@ const MEDICAL_INTENTS: Record<string, BotResponse> = {
     ],
   },
   "carte vitale": {
-    text: "\ud83d\udcb3 **Carte Vitale & Securite Sociale**\n\n**Votre carte Vitale :**\n\u2022 N\u00b0 Secu : 1 85 12 75 XXX XXX XX\n\u2022 Statut : \u2705 Active\n\u2022 Mise a jour : 12/2025\n\n**Remboursements :**\n\u2022 Consultation medecin traitant : 70% (25\u20ac)\n\u2022 Specialiste avec adressage : 70%\n\u2022 Teleconsultation : 70% (meme tarif)\n\u2022 Analyses labo : 60-100%\n\n**Tiers payant :**\n\u2022 Active sur votre dossier\n\u2022 Pas d'avance de frais Secu\n\u2022 Complement mutuelle selon contrat\n\n\ud83d\udca1 Pensez a mettre a jour votre carte en pharmacie chaque trimestre.",
+    text: "\ud83d\udcb3 **Carte Vitale & Securite Sociale**\n\n**Votre carte Vitale :**\n\u2022 N\u00b0 Secu : 1 85 12 75 XXX XXX XX\n\u2022 Statut : \u2705 Active\n\u2022 Mise a jour : 12/2025\n\n**Remboursements :**\n\u2022 Consultation medecin traitant : 70%\n\u2022 Specialiste avec adressage : 70%\n\u2022 Teleconsultation : 70% (meme tarif)\n\u2022 Analyses labo : 60-100%\n\n**Tiers payant :**\n\u2022 Active sur votre dossier\n\u2022 Pas d'avance de frais Secu\n\u2022 Complement mutuelle selon contrat\n\n\ud83d\udca1 Pensez a mettre a jour votre carte en pharmacie chaque trimestre.",
     delay: 2000,
     quickReplies: [
       { label: "Prendre RDV", value: "prise rdv" },
@@ -149,7 +149,7 @@ const MEDICAL_INTENTS: Record<string, BotResponse> = {
     ],
   },
   "annuler rdv": {
-    text: "\ud83d\udcc5 **Annuler / Reporter un rendez-vous**\n\nVos prochains RDV :\n\n**1. Dr. Martin** — Lun 21/04 a 09:00\n**2. Dr. Leroy** — Mar 29/04 a 15:00\n\n**Options :**\n\u2022 \u274c **Annuler** — Le creneau sera libere pour un autre patient\n\u2022 \ud83d\udd04 **Reporter** — Choisir un nouveau creneau\n\n\u26a0\ufe0f Merci d'annuler **au moins 24h a l'avance**.\nAu-dela de 3 absences non excusees, une penalite de 20\u20ac pourra s'appliquer.\n\nQuel RDV souhaitez-vous modifier ?",
+    text: "\ud83d\udcc5 **Annuler / Reporter un rendez-vous**\n\nVos prochains RDV :\n\n**1. Dr. Martin** — Lun 21/04 a 09:00\n**2. Dr. Leroy** — Mar 29/04 a 15:00\n\n**Options :**\n\u2022 \u274c **Annuler** — Le creneau sera libere pour un autre patient\n\u2022 \ud83d\udd04 **Reporter** — Choisir un nouveau creneau\n\n\u26a0\ufe0f Merci d'annuler **au moins 24h a l'avance**.\nAu-dela de 3 absences non excusees, une pénalité pourra s'appliquer.\n\nQuel RDV souhaitez-vous modifier ?",
     delay: 2000,
     quickReplies: [
       { label: "Annuler Dr. Martin", value: "annuler rdv" },

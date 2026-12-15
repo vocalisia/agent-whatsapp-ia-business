@@ -15,7 +15,7 @@ const IMMOBILIER_INTENTS = {
     ],
   },
   "property search": {
-    text: "Let's start your personalized search.\n\nTo find the best properties, I need a few criteria:\n\n**Budget:** What is your maximum budget?\n**Type:** Apartment, house, villa, loft?\n**Area:** Minimum square footage?\n**Location:** Which city or neighborhood?\n**Bedrooms:** How many bedrooms?\n\nFor example: *\"3-bedroom apartment, 80m2, London Zone 2, budget estimation personnalisee\"*",
+    text: "Let's start your personalized search.\n\nTo find the best properties, I need a few criteria:\n\n**Budget:** What is your maximum budget?\n**Type:** Apartment, house, villa, loft?\n**Area:** Minimum square footage?\n**Location:** Which city or neighborhood?\n**Bedrooms:** How many bedrooms?\n\nFor example: *\"3-bedroom apartment, 80m2, London Zone 2\"*",
     delay: 2000,
     quickReplies: [
       { label: "Apt London < 500K", value: "listings" },
@@ -54,7 +54,7 @@ const IMMOBILIER_INTENTS = {
     ],
   },
   financing: {
-    text: "**Mortgage simulation**\n\nDefault parameters:\n- Rate: 5.25% over 25 years\n- Recommended deposit: 10% minimum\n- Insurance: 0.34%/year\n\n**Example for estimation personnalisee:**\n- Monthly payment: estimation personnalisee\n- Total cost: estimation personnalisee\n- Minimum deposit: estimation personnalisee\n\nOur **partner banks**: Halifax, Nationwide, Barclays, HSBC\n\nTell me your budget and I'll simulate for you!",
+    text: "**Mortgage simulation**\n\nDefault parameters:\n- Rate: 5.25% over 25 years\n- Recommended deposit: 10% minimum\n- Insurance: 0.34%/year\n\n**Example:**\n- Monthly payment: based on your case\n- Total cost: based on your case\n- Minimum deposit: based on your case\n\nOur **partner banks**: Halifax, Nationwide, Barclays, HSBC\n\nTell me your budget and I'll simulate for you!",
     delay: 2000,
     quickReplies: [
       { label: "Simulate 250K", value: "financing" },
@@ -94,7 +94,7 @@ const IMMOBILIER_INTENTS = {
     ],
   },
   listings: {
-    text: "**Available properties matching your criteria:**\n\n1. **2-bed apt - Islington** - 72m2\n   Price: estimation personnalisee | estimation personnalisee\n   2 bed, balcony, storage, fully renovated\n\n2. **4-bed house - Wimbledon** - 130m2\n   Price: estimation personnalisee | 200m2 garden\n   4 bed, garage, near tube\n\n3. **Studio - Marylebone** - 28m2\n   Price: estimation personnalisee | ideal investment\n   Rental yield: 4.2%\n\n4. **Loft - Hackney** - 95m2\n   Price: estimation personnalisee | industrial style\n   30m2 terrace, parking\n\n5 more properties available. Which one interests you?",
+    text: "**Available properties matching your criteria:**\n\n1. **2-bed apt - Islington** - 72m2\n   Price: on request\n   2 bed, balcony, storage, fully renovated\n\n2. **4-bed house - Wimbledon** - 130m2\n   Price: on request | 200m2 garden\n   4 bed, garage, near tube\n\n3. **Studio - Marylebone** - 28m2\n   Price: on request | ideal investment\n   Rental yield: 4.2%\n\n4. **Loft - Hackney** - 95m2\n   Price: on request | industrial style\n   30m2 terrace, parking\n\n5 more properties available. Which one interests you?",
     delay: 2200,
     quickReplies: [
       { label: "View Islington apt", value: "visit" },
@@ -124,7 +124,7 @@ const IMMOBILIER_INTENTS = {
     ],
   },
   investment: {
-    text: "**Buy-to-let investment opportunities**\n\n**Top 3 this month:**\n\n1. **Studio - Bethnal Green** - 22m2 - estimation personnalisee\n   Estimated rent: estimation personnalisee\n   Gross yield: **5.8%**\n\n2. **1-bed - Leeds** - 42m2 - estimation personnalisee\n   Estimated rent: estimation personnalisee\n   Gross yield: **7.2%**\n\n3. **Studio - Manchester** - 30m2 - estimation personnalisee\n   Estimated rent: estimation personnalisee\n   Gross yield: **7.1%**\n\nWe analyze: yield, tax efficiency, capital growth, rental demand.\n\nWhat type of investment interests you?",
+    text: "**Buy-to-let investment opportunities**\n\n**Top 3 this month:**\n\n1. **Studio - Bethnal Green** - 22m2\n   Estimated rent: on request\n   Gross yield: **5.8%**\n\n2. **1-bed - Leeds** - 42m2\n   Estimated rent: on request\n   Gross yield: **7.2%**\n\n3. **Studio - Manchester** - 30m2\n   Estimated rent: on request\n   Gross yield: **7.1%**\n\nWe analyze: yield, tax efficiency, capital growth, rental demand.\n\nWhat type of investment interests you?",
     delay: 2200,
     quickReplies: [
       { label: "Furnished lettings", value: "investment" },
@@ -134,7 +134,7 @@ const IMMOBILIER_INTENTS = {
     ],
   },
   rental: {
-    text: "**Rental search**\n\nAvailable properties to rent:\n\n1. **2-bed furnished - Shoreditch** - 65m2\n   Rent: estimation personnalisee all inclusive\n   Available May 1st\n\n2. **3-bed unfurnished - Clapham** - 85m2\n   Rent: estimation personnalisee excl. bills\n   Available immediately\n\n3. **Studio - Brixton** - 25m2\n   Rent: estimation personnalisee all inclusive\n   Available May 15th\n\n**Tenant file**: last 3 payslips, tax return, photo ID, guarantor (or deposit guarantee scheme).\n\nWhich property interests you?",
+    text: "**Rental search**\n\nAvailable properties to rent:\n\n1. **2-bed furnished - Shoreditch** - 65m2\n   Rent: on request\n   Available May 1st\n\n2. **3-bed unfurnished - Clapham** - 85m2\n   Rent: on request\n   Available immediately\n\n3. **Studio - Brixton** - 25m2\n   Rent: on request\n   Available May 15th\n\n**Tenant file**: last 3 payslips, tax return, photo ID, guarantor (or deposit guarantee scheme).\n\nWhich property interests you?",
     delay: 2000,
     quickReplies: [
       { label: "View Shoreditch apt", value: "visit" },
@@ -144,7 +144,7 @@ const IMMOBILIER_INTENTS = {
     ],
   },
   "energy rating": {
-    text: "**Mandatory property surveys**\n\n**Energy Performance Certificate (EPC):**\n- Rating A to G (F and G = poor energy efficiency)\n- Required for sale AND rental\n- Validity: 10 years\n\n**Other required surveys:**\n- Structural survey\n- Damp and timber report\n- Electrical installation report\n- Gas safety certificate\n- Environmental search\n- Flood risk assessment\n\n**Average cost full survey pack:** 500-estimation personnalisee\n\nOur partner surveyors can visit within 48 hours.",
+    text: "**Mandatory property surveys**\n\n**Energy Performance Certificate (EPC):**\n- Rating A to G (F and G = poor energy efficiency)\n- Required for sale AND rental\n- Validity: 10 years\n\n**Other required surveys:**\n- Structural survey\n- Damp and timber report\n- Electrical installation report\n- Gas safety certificate\n- Environmental search\n- Flood risk assessment\n\n**Average cost full survey pack:** based on your case\n\nOur partner surveyors can visit within 48 hours.",
     delay: 2000,
     quickReplies: [
       { label: "Book surveyor", value: "agent appointment" },
@@ -164,7 +164,7 @@ const IMMOBILIER_INTENTS = {
     ],
   },
   costs: {
-    text: "**Breakdown of purchase costs**\n\n**For a property at estimation personnalisee:**\n\n- **Stamp duty**: audit gratuit (2.5% average)\n  - Based on SDLT bands\n\n- **Legal fees**: 2,000-estimation personnalisee\n  (solicitor/conveyancer)\n\n- **Survey**: 500-estimation personnalisee\n\n- **Mortgage fees**: audit gratuit\n  (arrangement + valuation)\n\n- **Agency fee**: included in listed price\n\n**Total to budget: audit gratuit**\n\nFirst-time buyer? Stamp duty relief may apply.",
+    text: "**Breakdown of purchase costs**\n\n**For a property:**\n\n- **Stamp duty**: audit gratuit (2.5% average)\n  - Based on SDLT bands\n\n- **Legal fees**: based on your case\n  (solicitor/conveyancer)\n\n- **Survey**: based on your case\n\n- **Mortgage fees**: audit gratuit\n  (arrangement + valuation)\n\n- **Agency fee**: included in listed price\n\n**Total to budget: audit gratuit**\n\nFirst-time buyer? Stamp duty relief may apply.",
     delay: 2000,
     quickReplies: [
       { label: "Simulate total mortgage", value: "financing" },

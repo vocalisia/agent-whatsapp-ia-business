@@ -16,7 +16,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   "order tracking": {
-    text: "Sure! Here is the status of your last order:\n\n**Order #MC-78432**\n- Black Elegance Dress (M) — estimation personnalisee\n- Camel Leather Bag — estimation personnalisee\n\n**Status:** Out for delivery\n**Carrier:** Colissimo\n**Tracking no:** 8R12345678901\n**Estimated delivery:** Tomorrow before 6pm\n\nAnything else I can help with?",
+    text: "Sure! Here is the status of your last order:\n\n**Order #MC-78432**\n- Black Elegance Dress (M)\n- Camel Leather Bag\n\n**Status:** Out for delivery\n**Carrier:** Colissimo\n**Tracking no:** 8R12345678901\n**Estimated delivery:** Tomorrow before 6pm\n\nAnything else I can help with?",
     delay: 1500,
     quickReplies: [
       { label: "Change address", value: "delivery" },
@@ -49,7 +49,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   stock: {
-    text: "Checking availability for you...\n\nHere are our **best-sellers in stock**:\n\n- **Black Elegance Dress** — estimation personnalisee (S, M, L)\n- **Parisienne Blazer** — estimation personnalisee (M, L, XL)\n- **Raw Slim Jeans** — estimation personnalisee (36, 38, 40, 42)\n- **Ivory Cashmere Sweater** — estimation personnalisee (S, M) *last pieces!*\n\nWhich item interests you?",
+    text: "Checking availability for you...\n\nHere are our **best-sellers in stock**:\n\n- **Black Elegance Dress** (S, M, L)\n- **Parisienne Blazer** (M, L, XL)\n- **Raw Slim Jeans** (36, 38, 40, 42)\n- **Ivory Cashmere Sweater** (S, M) *last pieces!*\n\nWhich item interests you?",
     delay: 1200,
     quickReplies: [
       { label: "Elegance Dress", value: "catalogue" },
@@ -82,7 +82,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   delivery: {
-    text: "**ModaChic delivery options:**\n\n- **Standard** (3-5 days): Free available after audit\n- **Express** (24h): estimation personnalisee\n- **Pick-up point** (2-4 days): Free available after audit\n- **Same-day Paris**: estimation personnalisee (order before 2pm)\n\n**Zones:** Metropolitan France, Belgium, Switzerland, Luxembourg\n**Tracking:** SMS + email at every step\n\nIs your order currently in progress?",
+    text: "**ModaChic delivery options:**\n\n- **Standard** (3-5 days): Free above a minimum order\n- **Express** (24h): shown at checkout\n- **Pick-up point** (2-4 days): Free above a minimum order\n- **Same-day Paris**: shown at checkout (order before 2pm)\n\n**Zones:** Metropolitan France, Belgium, Switzerland, Luxembourg\n**Tracking:** SMS + email at every step\n\nIs your order currently in progress?",
     delay: 1300,
     quickReplies: [
       { label: "Track my order", value: "order tracking" },
@@ -93,7 +93,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   payment: {
-    text: "**Accepted payment methods:**\n\n- Credit/debit card (Visa, Mastercard, Amex)\n- PayPal\n- Apple Pay / Google Pay\n- Klarna — Pay in **3 installments, interest-free** available after audit\n- Bank transfer\n- ModaChic gift card\n\n**100% secure payment** (3D Secure, SSL encryption)\n\nNeed help completing your order?",
+    text: "**Accepted payment methods:**\n\n- Credit/debit card (Visa, Mastercard, Amex)\n- PayPal\n- Apple Pay / Google Pay\n- Klarna — Pay in **3 installments, interest-free**\n- Bank transfer\n- ModaChic gift card\n\n**100% secure payment** (3D Secure, SSL encryption)\n\nNeed help completing your order?",
     delay: 1100,
     quickReplies: [
       { label: "Pay in 3 installments", value: "payment" },
@@ -104,7 +104,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   complaint: {
-    text: "I'm sorry for the inconvenience. Your satisfaction is our priority.\n\n**Your complaint has been logged:**\n- **Ref:** REC-MC-2026-04-1847\n- **Priority:** High\n- **Response time:** Within 2 hours maximum\n\nA senior advisor will take care of your case. In the meantime, may I offer you a **estimation personnalisee voucher** as a gesture of goodwill?",
+    text: "I'm sorry for the inconvenience. Your satisfaction is our priority.\n\n**Your complaint has been logged:**\n- **Ref:** REC-MC-2026-04-1847\n- **Priority:** High\n- **Response time:** Within 2 hours maximum\n\nA senior advisor will take care of your case. In the meantime, may I offer you a **voucher** as a gesture of goodwill?",
     delay: 1600,
     quickReplies: [
       { label: "Accept voucher", value: "promo code" },
@@ -115,7 +115,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   "after-sales": {
-    text: "**ModaChic After-Sales Service:**\n\nOur support team is available **7 days a week, 8am to 10pm**.\n\nI can help you with:\n- Order tracking and modifications\n- Returns and exchanges\n- Quality issues\n- Billing and refunds\n- Loyalty program (your points: **2,450 pts** = estimation personnalisee)\n\nWhat would you like to do?",
+    text: "**ModaChic After-Sales Service:**\n\nOur support team is available **7 days a week, 8am to 10pm**.\n\nI can help you with:\n- Order tracking and modifications\n- Returns and exchanges\n- Quality issues\n- Billing and refunds\n- Loyalty program (your points: **2,450 pts**)\n\nWhat would you like to do?",
     delay: 1200,
     quickReplies: [
       { label: "My loyalty points", value: "after-sales" },
@@ -137,7 +137,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   catalogue: {
-    text: "Discover our **ModaChic collections**:\n\n**Spring 2026 New Arrivals:**\n- Provence Floral Dress — estimation personnalisee\n- Natural Linen Blazer — estimation personnalisee\n- Gold Sandals — estimation personnalisee\n\n**Best-sellers:**\n- Black Elegance Dress — estimation personnalisee\n- Raw Slim Jeans — estimation personnalisee\n- Camel Leather Bag — estimation personnalisee\n\n**Code SPRING26** for -20% on new arrivals!\n\nWhich item interests you?",
+    text: "Discover our **ModaChic collections**:\n\n**Spring 2026 New Arrivals:**\n- Provence Floral Dress\n- Natural Linen Blazer\n- Gold Sandals\n\n**Best-sellers:**\n- Black Elegance Dress\n- Raw Slim Jeans\n- Camel Leather Bag\n\n**Code SPRING26** for -20% on new arrivals!\n\nWhich item interests you?",
     delay: 1500,
     quickReplies: [
       { label: "New arrivals", value: "catalogue" },
@@ -148,7 +148,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   "abandoned cart": {
-    text: "I noticed you have items in your cart!\n\n**Your ModaChic cart:**\n- Parisienne Blazer (M) — estimation personnalisee\n- Bordeaux Silk Scarf — estimation personnalisee\n\n**Total:** estimation personnalisee\n**With SPRING26:** ~~194.00~~ **estimation personnalisee** (-20%)\n\nYour code expires in **2 hours**. Would you like to complete your order?",
+    text: "I noticed you have items in your cart!\n\n**Your ModaChic cart:**\n- Parisienne Blazer (M)\n- Bordeaux Silk Scarf\n\n**Total:** shown at checkout\n**With SPRING26:** -20%\n\nYour code expires in **2 hours**. Would you like to complete your order?",
     delay: 1600,
     quickReplies: [
       { label: "Complete order", value: "payment" },
@@ -169,7 +169,7 @@ const ECOMMERCE_INTENTS = {
   },
 
   wishlist: {
-    text: "Your **ModaChic wishlist**:\n\n1. Camel Wool Coat — estimation personnalisee *(-50% flash sale!)*\n2. Black Chelsea Boots — estimation personnalisee\n3. Grey Cashmere Scarf — estimation personnalisee\n\n**Alert:** The Camel Wool Coat is on sale at **estimation personnalisee**! Only 3 left in stock.\n\nWould you like to add it to your cart?",
+    text: "Your **ModaChic wishlist**:\n\n1. Camel Wool Coat *(-50% flash sale!)*\n2. Black Chelsea Boots\n3. Grey Cashmere Scarf\n\n**Alert:** The Camel Wool Coat is on sale! Only 3 left in stock.\n\nWould you like to add it to your cart?",
     delay: 1300,
     quickReplies: [
       { label: "Add to cart", value: "payment" },

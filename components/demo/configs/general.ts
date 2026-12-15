@@ -9,7 +9,7 @@ const GENERAL_INTENTS = {
       { label: "Comment ca marche ?", value: "comment ca marche" },
       { label: "WhatsApp features", value: "whatsapp features" },
       { label: "Telephonie IA", value: "telephonie" },
-      { label: "Cadrage", value: "budget" },
+      { label: "Devis", value: "budget" },
     ],
   },
   salut: {
@@ -18,7 +18,7 @@ const GENERAL_INTENTS = {
     quickReplies: [
       { label: "Fonctionnalites", value: "comment ca marche" },
       { label: "Clonage vocal", value: "clonage vocal" },
-      { label: "Cadrage", value: "budget" },
+      { label: "Devis", value: "budget" },
     ],
   },
   "comment ca marche": {
@@ -28,7 +28,7 @@ const GENERAL_INTENTS = {
       { label: "Flow Builder ?", value: "flow builder" },
       { label: "Clonage vocal", value: "clonage vocal" },
       { label: "Automatisation", value: "automatisation" },
-      { label: "Cadrage", value: "budget" },
+      { label: "Devis", value: "budget" },
     ],
   },
   photo: {
@@ -36,7 +36,7 @@ const GENERAL_INTENTS = {
     delay: 1800,
     quickReplies: [
       { label: "Vocal aussi ?", value: "vocal" },
-      { label: "Cadrage", value: "budget" },
+      { label: "Devis", value: "budget" },
     ],
   },
   demo: {
@@ -62,11 +62,11 @@ const GENERAL_INTENTS = {
     delay: 2000,
     quickReplies: [
       { label: "Prendre RDV", value: "rdv" },
-      { label: "Cadrage", value: "budget" },
+      { label: "Devis", value: "budget" },
     ],
   },
   financement: {
-    text: "**Simulateur de financement IA** — exemples en temps reel :\n\n**Immobilier** (taux actuel 3.45%)\n- Budget estimation personnalisee sur 25 ans\n  → Mensualite : **estimation personnalisee**\n  → Apport minimum : estimation personnalisee\n- Budget estimation personnalisee sur 20 ans\n  → Mensualite : **estimation personnalisee**\n  → Apport minimum : estimation personnalisee\n\n**Automobile** (TAEG 4.9%)\n- Vehicule estimation personnalisee — Credit 48 mois\n  → Mensualite : **estimation personnalisee**\n- Vehicule estimation personnalisee — LOA 36 mois\n  → Loyer : **estimation personnalisee** + option d'achat\n\n**Formation / Coaching** (financement CPF)\n- Programme estimation personnalisee → estimation personnalisee reste a charge via CPF\n- Paiement 3x sans frais : **estimation personnalisee x 3**\n\nL'agent calcule **en temps reel** selon le montant, la duree et le profil du client. Quelle simulation vous interesse ?",
+    text: "**Simulateur de financement IA** — exemples en temps reel :\n\n**Immobilier** (taux actuel 3.45%)\n- Achat sur 25 ans\n  → Mensualite : selon votre dossier\n  → Apport minimum : selon votre dossier\n- Achat sur 20 ans\n  → Mensualite : selon votre dossier\n  → Apport minimum : selon votre dossier\n\n**Automobile** (TAEG 4.9%)\n- Véhicule : Credit 48 mois\n  → Mensualite : selon votre dossier\n- Véhicule : LOA 36 mois\n  → Loyer : selon votre dossier, avec option d'achat\n\n**Formation / Coaching** (financement CPF)\n- Programme finançable via CPF, selon vos droits\n- Paiement 3x sans frais\n\nL'agent calcule **en temps reel** selon le montant, la duree et le profil du client. Quelle simulation vous interesse ?",
     delay: 2400,
     quickReplies: [
       { label: "Simulation immo", value: "financement" },
@@ -99,7 +99,7 @@ export const generalConfig: SimulatorConfig = {
     { label: "WhatsApp features", value: "whatsapp features" },
     { label: "Telephonie IA", value: "telephonie" },
     { label: "Clonage vocal", value: "clonage vocal" },
-    { label: "Cadrage", value: "budget" },
+    { label: "Devis", value: "budget" },
   ],
   intents: merged.intents,
   keywords: merged.keywords,
@@ -107,6 +107,6 @@ export const generalConfig: SimulatorConfig = {
     { label: "Comment ca marche ?", value: "comment ca marche" },
     { label: "WhatsApp features", value: "whatsapp features" },
     { label: "Telephonie IA", value: "telephonie" },
-    { label: "Cadrage", value: "budget" },
+    { label: "Devis", value: "budget" },
   ]),
 };

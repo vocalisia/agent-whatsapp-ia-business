@@ -14,7 +14,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   vehicule: {
-    text: "**Recherche vehicule AutoPrestige** :\n\nPour affiner la selection, indiquez vos criteres :\n\n**Nos categories :**\n- Citadines (sur audit gratuit)\n- Berlines (sur audit gratuit)\n- SUV & Crossover (sur audit gratuit)\n- Sportives (sur audit gratuit)\n- Electriques & Hybrides (sur audit gratuit)\n\n**En vedette cette semaine :**\n- **BMW Serie 3 320d** — estimation personnalisee | 2024 | 12 000 km\n- **Mercedes GLC 300e** — estimation personnalisee | 2025 | 5 000 km\n- **Audi A4 Avant** — estimation personnalisee | 2024 | 18 000 km\n- **Tesla Model 3** — estimation personnalisee | 2025 | 3 200 km\n\nQuel type de vehicule vous interesse ?",
+    text: "**Recherche vehicule AutoPrestige** :\n\nPour affiner la selection, indiquez vos criteres :\n\n**Nos categories :**\n- Citadines (sur audit gratuit)\n- Berlines (sur audit gratuit)\n- SUV & Crossover (sur audit gratuit)\n- Sportives (sur audit gratuit)\n- Electriques & Hybrides (sur audit gratuit)\n\n**En vedette cette semaine :**\n- **BMW Serie 3 320d** — 2024 | 12 000 km\n- **Mercedes GLC 300e** — 2025 | 5 000 km\n- **Audi A4 Avant** — 2024 | 18 000 km\n- **Tesla Model 3** — 2025 | 3 200 km\n\nQuel type de vehicule vous interesse ?",
     delay: 2200,
     quickReplies: [
       { label: "SUV", value: "vehicule" },
@@ -45,7 +45,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   financement: {
-    text: "**Simulateur financement AutoPrestige** :\n\nExemple pour une **BMW Serie 3** a estimation personnalisee :\n\n**Credit classique :**\n- Apport : estimation personnalisee\n- Duree : 48 mois\n- Mensualite : **estimation personnalisee**\n- TAEG : 4.9%\n\n**LOA (Leasing) :**\n- Apport : estimation personnalisee\n- Duree : 36 mois / 15 000 km/an\n- Loyer : **estimation personnalisee**\n- Option d'achat : estimation personnalisee\n\n**LLD (Location longue duree) :**\n- Tout inclus (assurance + entretien)\n- **estimation personnalisee** sur 36 mois\n\nNos partenaires : **BNP, Cetelem, Cofidis**\nReponse sous **24h**. Voulez-vous une simulation personnalisee ?",
+    text: "**Simulateur financement AutoPrestige** :\n\nExemple pour une **BMW Serie 3** :\n\n**Credit classique :**\n- Apport : sur demande\n- Duree : 48 mois\n- Mensualite : sur demande\n- TAEG : 4.9%\n\n**LOA (Leasing) :**\n- Apport : sur demande\n- Duree : 36 mois / 15 000 km/an\n- Loyer : sur demande\n- Option d'achat : sur demande\n\n**LLD (Location longue duree) :**\n- Tout inclus (assurance + entretien)\n- Durée : 36 mois\n\nNos partenaires : **BNP, Cetelem, Cofidis**\nReponse sous **24h**. Voulez-vous une simulation personnalisee ?",
     delay: 2400,
     quickReplies: [
       { label: "Simulation perso", value: "financement" },
@@ -56,7 +56,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   reprise: {
-    text: "**Estimation reprise AutoPrestige** :\n\nPour estimer votre vehicule, j'ai besoin de :\n- Marque et modele\n- Annee de mise en circulation\n- Kilometrage\n- Motorisation (essence/diesel/hybride/electrique)\n\n**Exemple d'estimation :**\n- Peugeot 308 — 2021 — 45 000 km — Diesel\n- **Estimation : 14 500 — estimation personnalisee**\n\n**Notre engagement :**\n- Estimation gratuite et sans engagement\n- Prix garanti **7 jours**\n- Reprise meme sans achat chez nous\n- Virement sous **48h** apres accord\n\nEnvoyez-moi les infos de votre vehicule ou une photo !",
+    text: "**Estimation reprise AutoPrestige** :\n\nPour estimer votre vehicule, j'ai besoin de :\n- Marque et modele\n- Annee de mise en circulation\n- Kilometrage\n- Motorisation (essence/diesel/hybride/electrique)\n\n**Exemple d'estimation :**\n- Peugeot 308 — 2021 — 45 000 km — Diesel\n- **Estimation :** après inspection\n\n**Notre engagement :**\n- Estimation gratuite et sans engagement\n- Prix garanti **7 jours**\n- Reprise meme sans achat chez nous\n- Virement sous **48h** apres accord\n\nEnvoyez-moi les infos de votre vehicule ou une photo !",
     delay: 2000,
     quickReplies: [
       { label: "Envoyer photo", value: "photo vehicule" },
@@ -67,7 +67,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   "photo vehicule": {
-    text: "Merci pour la photo ! **Analyse IA en cours**...\n\n**Resultat de l'analyse :**\n\n- **Vehicule identifie :** Renault Megane IV — 2020\n- **Etat carrosserie :** Bon (micro-rayure portiere droite)\n- **Etat peinture :** Tres bon (couleur gris platine)\n- **Jantes :** Bon etat, 1 legere eraflure\n\n**Estimation IA :** 12 800 — estimation personnalisee\n\n**Pour affiner :**\n- Kilometrage exact ?\n- Carnet d'entretien a jour ?\n- Controle technique valide ?\n\nUn expert peut confirmer sous **24h** avec inspection physique.",
+    text: "Merci pour la photo ! **Analyse IA en cours**...\n\n**Resultat de l'analyse :**\n\n- **Vehicule identifie :** Renault Megane IV — 2020\n- **Etat carrosserie :** Bon (micro-rayure portiere droite)\n- **Etat peinture :** Tres bon (couleur gris platine)\n- **Jantes :** Bon etat, 1 legere eraflure\n\n**Estimation IA :** après inspection\n\n**Pour affiner :**\n- Kilometrage exact ?\n- Carnet d'entretien a jour ?\n- Controle technique valide ?\n\nUn expert peut confirmer sous **24h** avec inspection physique.",
     delay: 2800,
     quickReplies: [
       { label: "Confirmer reprise", value: "reprise" },
@@ -78,7 +78,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   entretien: {
-    text: "**Atelier entretien AutoPrestige** :\n\n**Nos prestations :**\n- **Revision complete** — sur audit gratuit (vidange + filtres + diagnostic)\n- **Vidange** — estimation personnalisee (huile + filtre)\n- **Pneumatiques** — sur audit gratuit (pose + equilibrage inclus)\n- **Freins** — sur audit gratuit (plaquettes avant)\n- **Climatisation** — estimation personnalisee (recharge + desinfection)\n- **Geometrie** — estimation personnalisee\n\n**Prochains creneaux :**\n- Lundi 21 avril — 8h, 10h, 14h\n- Mercredi 23 avril — 9h, 11h\n- Vendredi 25 avril — 8h, 15h\n\n**Vehicule de pret gratuit** pour les interventions > 2h.\n\nQuelle prestation souhaitez-vous ?",
+    text: "**Atelier entretien AutoPrestige** :\n\n**Nos prestations :**\n- **Revision complete** — sur audit gratuit (vidange + filtres + diagnostic)\n- **Vidange** (huile + filtre)\n- **Pneumatiques** — sur audit gratuit (pose + equilibrage inclus)\n- **Freins** — sur audit gratuit (plaquettes avant)\n- **Climatisation** (recharge + desinfection)\n- **Geometrie**\n\n**Prochains creneaux :**\n- Lundi 21 avril — 8h, 10h, 14h\n- Mercredi 23 avril — 9h, 11h\n- Vendredi 25 avril — 8h, 15h\n\n**Vehicule de pret gratuit** pour les interventions > 2h.\n\nQuelle prestation souhaitez-vous ?",
     delay: 2200,
     quickReplies: [
       { label: "Revision complete", value: "confirmer entretien" },
@@ -89,7 +89,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   "confirmer entretien": {
-    text: "Rendez-vous atelier confirme !\n\n**Prestation :** Revision complete\n**Date :** Lundi 21 avril 2026 — 8h00\n**Duree estimee :** 2h30\n**Vehicule de pret :** Oui (Peugeot 208)\n\n**Inclus :**\n- Vidange huile moteur\n- Remplacement filtres (air, huile, habitacle)\n- Diagnostic electronique 32 points\n- Niveaux + eclairage\n\n**Tarif :** estimation personnalisee TTC\n\nRappel WhatsApp la veille. Apportez votre carte grise.",
+    text: "Rendez-vous atelier confirme !\n\n**Prestation :** Revision complete\n**Date :** Lundi 21 avril 2026 — 8h00\n**Duree estimee :** 2h30\n**Vehicule de pret :** Oui (Peugeot 208)\n\n**Inclus :**\n- Vidange huile moteur\n- Remplacement filtres (air, huile, habitacle)\n- Diagnostic electronique 32 points\n- Niveaux + eclairage\n\n**Tarif :** sur demande\n\nRappel WhatsApp la veille. Apportez votre carte grise.",
     delay: 1800,
     quickReplies: [
       { label: "Merci !", value: "merci" },
@@ -120,7 +120,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   pieces: {
-    text: "**Pieces detachees AutoPrestige** :\n\n**Disponibilite :**\n- Pieces d'origine constructeur\n- Pieces equivalentes certifiees\n- Accessoires et equipements\n\n**Recherche rapide :**\nIndiquez votre vehicule + la piece recherchee.\n\n**Exemple :**\n- Filtre a huile BMW Serie 3 — **estimation personnalisee** (en stock)\n- Plaquettes frein AV Mercedes GLC — **estimation personnalisee** (dispo J+1)\n- Batterie Audi A4 — **estimation personnalisee** (en stock)\n\n**Services :**\n- Livraison en concession ou a domicile\n- Montage en atelier (tarif preferentiel)\n- Garantie 2 ans sur toutes les pieces\n\nQuelle piece cherchez-vous ?",
+    text: "**Pieces detachees AutoPrestige** :\n\n**Disponibilite :**\n- Pieces d'origine constructeur\n- Pieces equivalentes certifiees\n- Accessoires et equipements\n\n**Recherche rapide :**\nIndiquez votre vehicule + la piece recherchee.\n\n**Exemple :**\n- Filtre a huile BMW Serie 3 (en stock)\n- Plaquettes frein AV Mercedes GLC (dispo J+1)\n- Batterie Audi A4 (en stock)\n\n**Services :**\n- Livraison en concession ou a domicile\n- Montage en atelier (tarif preferentiel)\n- Garantie 2 ans sur toutes les pieces\n\nQuelle piece cherchez-vous ?",
     delay: 2000,
     quickReplies: [
       { label: "Rechercher piece", value: "pieces" },
@@ -131,7 +131,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   occasion: {
-    text: "**Vehicules d'occasion AutoPrestige** :\n\nTous nos vehicules sont **controles 150 points** :\n\n**Selection du moment :**\n- **Peugeot 3008 GT** — 2023 — 28 000 km — estimation personnalisee\n- **VW Golf 8 R-Line** — 2022 — 35 000 km — estimation personnalisee\n- **Renault Arkana** — 2024 — 12 000 km — estimation personnalisee\n- **BMW X1 xDrive** — 2023 — 22 000 km — estimation personnalisee\n- **Citroen C5 X** — 2024 — 8 000 km — estimation personnalisee\n\n**Avantages occasion AutoPrestige :**\n- Garantie 12 mois minimum\n- Historique complet certifie\n- Reprise de votre ancien vehicule\n- Financement sur mesure\n\nUn vehicule vous interesse ?",
+    text: "**Vehicules d'occasion AutoPrestige** :\n\nTous nos vehicules sont **controles 150 points** :\n\n**Selection du moment :**\n- **Peugeot 3008 GT** — 2023 — 28 000 km\n- **VW Golf 8 R-Line** — 2022 — 35 000 km\n- **Renault Arkana** — 2024 — 12 000 km\n- **BMW X1 xDrive** — 2023 — 22 000 km\n- **Citroen C5 X** — 2024 — 8 000 km\n\n**Avantages occasion AutoPrestige :**\n- Garantie 12 mois minimum\n- Historique complet certifie\n- Reprise de votre ancien vehicule\n- Financement sur mesure\n\nUn vehicule vous interesse ?",
     delay: 2400,
     quickReplies: [
       { label: "Essai Peugeot 3008", value: "essai" },
@@ -142,7 +142,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   promotion: {
-    text: "**Offres speciales AutoPrestige** :\n\n**Printemps 2026 :**\n- **-estimation personnalisee** sur la gamme BMW Serie 1 et 3\n- **LOA a estimation personnalisee** sur Peugeot 3008 (apport estimation personnalisee)\n- **Prime a la conversion** : jusqu'a estimation personnalisee sur les electriques\n- **Pack entretien 3 ans** offert pour tout achat neuf\n\n**Flash week-end :**\n- Double reprise sur votre ancien vehicule (estimation + 10%)\n- Jeu de pneus offert sur les SUV d'occasion\n\n**Valable jusqu'au 30 avril 2026.**\n\nProfitez-en !",
+    text: "**Offres speciales AutoPrestige** :\n\n**Printemps 2026 :**\n- **Remise** sur la gamme BMW Serie 1 et 3\n- **Offre LOA** sur Peugeot 3008\n- **Prime a la conversion** : sur les électriques, selon conditions\n- **Pack entretien 3 ans** offert pour tout achat neuf\n\n**Flash week-end :**\n- Double reprise sur votre ancien vehicule (estimation + 10%)\n- Jeu de pneus offert sur les SUV d'occasion\n\n**Valable jusqu'au 30 avril 2026.**\n\nProfitez-en !",
     delay: 2000,
     quickReplies: [
       { label: "BMW en promo", value: "vehicule" },
@@ -164,7 +164,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   "controle technique": {
-    text: "**Controle technique AutoPrestige** :\n\n**Notre centre agree :**\n- Controle technique periodique (CT)\n- Contre-visite\n- Controle volontaire (avant achat/vente)\n\n**Tarifs :**\n- CT standard : **estimation personnalisee**\n- Contre-visite : **estimation personnalisee**\n- CT + pre-controle : **estimation personnalisee** (recommande)\n\n**Prochains creneaux :**\n- Jeudi 24 avril — 8h, 10h, 14h, 16h\n- Vendredi 25 avril — 9h, 11h\n\n**Votre vehicule :** CT a renouveler avant le **15/09/2026**\n\n**Duree :** 45 min environ\nVehicule rendu le jour meme.",
+    text: "**Controle technique AutoPrestige** :\n\n**Notre centre agree :**\n- Controle technique periodique (CT)\n- Contre-visite\n- Controle volontaire (avant achat/vente)\n\n**Tarifs :**\n- CT standard : sur demande\n- Contre-visite : sur demande\n- CT + pre-controle : sur demande (recommande)\n\n**Prochains creneaux :**\n- Jeudi 24 avril — 8h, 10h, 14h, 16h\n- Vendredi 25 avril — 9h, 11h\n\n**Votre vehicule :** CT a renouveler avant le **15/09/2026**\n\n**Duree :** 45 min environ\nVehicule rendu le jour meme.",
     delay: 1800,
     quickReplies: [
       { label: "Reserver CT", value: "confirmer entretien" },
@@ -175,7 +175,7 @@ const sectorIntents: Record<string, BotResponse> = {
   },
 
   livraison: {
-    text: "**Options de livraison AutoPrestige** :\n\n**En concession :**\n- Livraison personnalisee avec votre conseiller\n- Presentation complete du vehicule (1h)\n- Mise en main + parametrage\n- Gratuit\n\n**A domicile :**\n- Livraison par camion plateau\n- Rayon 100 km : **estimation personnalisee**\n- Rayon 200 km : **estimation personnalisee**\n- France entiere : **sur devis**\n\n**Delais :**\n- Vehicule en stock : **48-72h**\n- Commande usine : **3 a 6 mois** selon modele\n\nRemise des documents (carte grise, assurance) le jour de la livraison.",
+    text: "**Options de livraison AutoPrestige** :\n\n**En concession :**\n- Livraison personnalisee avec votre conseiller\n- Presentation complete du vehicule (1h)\n- Mise en main + parametrage\n- Gratuit\n\n**A domicile :**\n- Livraison par camion plateau\n- Rayon 100 km : sur demande\n- Rayon 200 km : sur demande\n- France entiere : **sur devis**\n\n**Delais :**\n- Vehicule en stock : **48-72h**\n- Commande usine : **3 a 6 mois** selon modele\n\nRemise des documents (carte grise, assurance) le jour de la livraison.",
     delay: 2000,
     quickReplies: [
       { label: "Livraison domicile", value: "livraison" },
