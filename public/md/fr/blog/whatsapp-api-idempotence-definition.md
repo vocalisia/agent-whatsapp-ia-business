@@ -30,27 +30,11 @@ Un événement reçu est une information technique ; envoyer un message, créer 
 
 Stockez l’identifiant, le type, l’heure de réception et l’état de traitement avant l’action externe.
 
-### Contrôle concret
-
-Pour séparer l’événement de l’action, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à séparer l’événement de l’action. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 2. Choisir une clé stable
 
 La bonne clé correspond à l’unité que vous ne voulez pas traiter deux fois. Elle peut être l’identifiant d’événement, de message ou une clé créée par votre système selon le flux.
 
 Ne mélangez pas un identifiant de tentative avec l’identifiant logique de l’événement.
-
-### Contrôle concret
-
-Pour choisir une clé stable, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à choisir une clé stable. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 3. Protéger la concurrence
 
@@ -58,27 +42,11 @@ Deux workers peuvent lire “absent” avant que l’un écrive. Une contrainte 
 
 Testez réellement la concurrence, pas seulement deux appels espacés.
 
-### Contrôle concret
-
-Pour protéger la concurrence, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à protéger la concurrence. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 4. Gérer les effets externes
 
 Une base locale peut être idempotente tandis qu’un appel vers un autre service répète une action. Utilisez une clé de corrélation et lisez la réponse avant de relancer.
 
 Documentez les actions qui peuvent être annulées et celles qui nécessitent une reprise humaine.
-
-### Contrôle concret
-
-Pour gérer les effets externes, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à gérer les effets externes. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 5. Journaliser sans exposer
 
@@ -86,113 +54,26 @@ Le journal doit permettre de reconstituer la décision, mais ne doit pas devenir
 
 Masquez les valeurs sensibles et conservez un identifiant de trace.
 
-### Contrôle concret
-
-Pour journaliser sans exposer, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à journaliser sans exposer. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 6. Réconcilier
 
 Après une panne, comparez votre état interne avec la source lorsque c’est possible. Une stratégie de reprise ne doit pas supposer que le dernier événement a toujours été reçu.
 
 Planifiez une vérification et un traitement des écarts.
 
-### Contrôle concret
-
-Pour réconcilier, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à réconcilier. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
-## La méthode complète, étape par étape
-
-La séquence ci-dessous est volontairement plus stricte qu’un simple tutoriel. Elle permet de prouver ce qui a été testé et de retrouver la cause d’un incident sans demander à une seule personne de se souvenir de toute l’histoire.
-
-### Étape 1 — Séparer l’événement de l’action
-
-Documentez séparer l’événement de l’action dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour séparer l’événement de l’action.
-
-### Étape 2 — Choisir une clé stable
-
-Documentez choisir une clé stable dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour choisir une clé stable.
-
-### Étape 3 — Protéger la concurrence
-
-Documentez protéger la concurrence dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour protéger la concurrence.
-
-### Étape 4 — Gérer les effets externes
-
-Documentez gérer les effets externes dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour gérer les effets externes.
-
-### Étape 5 — Journaliser sans exposer
-
-Documentez journaliser sans exposer dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour journaliser sans exposer.
-
 ## Scénarios à jouer avant de considérer le flux fiable
 
 Un scénario de recette décrit une entrée, une décision attendue et un effet de bord autorisé. Une capture d’écran seule ne suffit pas : notez aussi l’identifiant technique, l’heure du test, la réponse HTTP ou métier, la personne qui a validé et la correction appliquée en cas d’écart.
 
-### Scénario 1 — même événement reçu deux fois
+Jouez au minimum les cas suivants, et notez pour chacun l’entrée, la décision prise et la personne qui a vérifié :
 
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
+- même événement reçu deux fois
+- deux workers concurrents
+- réponse externe répétée
+- événement sans identifiant
+- mise à jour de statut
+- reprise après panne
 
-**Attendu.** le système applique la règle prévue pour même événement reçu deux fois, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 2 — deux workers concurrents
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour deux workers concurrents, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 3 — réponse externe répétée
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour réponse externe répétée, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 4 — événement sans identifiant
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour événement sans identifiant, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 5 — mise à jour de statut
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour mise à jour de statut, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 6 — reprise après panne
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour reprise après panne, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
+Dans tous les cas, le système ne doit ni inventer une valeur manquante, ni déclencher deux fois la même action.
 
 ## Tableau de contrôle réutilisable
 
@@ -257,60 +138,6 @@ Non. Il peut appliquer des contrôles ; l’organisation reste responsable du ca
 ### Quand demander un cadrage humain ?
 
 Dès qu’une décision engage le client, l’entreprise, un droit d’accès, une promesse de disponibilité ou une donnée incertaine.
-
-## Annexe opérationnelle — de la réception technique à la reprise après incident
-
-[object Object]
-
-## Exercices d’idempotence pour une API WhatsApp
-
-### Observation 1
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Décision 2
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Preuve 3
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Exception 4
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Reprise 5
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Revue 6
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Transmission 7
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Contradiction 8
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Traçabilité 9
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Responsabilité 10
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Limite 11
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Clôture 12
-
-Dans ce scénario, prenez une livraison répétée, une relance après délai ou une reprise après incident et traitez-le comme clé de déduplication. Avant toute automatisation, vérifiez la clé stable, l’effet déjà enregistré et l’état du traitement. Le résultat attendu n’est pas un écran rassurant : il doit permettre à l’équipe qui possède la règle métier de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une commande, un ticket ou une notification dupliqué. Lorsque la preuve ne suffit pas, la conduite prévue est de enregistrer l’événement sans rejouer l’effet. Conservez alors la table de déduplication et le journal de décision; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
 
 ## Pour aller plus loin sur agentic-whatsup.com
 

@@ -2,11 +2,18 @@ import { getTranslations } from "next-intl/server";
 import { getAllPosts } from "@/lib/mdx";
 import BlogCard from "@/components/blog/BlogCard";
 
+const BLOG_META_TITLES: Record<string, string> = {
+  fr: "Blog WhatsApp Business et agents IA",
+  en: "WhatsApp Business and AI Agent Blog",
+  de: "Blog zu WhatsApp Business und KI-Agenten",
+  nl: "Blog over WhatsApp Business en AI-agents",
+};
+
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "blog" });
   return {
-    title: t("title"),
+    title: BLOG_META_TITLES[locale] ?? t("title"),
     description: t("subtitle"),
     alternates: {
       canonical: `https://agentic-whatsup.com/${locale}/blog`,

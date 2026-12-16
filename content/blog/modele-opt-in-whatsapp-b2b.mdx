@@ -1,9 +1,9 @@
 ---
 title: "Modèle d'opt-in WhatsApp B2B : texte, preuve et STOP"
 date: "2026-08-25"
-dateModified: "2026-08-25"
+dateModified: "2026-12-16"
 description: "Modèle d'opt-in WhatsApp B2B : mentions à prévoir, preuve à conserver et contrôle des préférences avant une campagne."
-readTime: "14 min"
+readTime: "10 min"
 author: "Laurent Duplat"
 coverImage: "/images/blog/modele-opt-in-whatsapp-b2b.png"
 coverImageAlt: "Registre de consentement WhatsApp B2B relu par une équipe, image originale dédiée à agentic-whatsup.com."
@@ -144,53 +144,16 @@ Comparez audience, finalité, template et préférences. Toute différence non e
 
 Un scénario de recette décrit une entrée, une décision attendue et un effet de bord autorisé. Une capture d’écran seule ne suffit pas : notez aussi l’identifiant technique, l’heure du test, la réponse HTTP ou métier, la personne qui a validé et la correction appliquée en cas d’écart.
 
-### Scénario 1 — case importé sans preuve
+Jouez au minimum les cas suivants, et notez pour chacun l’entrée, la décision prise et la personne qui a vérifié :
 
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
+- case importé sans preuve
+- STOP pendant une file d’envoi
+- préférence de service conservée
+- changement de catégorie
+- demande de preuve
+- réactivation demandée
 
-**Attendu.** le système applique la règle prévue pour case importé sans preuve, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 2 — STOP pendant une file d’envoi
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour stop pendant une file d’envoi, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 3 — préférence de service conservée
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour préférence de service conservée, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 4 — changement de catégorie
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour changement de catégorie, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 5 — demande de preuve
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour demande de preuve, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 6 — réactivation demandée
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour réactivation demandée, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
+Dans tous les cas, le système ne doit ni inventer une valeur manquante, ni déclencher deux fois la même action.
 
 ## Tableau de contrôle réutilisable
 
@@ -255,60 +218,6 @@ Oui seulement via un nouveau parcours clair et traçable. Une modification manue
 ### Le modèle proposé est-il un avis juridique ?
 
 Non. C’est un exemple rédactionnel et opérationnel à adapter et à faire valider selon le contexte.
-
-## Annexe opérationnelle — du registre d’autorisation à la revue de campagne
-
-Cette annexe sert de feuille de travail pour une équipe qui doit prouver, avant un envoi, que chaque contact appartient au bon usage. Elle peut être copiée dans un ticket interne, mais elle ne doit pas devenir une nouvelle base parallèle : le registre CRM ou la source de vérité désignée reste l’endroit où l’état final est conservé. La personne qui relit la campagne doit pouvoir distinguer une preuve existante, une information déduite et une donnée encore manquante.
-
-## Atelier de reconstitution d’un opt-in B2B
-
-### Observation 1
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Décision 2
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Preuve 3
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Exception 4
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Reprise 5
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Revue 6
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Transmission 7
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Contradiction 8
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Traçabilité 9
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Responsabilité 10
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Limite 11
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Clôture 12
-
-Dans ce scénario, prenez un consentement recueilli sur un formulaire ou par un échange commercial et traitez-le comme preuve d’autorisation. Avant toute automatisation, vérifiez la version du texte accepté et l’origine de la demande. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la donnée marketing de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un envoi sans fondement reconstituable. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le contact en exclusion temporaire. Conservez alors la fiche d’opt-in et le journal de préférence; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
 
 ## Pour aller plus loin sur agentic-whatsup.com
 

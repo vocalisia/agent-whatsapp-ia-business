@@ -1,9 +1,9 @@
 ---
 title: "WhatsApp Shopify : vérifier le stock sans promettre à tort"
 date: "2026-08-25"
-dateModified: "2026-08-25"
+dateModified: "2026-12-16"
 description: "Répondre à une demande de stock sur WhatsApp depuis Shopify sans promettre un produit indisponible : sources, règles et transfert humain."
-readTime: "14 min"
+readTime: "5 min"
 author: "Laurent Duplat"
 coverImage: "/images/blog/whatsapp-shopify-stock-disponible.png"
 coverImageAlt: "Vérification abstraite du stock Shopify pour WhatsApp, image originale dédiée à agentic-whatsup.com."
@@ -28,27 +28,11 @@ Décidez si l’agent lit une quantité disponible, une variante, un emplacement
 
 Une réponse “en stock” sans source ni moment de lecture est trop affirmative.
 
-### Contrôle concret
-
-Pour nommer la source, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à nommer la source. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 2. Tenir compte des emplacements
 
 Un article peut être disponible dans un lieu mais pas dans le lieu attendu par le client.
 
 Demandez ou déduisez la zone seulement si la règle est documentée.
-
-### Contrôle concret
-
-Pour tenir compte des emplacements, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à tenir compte des emplacements. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 3. Gérer la fraîcheur
 
@@ -56,27 +40,11 @@ Le stock change après la lecture. Exprimez une disponibilité observée, pas un
 
 Une lecture ancienne doit déclencher une nouvelle vérification ou une réponse prudente.
 
-### Contrôle concret
-
-Pour gérer la fraîcheur, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à gérer la fraîcheur. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 4. Respecter les états
 
 Disponible, réservé, engagé, entrant et non suivi ne signifient pas la même chose.
 
 Mappez les états Shopify vers un vocabulaire compréhensible, sans simplifier au point de tromper.
-
-### Contrôle concret
-
-Pour respecter les états, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à respecter les états. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 5. Traiter les exceptions
 
@@ -84,113 +52,26 @@ Réservation, commande simultanée, produit composé, précommande et rupture n�
 
 Un cas non mappé doit être transmis plutôt que présenté comme disponible.
 
-### Contrôle concret
-
-Pour traiter les exceptions, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à traiter les exceptions. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 6. Réconcilier
 
 Utilisez les webhooks pour réagir et une vérification périodique pour retrouver les écarts.
 
 L’intégration doit savoir qu’un événement manquant existe.
 
-### Contrôle concret
-
-Pour réconcilier, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à réconcilier. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
-## La méthode complète, étape par étape
-
-La séquence ci-dessous est volontairement plus stricte qu’un simple tutoriel. Elle permet de prouver ce qui a été testé et de retrouver la cause d’un incident sans demander à une seule personne de se souvenir de toute l’histoire.
-
-### Étape 1 — Nommer la source
-
-Documentez nommer la source dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour nommer la source.
-
-### Étape 2 — Tenir compte des emplacements
-
-Documentez tenir compte des emplacements dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour tenir compte des emplacements.
-
-### Étape 3 — Gérer la fraîcheur
-
-Documentez gérer la fraîcheur dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour gérer la fraîcheur.
-
-### Étape 4 — Respecter les états
-
-Documentez respecter les états dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour respecter les états.
-
-### Étape 5 — Traiter les exceptions
-
-Documentez traiter les exceptions dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour traiter les exceptions.
-
 ## Scénarios à jouer avant de considérer le flux fiable
 
 Un scénario de recette décrit une entrée, une décision attendue et un effet de bord autorisé. Une capture d’écran seule ne suffit pas : notez aussi l’identifiant technique, l’heure du test, la réponse HTTP ou métier, la personne qui a validé et la correction appliquée en cas d’écart.
 
-### Scénario 1 — stock disponible
+Jouez au minimum les cas suivants, et notez pour chacun l’entrée, la décision prise et la personne qui a vérifié :
 
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
+- stock disponible
+- emplacement différent
+- donnée ancienne
+- article non suivi
+- réservation en cours
+- réponse humaine nécessaire
 
-**Attendu.** le système applique la règle prévue pour stock disponible, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 2 — emplacement différent
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour emplacement différent, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 3 — donnée ancienne
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour donnée ancienne, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 4 — article non suivi
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour article non suivi, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 5 — réservation en cours
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour réservation en cours, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 6 — réponse humaine nécessaire
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour réponse humaine nécessaire, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
+Dans tous les cas, le système ne doit ni inventer une valeur manquante, ni déclencher deux fois la même action.
 
 ## Tableau de contrôle réutilisable
 
@@ -255,60 +136,6 @@ Non. Il peut appliquer des contrôles ; l’organisation reste responsable du ca
 ### Quand demander un cadrage humain ?
 
 Dès qu’une décision engage le client, l’entreprise, un droit d’accès, une promesse de disponibilité ou une donnée incertaine.
-
-## Annexe opérationnelle — de la quantité observée à la réponse prudente
-
-[object Object]
-
-## Scénarios de contrôle pour la disponibilité produit
-
-### Observation 1
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Décision 2
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Preuve 3
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Exception 4
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Reprise 5
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Revue 6
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Transmission 7
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Contradiction 8
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Traçabilité 9
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Responsabilité 10
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Limite 11
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Clôture 12
-
-Dans ce scénario, prenez un niveau de stock, une réservation en cours ou une donnée de catalogue absente et traitez-le comme information de disponibilité. Avant toute automatisation, vérifiez la source d’inventaire, son heure de lecture et la règle de réponse. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le propriétaire du catalogue et de la disponibilité de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse présentée comme certaine alors que la donnée est incertaine. Lorsque la preuve ne suffit pas, la conduite prévue est de proposer une vérification humaine plutôt qu’une disponibilité affirmée. Conservez alors le journal de lecture d’inventaire et la réponse envoyée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
 
 ## Pour aller plus loin sur agentic-whatsup.com
 

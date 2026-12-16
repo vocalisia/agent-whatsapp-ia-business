@@ -146,53 +146,16 @@ Simulez panne aval, alerte, reprise et escalade. Faites lire le rapport à l’o
 
 Un scénario de recette décrit une entrée, une décision attendue et un effet de bord autorisé. Une capture d’écran seule ne suffit pas : notez aussi l’identifiant technique, l’heure du test, la réponse HTTP ou métier, la personne qui a validé et la correction appliquée en cas d’écart.
 
-### Scénario 1 — signature valide
+Jouez au minimum les cas suivants, et notez pour chacun l’entrée, la décision prise et la personne qui a vérifié :
 
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
+- signature valide
+- signature invalide
+- doublon exact
+- corps incomplet
+- CRM indisponible
+- demande d’escalade
 
-**Attendu.** le système applique la règle prévue pour signature valide, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 2 — signature invalide
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour signature invalide, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 3 — doublon exact
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour doublon exact, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 4 — corps incomplet
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour corps incomplet, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 5 — CRM indisponible
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour crm indisponible, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 6 — demande d’escalade
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour demande d’escalade, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
+Dans tous les cas, le système ne doit ni inventer une valeur manquante, ni déclencher deux fois la même action.
 
 ## Tableau de contrôle réutilisable
 
@@ -257,60 +220,6 @@ Non. Il peut seulement signifier que la requête a été reçue ou mise en file.
 ### Quand faire intervenir le métier ?
 
 Avant le go/no-go, car il valide les conséquences visibles par le client et les règles d’escalade.
-
-## Annexe opérationnelle — Tester un webhook WhatsApp avant production : recette complète
-
-Cette annexe transforme le guide en feuille de contrôle. Elle sépare l’entrée, la décision, la trace et la reprise afin que la procédure reste vérifiable après une interruption ou un changement de configuration.
-
-## Recette de production d’un webhook WhatsApp
-
-### Observation 1
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Décision 2
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Preuve 3
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Exception 4
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Reprise 5
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Revue 6
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Transmission 7
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Contradiction 8
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Traçabilité 9
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Responsabilité 10
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Limite 11
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Clôture 12
-
-Dans ce scénario, prenez un POST signé, un challenge de vérification ou une erreur du service aval et traitez-le comme événement reçu. Avant toute automatisation, vérifiez l’identifiant de livraison, l’horodatage et la décision prise. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui exploite l’intégration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est un ticket ou une écriture créée deux fois. Lorsque la preuve ne suffit pas, la conduite prévue est de mettre le traitement en attente et conserver la trace. Conservez alors le journal de réception et le résultat de chaque scénario; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
 
 ## Pour aller plus loin sur agentic-whatsup.com
 

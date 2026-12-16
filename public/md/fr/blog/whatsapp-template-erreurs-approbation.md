@@ -30,27 +30,11 @@ Un bon dispositif ne commence pas par le bouton d’une interface. Il commence p
 
 Si la finalité tient dans “réactiver”, la catégorie ou le contenu manque peut-être de précision.
 
-### Contrôle concret
-
-Pour revenir à la finalité, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à revenir à la finalité. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 2. Contrôler la catégorie
 
 La catégorie choisie doit correspondre au message réel, pas à la catégorie la plus confortable.
 
 Relisez le texte hors variables pour repérer une promesse promotionnelle ou une authentification déguisée.
-
-### Contrôle concret
-
-Pour contrôler la catégorie, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à contrôler la catégorie. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 3. Donner du contexte aux variables
 
@@ -58,27 +42,11 @@ Une variable remplace une donnée, pas le sens de la phrase.
 
 Ajoutez des exemples réalistes et vérifiez les valeurs longues, courtes et absentes.
 
-### Contrôle concret
-
-Pour donner du contexte aux variables, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à donner du contexte aux variables. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 4. Relire les liens et boutons
 
 Un bouton doit mener à une action réelle et compréhensible.
 
 Testez le domaine, le chemin, la langue et le comportement mobile.
-
-### Contrôle concret
-
-Pour relire les liens et boutons, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à relire les liens et boutons. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 5. Vérifier le parcours d’autorisation
 
@@ -86,113 +54,26 @@ Le template ne remplace jamais la permission de recontacter la personne.
 
 Reliez la soumission à la préférence et à l’usage prévu.
 
-### Contrôle concret
-
-Pour vérifier le parcours d’autorisation, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à vérifier le parcours d’autorisation. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 6. Apprendre du retour
 
 Après approbation, surveillez la qualité, les blocages et les demandes d’arrêt.
 
 Un template approuvé peut devenir inadapté si son usage dérive.
 
-### Contrôle concret
-
-Pour apprendre du retour, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à apprendre du retour. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
-## La méthode complète, étape par étape
-
-La séquence ci-dessous est volontairement plus stricte qu’un simple tutoriel. Elle permet de prouver ce qui a été testé et de retrouver la cause d’un incident sans demander à une seule personne de se souvenir de toute l’histoire.
-
-### Étape 1 — Revenir à la finalité
-
-Documentez revenir à la finalité dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour revenir à la finalité.
-
-### Étape 2 — Contrôler la catégorie
-
-Documentez contrôler la catégorie dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour contrôler la catégorie.
-
-### Étape 3 — Donner du contexte aux variables
-
-Documentez donner du contexte aux variables dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour donner du contexte aux variables.
-
-### Étape 4 — Relire les liens et boutons
-
-Documentez relire les liens et boutons dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour relire les liens et boutons.
-
-### Étape 5 — Vérifier le parcours d’autorisation
-
-Documentez vérifier le parcours d’autorisation dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour vérifier le parcours d’autorisation.
-
 ## Scénarios à jouer avant de considérer le flux fiable
 
 Un scénario de recette décrit une entrée, une décision attendue et un effet de bord autorisé. Une capture d’écran seule ne suffit pas : notez aussi l’identifiant technique, l’heure du test, la réponse HTTP ou métier, la personne qui a validé et la correction appliquée en cas d’écart.
 
-### Scénario 1 — catégorie incohérente
+Jouez au minimum les cas suivants, et notez pour chacun l’entrée, la décision prise et la personne qui a vérifié :
 
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
+- catégorie incohérente
+- variable sans contexte
+- exemple irréaliste
+- objectif trop vague
+- lien à contrôler
+- refus après modification
 
-**Attendu.** le système applique la règle prévue pour catégorie incohérente, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 2 — variable sans contexte
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour variable sans contexte, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 3 — exemple irréaliste
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour exemple irréaliste, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 4 — objectif trop vague
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour objectif trop vague, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 5 — lien à contrôler
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour lien à contrôler, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 6 — refus après modification
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour refus après modification, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
+Dans tous les cas, le système ne doit ni inventer une valeur manquante, ni déclencher deux fois la même action.
 
 ## Tableau de contrôle réutilisable
 
@@ -257,60 +138,6 @@ Non. Il peut appliquer des contrôles ; l’organisation reste responsable du ca
 ### Quand demander un cadrage humain ?
 
 Dès qu’une décision engage le client, l’entreprise, un droit d’accès, une promesse de disponibilité ou une donnée incertaine.
-
-## Annexe opérationnelle — du refus de template à la correction vérifiable
-
-[object Object]
-
-## Laboratoire de correction d’un template refusé
-
-### Observation 1
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Décision 2
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Preuve 3
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Exception 4
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Reprise 5
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Revue 6
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Transmission 7
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Contradiction 8
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Traçabilité 9
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Responsabilité 10
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Limite 11
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Clôture 12
-
-Dans ce scénario, prenez un refus, une modification de variable ou un lien à contrôler et traitez-le comme version de template. Avant toute automatisation, vérifiez la version déposée, le motif disponible et le changement testé. Le résultat attendu n’est pas un écran rassurant : il doit permettre à la personne qui valide le contenu de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une succession de soumissions qui masque la cause du refus. Lorsque la preuve ne suffit pas, la conduite prévue est de geler la variante, documenter l’écart et tester une seule hypothèse. Conservez alors le registre de versions et la décision de correction; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
 
 ## Pour aller plus loin sur agentic-whatsup.com
 

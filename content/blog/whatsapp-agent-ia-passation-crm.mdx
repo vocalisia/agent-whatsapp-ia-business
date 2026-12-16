@@ -1,9 +1,9 @@
 ---
 title: "Agent IA WhatsApp : passation CRM avec résumé vérifiable"
 date: "2026-08-25"
-dateModified: "2026-08-25"
+dateModified: "2026-12-16"
 description: "Organiser la passation d’une conversation WhatsApp vers le CRM : résumé, source, propriétaire, action et contrôle humain."
-readTime: "14 min"
+readTime: "6 min"
 author: "Laurent Duplat"
 coverImage: "/images/blog/whatsapp-agent-ia-passation-crm.png"
 coverImageAlt: "Passation abstraite entre conversation WhatsApp et CRM, image originale dédiée à agentic-whatsup.com."
@@ -28,27 +28,11 @@ Un résumé utile n’est pas une transcription courte. Il distingue faits dits 
 
 Ajoutez le dernier message, le besoin exprimé, les contraintes, les données manquantes, la promesse déjà formulée et l’action attendue. Une équipe doit pouvoir corriger une erreur sans chercher une aiguille dans toute la conversation.
 
-### Contrôle concret
-
-Pour le résumé comme contrat de reprise, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à le résumé comme contrat de reprise. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 2. Déclencher au bon moment
 
 Le transfert ne doit pas attendre que l’agent ait épuisé toutes ses questions. Certains signaux doivent interrompre l’automatisation : demande explicite, risque, incertitude ou action qui engage l’entreprise.
 
 Définissez des conditions positives et négatives. Un transfert sans propriétaire crée une file invisible ; un transfert trop précoce crée du travail inutile.
-
-### Contrôle concret
-
-Pour déclencher au bon moment, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à déclencher au bon moment. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 3. Relier aux champs CRM
 
@@ -56,27 +40,11 @@ Chaque élément du résumé doit avoir une destination claire : contact, opport
 
 Utilisez des valeurs “inconnu” ou “à confirmer” plutôt qu’une case vide qui ressemble à un oubli.
 
-### Contrôle concret
-
-Pour relier aux champs crm, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à relier aux champs crm. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 4. Éviter l’invention
 
 Le résumé doit signaler la source de chaque information importante. Une déduction utile peut être proposée comme hypothèse, jamais comme fait confirmé.
 
 Faites relire des cas contradictoires et mesurez les corrections humaines.
-
-### Contrôle concret
-
-Pour éviter l’invention, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à éviter l’invention. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 5. Rendre la reprise visible
 
@@ -84,113 +52,26 @@ Le client doit savoir qu’une personne reprend, tandis que l’équipe doit voi
 
 Un état “transfert demandé” n’est pas “transfert accepté”. Conservez les deux.
 
-### Contrôle concret
-
-Pour rendre la reprise visible, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à rendre la reprise visible. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 6. Mesurer la qualité
 
 Comptez les passations complètes, corrigées, réassignées et abandonnées. Le volume seul récompense parfois les transferts inutiles.
 
 Échantillonnez les résumés et comparez-les au fil original selon des critères connus.
 
-### Contrôle concret
-
-Pour mesurer la qualité, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à mesurer la qualité. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
-## La méthode complète, étape par étape
-
-La séquence ci-dessous est volontairement plus stricte qu’un simple tutoriel. Elle permet de prouver ce qui a été testé et de retrouver la cause d’un incident sans demander à une seule personne de se souvenir de toute l’histoire.
-
-### Étape 1 — Le résumé comme contrat de reprise
-
-Documentez le résumé comme contrat de reprise dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour le résumé comme contrat de reprise.
-
-### Étape 2 — Déclencher au bon moment
-
-Documentez déclencher au bon moment dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour déclencher au bon moment.
-
-### Étape 3 — Relier aux champs CRM
-
-Documentez relier aux champs crm dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour relier aux champs crm.
-
-### Étape 4 — Éviter l’invention
-
-Documentez éviter l’invention dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour éviter l’invention.
-
-### Étape 5 — Rendre la reprise visible
-
-Documentez rendre la reprise visible dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour rendre la reprise visible.
-
 ## Scénarios à jouer avant de considérer le flux fiable
 
 Un scénario de recette décrit une entrée, une décision attendue et un effet de bord autorisé. Une capture d’écran seule ne suffit pas : notez aussi l’identifiant technique, l’heure du test, la réponse HTTP ou métier, la personne qui a validé et la correction appliquée en cas d’écart.
 
-### Scénario 1 — client sans propriétaire
+Jouez au minimum les cas suivants, et notez pour chacun l’entrée, la décision prise et la personne qui a vérifié :
 
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
+- client sans propriétaire
+- résumé incomplet
+- information contradictoire
+- priorité élevée
+- conversation longue
+- reprise confirmée
 
-**Attendu.** le système applique la règle prévue pour client sans propriétaire, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 2 — résumé incomplet
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour résumé incomplet, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 3 — information contradictoire
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour information contradictoire, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 4 — priorité élevée
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour priorité élevée, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 5 — conversation longue
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour conversation longue, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 6 — reprise confirmée
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour reprise confirmée, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
+Dans tous les cas, le système ne doit ni inventer une valeur manquante, ni déclencher deux fois la même action.
 
 ## Tableau de contrôle réutilisable
 
@@ -255,60 +136,6 @@ Non. Il peut appliquer des contrôles ; l’organisation reste responsable du ca
 ### Quand demander un cadrage humain ?
 
 Dès qu’une décision engage le client, l’entreprise, un droit d’accès, une promesse de disponibilité ou une donnée incertaine.
-
-## Annexe opérationnelle — du résumé à la tâche CRM réellement reprise
-
-[object Object]
-
-## Atelier de continuité entre agent et CRM
-
-### Observation 1
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Décision 2
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Preuve 3
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Exception 4
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Reprise 5
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Revue 6
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Transmission 7
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Contradiction 8
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Traçabilité 9
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Responsabilité 10
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Limite 11
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Clôture 12
-
-Dans ce scénario, prenez une intention détectée, une information manquante ou une demande de reprise humaine et traitez-le comme résumé de conversation. Avant toute automatisation, vérifiez le contexte cité, le propriétaire et le prochain geste attendu. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le responsable de la file de reprise de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une réponse qui oblige le client à tout répéter. Lorsque la preuve ne suffit pas, la conduite prévue est de diriger le cas vers une reprise humaine avec le transcript minimal. Conservez alors le compte-rendu de passation et la file attribuée; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
 
 ## Pour aller plus loin sur agentic-whatsup.com
 

@@ -164,7 +164,7 @@ export default function WhatsAppSimulator({ config, genericIntents }: WhatsAppSi
         <div className="relative bg-[#050A14] rounded-[2.5rem] border-2 border-surface-3 overflow-hidden shadow-2xl">
           {/* Status bar */}
           <div className="bg-[#050A14] px-6 pt-3 pb-1 flex items-center justify-between">
-            <span className="text-[10px] text-slate-400 font-medium">{getTimestamp()}</span>
+            <span suppressHydrationWarning className="text-[10px] text-slate-400 font-medium">{getTimestamp()}</span>
             <div className="w-20 h-5 bg-surface rounded-full" />
             <div className="flex gap-1 items-center">
               <div className="text-[8px] text-slate-500">5G</div>
@@ -250,7 +250,7 @@ export default function WhatsAppSimulator({ config, genericIntents }: WhatsAppSi
                       })}
                     </p>
                     <div className={`flex items-center gap-1 mt-1 ${isBot ? "justify-start" : "justify-end"}`}>
-                      <span className="text-[9px] text-slate-500">{msg.time}</span>
+                      <span suppressHydrationWarning className="text-[9px] text-slate-500">{msg.time}</span>
                       {!isBot && <CheckCheck size={10} className="text-wa" />}
                     </div>
                   </div>

@@ -30,27 +30,11 @@ Avant de choisir un prestataire, identifiez l’organisation qui possède le com
 
 La fiche de propriété doit rester accessible même si le prestataire n’est plus disponible.
 
-### Contrôle concret
-
-Pour prouver la propriété, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à prouver la propriété. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 2. Inventorier les dépendances
 
 Listez webhooks, templates, utilisateurs, CRM, numéros, sauvegardes, campagnes et procédures support.
 
 Une migration est incomplète si l’équipe ne sait pas qui reçoit les erreurs après le changement.
-
-### Contrôle concret
-
-Pour inventorier les dépendances, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à inventorier les dépendances. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 3. Préparer une recette isolée
 
@@ -58,27 +42,11 @@ Testez les événements, l’envoi, la reprise et le support sur un environnemen
 
 Un test avec des clients réels ne doit pas être le premier test.
 
-### Contrôle concret
-
-Pour préparer une recette isolée, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à préparer une recette isolée. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 4. Définir la bascule
 
 Choisissez une fenêtre, un responsable, une communication interne et les critères d’arrêt.
 
 Un plan de retour doit dire qui décide et quelle configuration est restaurée.
-
-### Contrôle concret
-
-Pour définir la bascule, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à définir la bascule. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
 
 ## 5. Vérifier la continuité
 
@@ -86,113 +54,26 @@ Après la bascule, testez réception, statut, template, CRM et reprise humaine.
 
 Un seul message sortant ne prouve pas que tout le cycle fonctionne.
 
-### Contrôle concret
-
-Pour vérifier la continuité, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à vérifier la continuité. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
 ## 6. Clore proprement
 
 Retirez les accès obsolètes, archivez les preuves et documentez les écarts.
 
 La fin de la migration est un état vérifié, pas le moment où le prestataire dit “terminé”.
 
-### Contrôle concret
-
-Pour clore proprement, écrivez un test avec une entrée valide, une entrée incomplète et une entrée contradictoire. Le résultat attendu doit être lisible par le métier et par la personne qui maintient l’intégration.
-
-### Exemple de terrain
-
-Cas illustratif : l’équipe reçoit une demande liée à clore proprement. Elle note la source, choisit une seule règle, indique ce qui reste à confirmer et attribue la suite à un rôle nommé.
-
-## La méthode complète, étape par étape
-
-La séquence ci-dessous est volontairement plus stricte qu’un simple tutoriel. Elle permet de prouver ce qui a été testé et de retrouver la cause d’un incident sans demander à une seule personne de se souvenir de toute l’histoire.
-
-### Étape 1 — Prouver la propriété
-
-Documentez prouver la propriété dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour prouver la propriété.
-
-### Étape 2 — Inventorier les dépendances
-
-Documentez inventorier les dépendances dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour inventorier les dépendances.
-
-### Étape 3 — Préparer une recette isolée
-
-Documentez préparer une recette isolée dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour préparer une recette isolée.
-
-### Étape 4 — Définir la bascule
-
-Documentez définir la bascule dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour définir la bascule.
-
-### Étape 5 — Vérifier la continuité
-
-Documentez vérifier la continuité dans un environnement contrôlé. Commencez par l’état initial, appliquez la règle, vérifiez la sortie et rejouez le cas après une interruption. Si le résultat diffère, ne le classez pas comme détail : recherchez quelle donnée, quelle version ou quel propriétaire a changé.
-
-**Preuve à conserver :** la fiche de recette, la version de la règle et le résultat observé pour vérifier la continuité.
-
 ## Scénarios à jouer avant de considérer le flux fiable
 
 Un scénario de recette décrit une entrée, une décision attendue et un effet de bord autorisé. Une capture d’écran seule ne suffit pas : notez aussi l’identifiant technique, l’heure du test, la réponse HTTP ou métier, la personne qui a validé et la correction appliquée en cas d’écart.
 
-### Scénario 1 — propriété non documentée
+Jouez au minimum les cas suivants, et notez pour chacun l’entrée, la décision prise et la personne qui a vérifié :
 
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
+- propriété non documentée
+- accès administrateur
+- template manquant
+- webhook à basculer
+- support indisponible
+- retour arrière
 
-**Attendu.** le système applique la règle prévue pour propriété non documentée, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 2 — accès administrateur
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour accès administrateur, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 3 — template manquant
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour template manquant, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 4 — webhook à basculer
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour webhook à basculer, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 5 — support indisponible
-
-**Entrée.** un cas normal arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour support indisponible, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
-
-### Scénario 6 — retour arrière
-
-**Entrée.** un cas incomplet ou contradictoire arrive dans le flux et contient uniquement les informations que le client ou le système a réellement fournies
-
-**Attendu.** le système applique la règle prévue pour retour arrière, sans inventer la valeur manquante et sans déclencher deux fois la même action
-
-**À vérifier.** la trace permet de relier l’entrée, la décision, la sortie et le responsable de la vérification.
+Dans tous les cas, le système ne doit ni inventer une valeur manquante, ni déclencher deux fois la même action.
 
 ## Tableau de contrôle réutilisable
 
@@ -257,60 +138,6 @@ Non. Il peut appliquer des contrôles ; l’organisation reste responsable du ca
 ### Quand demander un cadrage humain ?
 
 Dès qu’une décision engage le client, l’entreprise, un droit d’accès, une promesse de disponibilité ou une donnée incertaine.
-
-## Annexe opérationnelle — de la propriété du numéro au plan de retour
-
-[object Object]
-
-## Table de bascule d’un numéro vers un BSP
-
-### Observation 1
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Décision 2
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Preuve 3
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Exception 4
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Reprise 5
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Revue 6
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Transmission 7
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Contradiction 8
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Traçabilité 9
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Responsabilité 10
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Limite 11
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
-
-### Clôture 12
-
-Dans ce scénario, prenez un inventaire de numéro, un basculement de webhook ou une anomalie de réception et traitez-le comme étape de migration. Avant toute automatisation, vérifiez l’état avant bascule, le contact propriétaire et le point de retour. Le résultat attendu n’est pas un écran rassurant : il doit permettre à le pilote de migration de relire le choix sans interpréter les intentions de quelqu’un d’autre. Testez aussi un cas où la donnée arrive en retard ou se contredit. Le risque concret à éviter est une conversation sans routage connu au moment de la bascule. Lorsque la preuve ne suffit pas, la conduite prévue est de arrêter la transition et appliquer le scénario de retour. Conservez alors le journal de bascule et le procès-verbal de recette; cette pièce relie le test, le propriétaire et la décision qui a réellement été prise.
 
 ## Pour aller plus loin sur agentic-whatsup.com
 
