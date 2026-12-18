@@ -42,7 +42,7 @@ safe event processing without duplicate tickets, replies or CRM updates is an op
 
 ## Reference
 
-The [official guidance](https://cheatsheetseries.owasp.org/cheatsheets/Webhook_Security_Guidelines.html) provides the policy or technical context. Apply it to the actual customer journey rather than copying it into a workflow.
+The [official guidance](https://cheatsheetseries.owasp.org/cheatsheets/Webhook_Security_Cheat_Sheet.html) provides the policy or technical context. Apply it to the actual customer journey rather than copying it into a workflow.
 
 ## Related guides
 
