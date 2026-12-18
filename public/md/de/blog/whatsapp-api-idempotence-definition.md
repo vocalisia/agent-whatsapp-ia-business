@@ -42,7 +42,7 @@ sichere Event-Verarbeitung ohne doppelte Tickets, Antworten oder CRM-Updates ist
 
 ## Referenz
 
-Die [offizielle Anleitung](https://cheatsheetseries.owasp.org/cheatsheets/Webhook_Security_Guidelines.html) liefert den fachlichen oder technischen Rahmen. Uebertragen Sie ihn auf den realen Kundenprozess, statt ihn unbesehen in einen Workflow zu kopieren.
+Die [offizielle Anleitung](https://cheatsheetseries.owasp.org/cheatsheets/Webhook_Security_Cheat_Sheet.html) liefert den fachlichen oder technischen Rahmen. Uebertragen Sie ihn auf den realen Kundenprozess, statt ihn unbesehen in einen Workflow zu kopieren.
 
 ## Weiterfuehrende Leitfaeden
 
