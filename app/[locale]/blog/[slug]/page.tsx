@@ -81,7 +81,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       ? coverImage
       : `https://agentic-whatsup.com${coverImage.startsWith("/") ? coverImage : `/${coverImage}`}`;
     return {
-      title: meta.title,
+      title: meta.seoTitle ? { absolute: meta.seoTitle } : meta.title,
       description: meta.description,
       ...(isNoindexBlogPost(slug, locale) ? { robots: { index: false, follow: true } } : {}),
       alternates: {

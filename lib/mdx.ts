@@ -25,6 +25,8 @@ export interface PostMeta {
   readTime?: string;
   author?: string;
   coverImage?: string;
+  /** Search-result title; the visible H1 keeps `title`. */
+  seoTitle?: string;
   coverImageAlt?: string;
   howToSteps?: HowToStep[];
 }
