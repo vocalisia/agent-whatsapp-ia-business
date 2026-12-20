@@ -1,127 +1,129 @@
-# WhatsApp AI Marketing: Campaigns That Convert 2026 | AgenticWhatsup
+# WhatsApp AI Marketing: 5 Campaigns With Message Examples
 
-> WhatsApp AI marketing 2026: automated campaigns, templates, segmentation, metrics. Strategies that convert leads. Free 30-min audit.
+> Five WhatsApp AI marketing campaigns with message examples to copy, the segments to use, the rules to follow and the results worth measuring.
 
 Source: https://agentic-whatsup.com/en/blog/whatsapp-marketing-ia-campagnes-automatisees
 
 ---
 
-# WhatsApp AI Marketing: Campaigns That Convert 2026
+> **In short:** this page gives you five WhatsApp campaigns with messages to adapt. Each one needs the customer's consent, a clear trigger and someone, or an AI agent, ready to answer. Keep every claim in the message true, including stock and deadlines.
 
-> **In short:** WhatsApp AI marketing 2026: automated campaigns, templates, segmentation, metrics. Strategies that convert leads. Free 30-min audit.
+## Before you copy a message
 
-## WhatsApp AI Marketing: The Channel That's Rewriting the Rules
+Every example below follows the same four rules:
 
-Email marketing is saturated. Social media reach is collapsing. SMS is expensive. And while marketers struggle to reach 15% open rates on email, WhatsApp delivers **98% open rates** on average, with 90% of messages read within 3 minutes.
+- **Say why you are writing.** Link the message to something the customer did.
+- **Ask for one thing.** One question or one action, not three.
+- **Make it easy to stop.** A short line such as "Reply STOP" is enough.
+- **Only state what is true.** Never invent a low stock, a countdown or a number of buyers. False urgency can mislead customers and break consumer law.
 
-But WhatsApp marketing in 2026 is no longer about bulk messaging. It's about **AI-powered, personalised, contextual conversations** that convert because they feel like genuine one-to-one exchanges.
+For the setup itself, see our [WhatsApp marketing automation guide](https://agentic-whatsup.com/en/blog/whatsapp-marketing-ai-automated-campaigns). This page focuses on the messages.
 
-## Why AI Transforms WhatsApp Marketing
+## Five campaigns and their messages
 
-Traditional WhatsApp marketing (sending the same message to a segmented list) works — but it hits a ceiling. Response rate, conversion, retention: everything reaches a plateau.
+### 1. Abandoned cart
 
-AI fundamentally changes the equation:
+**Send it when:** the customer left the cart and agreed to receive reminders.
 
-**Hyper-personalisation at scale**: Instead of "Hi {first_name}, here's our promo", the AI analyses the customer's purchase history, browsing behaviour, and interaction stage to generate a unique, contextualised message for each person.
+> Hi [Name], you left [product] in your cart. Is there anything you would like to check before ordering, such as size, delivery or returns?
 
-**Conversational bidirectionality**: When a customer responds to your campaign, the AI continues the conversation naturally — answering questions, handling objections, guiding to conversion — without human intervention.
+A question works better here than an immediate discount, because it tells you what stopped the sale. If the customer asks about delivery, the AI agent answers from your real delivery terms.
 
-**Real-time optimisation**: AI analyses response rates, conversion metrics and engagement patterns in real-time to adjust send times, content and target segments automatically.
+### 2. Inactive customers
 
-## The 5 WhatsApp AI Campaign Types That Perform Best
+**Send it when:** a customer has not ordered for longer than your usual buying cycle.
 
-### 1. Abandoned Cart Recovery
-**Open rate:** 89% | **Recovery rate:** 26%
+> Hi [Name], you ordered [product] in [month]. We now have [related new product]. Would you like the details? Reply STOP if you prefer not to hear from us.
 
-The abandoned cart WhatsApp campaign outperforms email by 6x. The AI sends a personalised message 1 hour after abandonment, then 24 hours later with a contextualised offer if there's no response.
+Send it once. If there is no reply, leave the person alone.
 
-**Template example:**
-> "Hi [Name], I noticed you left [Product] in your cart. Need more information before deciding? I'm here to help 😊"
+### 3. After the purchase
 
-### 2. Re-engagement of Dormant Customers
-**Reactivation rate:** 31% (vs 4% by email)
+**Send it when:** the delivery is confirmed.
 
-Segment customers inactive for 60, 90, 180 days. The AI generates personalised reactivation messages based on their last purchase, browsing history and customer profile.
+> Hi [Name], your [product] has been delivered. Is everything as expected? If you need help getting started, just reply here.
 
-### 3. Post-Purchase Sequence
-**CSAT:** +28 points | **Upsell:** +19%
+Solve problems first. Suggest an accessory only once the customer is satisfied, and only if it fits the purchase.
 
-D+3: usage tips. D+7: satisfaction check. D+14: complementary product recommendation. D+30: loyalty programme invitation. Each step personalised by AI based on the customer's responses.
+### 4. Product launch or event
 
-### 4. Event Launch Campaign
-**Conversion rate:** 18% average
+**Send it when:** you have a real date and a group that showed interest in the subject.
 
-For product launches, promotions, or events. The AI segments your base and personalises each message based on interest in similar previous products. Countdown, exclusive access, limited offer.
+> Hi [Name], you asked about [topic]. Our [product or event] opens on [date]. Shall I send you the programme?
 
-### 5. Referral Programme
-**CAC reduction:** -43%
+Segment by interest, not by the size of your list. A small group that asked about the subject is worth more than a send to everyone.
 
-Identify your most satisfied customers (CSAT 5/5, repeat purchases) and invite them to refer friends. The AI manages the entire referral flow: explanation, personalised link, reward tracking.
+### 5. Referral
 
-## Message Structuring: The AICA Framework
+**Send it when:** a customer told you they were happy.
 
-High-converting WhatsApp messages follow a specific structure:
+> Hi [Name], glad to hear it went well. If someone you know has the same need, you can share this link: [link]. You will both receive [real benefit].
 
-- **A**ttention: First sentence that creates immediate relevance (personalisation, context)
-- **I**nterest: The specific value for this customer
-- **C**all to Action: One clear action, not several
-- **A**ssurance: Social proof or guarantee that reduces friction
+Let the customer share the link. Do not ask for a friend's phone number: that person has not agreed to hear from you.
 
-**Example (abandoned cart):**
-> "Hi Marie 👋 Your [Running Shoes size 38] are almost sold out — only 3 pairs left. 214 customers bought them this week with an average rating of 4.8/5. Ready to secure yours? → [Link]"
+## Which customers should receive which campaign?
 
-## Technical Setup for WhatsApp AI Campaigns
+| Group | How to recognise it | Campaign |
+|---|---|---|
+| Recent visitors | Cart created, no order | Abandoned cart |
+| New customers | First order just delivered | After the purchase |
+| Regular customers | Several orders | Launch or early information |
+| Satisfied customers | Positive reply or review | Referral |
+| Inactive customers | No order for longer than usual | Inactive customers |
 
-### Required Prerequisites
-1. **Verified WhatsApp Business API** account
-2. **Approved message templates** (for proactive outreach)
-3. **Opt-in database** with proper consent documentation
-4. **AI platform** connected to your CRM and e-commerce
+Exclude anyone with an open complaint, a recent return or an opt-out. This one rule prevents most embarrassing messages.
 
-### Segmentation Strategy
-The more precise your segmentation, the higher your conversion rate:
+## What the AI agent does when people reply
 
-| Segment | Criteria | Recommended Campaign |
-|---------|----------|---------------------|
-| Hot prospects | Last visit < 7 days, cart | Abandoned cart |
-| VIP customers | High lifetime value, repeat purchases | Early access, exclusive |
-| Dormant customers | No activity 90+ days | Reactivation + offer |
-| New customers | First purchase < 30 days | Onboarding + tips |
-| Promoters | CSAT 5/5 | Referral programme |
+1. It finds the customer record and the campaign that started the conversation.
+2. It answers common questions from approved information.
+3. It asks for missing details, such as a size or a preferred date.
+4. It passes complaints, special requests and unclear cases to a person, with a short summary.
+5. It records the outcome, so the customer does not receive the next message by mistake.
 
-## Compliance and Best Practices
+To connect these steps to your customer data, read our guide to [WhatsApp CRM integration](https://agentic-whatsup.com/en/blog/whatsapp-crm-integration).
 
-**Mandatory opt-in:** Every WhatsApp marketing campaign requires explicit prior consent. Opt-in rate and consent date must be logged.
+## The rules to respect
 
-**Frequency:** Maximum 2-3 marketing messages per week per customer. AI can automatically regulate frequency based on individual engagement.
+- **Consent:** [Meta requires an opt-in](https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in) that names your business. Keep the date, the wording and the source.
+- **Templates:** the first message outside an open conversation must use a template approved by Meta.
+- **Limits:** WhatsApp may [limit marketing messages per person](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits), so some will not arrive.
+- **Frequency:** there is no official ideal number. Start low and watch the opt-outs.
 
-**Personalised opt-out:** Every message must include a simple unsubscribe option ("Reply STOP to unsubscribe"). AI manages unsubscribes in real-time.
+## How to measure a campaign
 
-**Approved templates:** Proactive messages (outbound) must use pre-approved templates by Meta. Inbound responses can be free-format.
+Open rates published for WhatsApp vary widely and often come from tool sellers. These five figures tell you more:
 
-## KPIs to Track for WhatsApp AI Campaigns
+| Figure | What it shows |
+|---|---|
+| Delivered out of sent | Quality of your numbers and effect of Meta's limits |
+| Replies out of delivered | Interest in the message |
+| Opt-outs and blocks | Too many messages, or the wrong group |
+| Conversations passed to a person | What the AI cannot handle yet |
+| Extra sales against a group without a message | The real effect of the campaign |
 
-| Metric | Industry Average | Top Performers |
-|--------|-----------------|----------------|
-| Open rate | 85-98% | 98%+ |
-| Response rate | 25-40% | 45%+ |
-| Conversion rate | 8-15% | 20%+ |
-| Unsubscribe rate | 1-3% | < 1% |
+Change one thing at a time, such as the first sentence or the group. Otherwise you will not know what made the difference.
 
-## Concrete Case Study: a 30-Day WhatsApp Campaign
+## Frequently asked questions
 
-An outdoor e-commerce brand implemented a WhatsApp AI marketing strategy with AgenticWhatsup:
+### Is WhatsApp AI marketing the same as a chatbot?
 
-- **Week 1:** Abandoned cart campaign on 8,400 contacts → 2,180 responses, 847 conversions
-- **Week 2:** Dormant customer reactivation (6 months+) on 12,000 contacts → 31% reactivation
-- **Week 3-4:** VIP early access launch + referral programme
+No. A basic chatbot follows a fixed menu. An AI agent understands questions written freely and can act in your tools, but it needs approved information and human supervision.
 
-## Conclusion: WhatsApp AI Marketing, the New Imperative
+### Can AI write WhatsApp campaign messages?
 
-In 2026, WhatsApp AI marketing is no longer a niche strategy for digital pioneers. It's becoming standard for any company that wants to convert and retain its customers efficiently.
+Yes, it can suggest several versions for each group. A person should still check the offer, the dates, the stock and the tone before the template goes to Meta.
 
-The good news: setup is now accessible to any structure — from a startup of 2 to a group of 500 employees — without requiring a development team.
+### Can I offer a discount in the first message?
 
-**Next step:** [Discover AgenticWhatsup](https://agentic-whatsup.com) and launch your first AI campaign in 48 hours.
+Yes, if it is real and allowed by your template. Try a question first: you may learn that the problem was delivery or sizing, not price.
+
+### How many campaigns should I start with?
+
+One. Choose the one with the clearest trigger, read every reply for the first weeks, then add another.
+
+## Start with one message
+
+Pick one campaign, adapt its message and send it to a small group. If you would like an agent that can handle the replies, [tell us about your project](https://agentic-whatsup.com/en/contact).
 
 <!-- geo-md-snapshot -->
