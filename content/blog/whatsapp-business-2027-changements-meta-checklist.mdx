@@ -1,0 +1,217 @@
+---
+title: "WhatsApp Business en 2027 : checklist des changements Meta"
+date: "2026-12-20"
+dateModified: "2026-12-20"
+description: "WhatsApp Business en 2027 : facturation au message, règles sur les IA généralistes, noms d'utilisateur et BSUID. Dates vérifiées chez Meta et checklist."
+readTime: "22 min"
+author: "Laurent Duplat"
+coverImage: "/images/blog/whatsapp-business-ai-agent-meta-2026.jpg"
+coverImageAlt: "Responsable de PME qui prépare sa liste de contrôle avant les changements WhatsApp Business de 2027"
+---
+
+Trois sujets changent la façon d'exploiter WhatsApp Business d'ici 2027 : la facturation au message, avec des messages de service redevenus payants au-delà d'un quota depuis le 1er octobre 2026, les règles sur les IA généralistes, appliquées depuis le 15 janvier 2026, et les noms d'utilisateur, qui remplacent le numéro par un identifiant (BSUID) dans les webhooks. Voici les dates et une checklist.
+
+## Pourquoi faire le point maintenant ?
+
+La plupart des équipes qui exploitent WhatsApp Business savent que « quelque chose change ». Peu ont une vue consolidée, parce que l'information est répartie entre la documentation de tarification, la documentation des identifiants, les conditions d'utilisation et les annonces des partenaires. Résultat : on découvre un changement le jour où une automatisation cesse de fonctionner ou quand une facture ne ressemble plus à celle du mois précédent.
+
+Cet article rassemble les changements de Meta qui comptent pour une entreprise en 2027, avec la date de chacun, la source et ce qu'il faut faire. Toutes les dates viennent de la documentation officielle de Meta pour développeurs, lue le 16 décembre 2026. Quand un point n'est confirmé que par un partenaire ou par la presse, nous le signalons. Nous ne donnons aucun montant de tarif : Meta publie ses grilles par pays et par catégorie, elles changent chaque trimestre, et vous devez les lire à la source à la date de votre décision.
+
+Cet article ne reprend pas ce que d'autres pages de ce blog expliquent déjà, notamment [le choix entre Cloud API et prestataire](/fr/blog/whatsapp-business-api-cloud-vs-bsp), [la lecture d'une facture sans surprise avec Twilio](/fr/blog/twilio-whatsapp-facturation-sans-surprise) ou [les règles d'opt-in B2B](/fr/blog/modele-opt-in-whatsapp-b2b). Il se concentre sur le calendrier des changements récents et à venir, et sur la préparation concrète.
+
+## Quels sont les changements à retenir, en un tableau ?
+
+| Date | Changement | Source Meta | Concerne |
+|---|---|---|---|
+| 1er juillet 2025 | Facturation au message livré, par catégorie et par pays du destinataire, à la place des conversations | Documentation de tarification | Tout le monde |
+| 15 janvier 2026 | Conditions « fournisseurs d'IA » appliquées à tous les utilisateurs existants | Conditions WhatsApp Business et pages de tarification | Éditeurs d'assistants IA généralistes |
+| Avril 2026 | Les BSUID commencent à apparaître dans les webhooks | Documentation des identifiants BSUID | Intégrations, CRM |
+| 29 juin 2026 | Réservation des noms d'utilisateur d'entreprise | Documentation BSUID | Marques |
+| 1er juillet 2026 | Nouvelle catégorie « Meta Business Agent », facturée au jeton | Documentation de tarification | Utilisateurs de l'agent IA de Meta |
+| Juillet 2026 | L'envoi vers un BSUID est pris en charge | Documentation BSUID | Intégrations |
+| 1er octobre 2026 | Messages de service payants au-delà de 1 000 par mois et par numéro ; messages utilitaires dans la fenêtre de service à nouveau facturés | Documentation de tarification | Tout le monde |
+| 15 décembre 2026 | Les fournisseurs d'IA sont autorisés au Royaume-Uni, facturés dès le 17 décembre 2026 | Page « AI providers » | Marché britannique |
+| 1er janvier 2027 | Mise à jour des grilles tarifaires de Meta | Documentation de tarification | Tout le monde |
+| 31 décembre 2027 | Fin de la politique de gratuité des messages de service pour les organisations publiques et à but non lucratif éligibles | Documentation de tarification | Organisations éligibles |
+
+Les trois sections suivantes détaillent les trois blocs : facturation, IA et identifiants.
+
+## Que change la facturation au message pour 2027 ?
+
+Depuis le 1er juillet 2025, Meta facture chaque message livré de l'entreprise vers l'utilisateur, selon sa catégorie et le pays du destinataire, et non plus des conversations de 24 heures. Les messages de l'utilisateur vers l'entreprise ne sont pas facturés. Chaque message appartient à une seule catégorie et ne génère donc qu'un seul débit ([documentation de tarification de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), consulté le 16/12/2026).
+
+**Les catégories.** Les messages modèles (templates), qui peuvent être envoyés à tout moment, se rangent en marketing, utilitaire et authentification. Les messages hors modèle, qui ne peuvent être envoyés que pendant une fenêtre de service ouverte, sont des messages de service, qu'ils viennent d'un humain ou d'une IA tierce, ou des messages de Meta Business Agent, des réponses d'IA produites par la plateforme de Meta.
+
+**La fenêtre de service.** Elle dure 24 heures et s'ouvre quand l'utilisateur écrit ou appelle, puis se prolonge à chaque nouveau message de sa part. Hors de cette fenêtre, il faut un modèle approuvé.
+
+**La fenêtre de point d'entrée gratuit.** Quand un utilisateur démarre la conversation depuis une publicité « Click to WhatsApp », une réponse qualifiante ouvre une fenêtre pouvant aller jusqu'à 7 jours pendant laquelle les messages marketing, utilitaires, d'authentification et de service sont gratuits. Les messages de Meta Business Agent restent facturés pendant cette fenêtre.
+
+**Le changement du 1er octobre 2026.** C'est le plus important pour l'exploitation courante. D'après le calendrier de Meta, les messages de service redeviennent facturables, avec 1 000 messages de service gratuits par mois et par numéro de téléphone professionnel, sans report des messages non utilisés. Les messages utilitaires envoyés pendant une fenêtre de service sont à nouveau facturés, et leurs webhooks de statut passent de « gratuit » à « normal ». Les organisations publiques et à but non lucratif éligibles conservent des messages de service gratuits au-delà du quota jusqu'au 31 décembre 2027 ([calendrier des mises à jour de tarification](https://developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing), consulté le 16/12/2026).
+
+**La mécanique des changements de grille.** Meta ne peut modifier ses tarifs que le premier jour d'un trimestre, soit les 1er janvier, 1er avril, 1er juillet et 1er octobre, avec un préavis d'un à six mois selon le type de changement. Une mise à jour des grilles est annoncée pour le 1er janvier 2027. Des paliers de volume existent pour les seuls messages utilitaires et d'authentification : ils sont définis par marché et par catégorie, agrégés au niveau du portefeuille d'entreprise et remis à zéro chaque mois.
+
+### Comment estimer l'effet sur votre usage, sans connaître la grille ?
+
+Voici une méthode de calcul qui ne dépend d'aucun tarif. Elle compte des messages, pas des euros : vous appliquerez ensuite la grille Meta de votre marché.
+
+Pour chaque numéro professionnel, relevez sur un mois représentatif :
+
+- **S** : le nombre de messages de service envoyés (réponses libres dans la fenêtre de 24 heures).
+- **U_f** : le nombre de messages utilitaires envoyés dans une fenêtre de service ouverte, qui étaient gratuits avant le 1er octobre 2026.
+- **U_h** : le nombre de messages utilitaires envoyés hors fenêtre.
+- **M** et **A** : les messages marketing et d'authentification.
+
+Après le 1er octobre 2026, les messages de service facturables par numéro valent max(0, S − 1 000). Les messages utilitaires facturables valent U_f + U_h au lieu de U_h seul. Les catégories marketing et authentification ne changent pas de logique.
+
+Un exemple avec des chiffres fictifs, à remplacer par les vôtres. Une entreprise envoie sur un numéro 2 400 messages de service, 900 messages utilitaires dans la fenêtre et 600 hors fenêtre par mois. Avant le changement, ses messages facturables étaient 600 utilitaires. Après, ils sont 1 400 de service (2 400 moins 1 000) et 1 500 utilitaires, soit 2 900 messages facturables au lieu de 600. Le facteur n'est pas un coût : c'est un volume à multiplier par les grilles de chaque catégorie et de chaque pays. Mais il montre que l'effet porte surtout sur les conversations très actives et sur les notifications de suivi envoyées en réponse.
+
+Deux leviers en découlent. Le premier est de réduire les messages inutiles dans la fenêtre : un agent qui répond en six messages courts dépense plus qu'un agent qui regroupe l'information en un ou deux messages clairs, sans dégrader l'expérience. Le second est de répartir la charge : le quota de 1 000 messages s'applique par numéro professionnel, ce qui est une information, pas une recommandation de multiplier les numéros ; l'organisation de vos numéros dépend aussi de vos besoins de marque et de support, et nous ne conseillons pas de la décider pour le quota seul.
+
+### Que dit la facturation de Meta Business Agent ?
+
+Depuis le 1er juillet 2026, Meta propose une catégorie dédiée aux messages de Meta Business Agent, facturée aux jetons (entrée et sortie, hors cache), qui couvre à la fois le traitement par l'IA et la livraison. Le coût varie donc avec la complexité de la conversation ([documentation de tarification](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing)). Si vous utilisez un agent IA tiers, vos messages sont des messages de service ; si vous utilisez l'agent de Meta, c'est cette catégorie. La différence de modèle de facturation, au message pour l'un et au jeton pour l'autre, est une des raisons de comparer les deux options sur un cas d'usage réel avant de basculer.
+
+## Quelles règles s'appliquent aux IA sur WhatsApp ?
+
+La règle qui a fait le plus de bruit concerne les assistants généralistes. Meta a ajouté une section « fournisseurs d'IA » à ses conditions d'utilisation de l'API WhatsApp Business, applicable aux nouveaux utilisateurs dès le 15 octobre 2025 et à tous les utilisateurs existants le 15 janvier 2026. Elle interdit aux fournisseurs d'IA, c'est-à-dire aux développeurs de technologies d'intelligence artificielle ou d'apprentissage automatique comme les grands modèles de langage, de proposer sur la plateforme un assistant d'IA généraliste lorsque cette technologie est la fonction principale offerte. Meta applique cette règle sauf dans les pays où elle est légalement tenue d'accepter ces usages ([page de tarification pour les fournisseurs d'IA](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers), consulté le 16/12/2026).
+
+**Ce qui est visé et ce qui ne l'est pas.** La règle cible le fournisseur dont le produit est l'assistant lui-même, par exemple un assistant généraliste que l'on interroge sur n'importe quel sujet. Elle ne vise pas l'entreprise qui utilise l'IA pour servir ses propres clients. Meta l'a précisé à la presse : la politique n'affecte pas les entreprises qui utilisent l'IA pour servir leurs clients, comme le robot d'assistance d'une agence de voyages ([TechCrunch, 18 octobre 2025, mis à jour](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/), consulté le 16/12/2026). C'est une déclaration publique rapportée par la presse, pas une clause des conditions ; gardez-la comme indication et appuyez-vous sur le texte pour toute décision.
+
+**Les exceptions par pays.** La page de Meta sur les fournisseurs d'IA liste les marchés où ces fournisseurs sont admis parce que Meta y est légalement tenue de les accepter :
+
+| Marché | Fournisseurs d'IA autorisés à partir du | Facturation indiquée par Meta |
+|---|---|---|
+| Italie (+39) | 16 février 2026 | Facturé du 16 février au 12 mai 2026, gratuit à partir du 13 mai 2026 |
+| 29 marchés européens, d'Autriche à Suède | 11 mars 2026 | Facturé du 11 mars au 12 mai 2026, gratuit à partir du 13 mai 2026 |
+| Brésil (+55) | 11 mars 2026 | Facturé |
+| Turquie (+90) | 15 octobre 2026 | Gratuit |
+| Royaume-Uni (+44) | 15 décembre 2026 | Facturé à partir du 17 décembre 2026 |
+
+Ces tarifs particuliers ne s'appliquent pas aux autres entreprises qui utilisent la plateforme, d'après la même page. Ils concernent les messages de service des fournisseurs d'IA uniquement. La presse a aussi rapporté que les autorités de la concurrence de l'Union européenne, d'Italie et du Brésil avaient ouvert des enquêtes sur ces règles (TechCrunch, mise à jour). Un sujet à suivre en 2027, sans qu'aucune décision ne soit publiée à notre connaissance au 16 décembre 2026.
+
+**Ce que cela implique pour un agent IA d'entreprise.** Trois points pratiques. D'abord, votre agent doit rester centré sur votre activité : prise de rendez-vous, suivi de commande, qualification, support. Un agent « ouvert » qui répond à n'importe quelle question de culture générale s'écarte de l'esprit de la règle, même si vous ne vendez pas d'IA. Ensuite, si votre prestataire est lui-même un éditeur d'IA, demandez-lui par écrit comment il se positionne par rapport aux conditions de Meta. Enfin, documentez la finalité de votre agent : ce document vous servira en cas de question de votre partenaire de messagerie. Pour le choix d'un partenaire, notre article sur les [critères pour choisir un fournisseur de solution WhatsApp Business](/fr/blog/whatsapp-business-solution-provider-choisir) donne la grille de questions.
+
+La question de la transparence vis-à-vis de vos clients est séparée de la règle de Meta : en Europe, l'article 50 de l'AI Act impose depuis le 2 août 2026 d'informer une personne qu'elle interagit avec une IA, sauf si c'est évident ([texte de l'article 50](https://artificialintelligenceact.eu/article/50/), consulté le 16/12/2026). Un agent WhatsApp doit donc se présenter comme tel dès son premier message. Notre guide [RGPD et agent IA WhatsApp](/fr/blog/rgpd-whatsapp-ia-guide) détaille la partie données personnelles.
+
+## Que sont les noms d'utilisateur et les BSUID ?
+
+Ce changement est le plus technique et celui qui casse le plus facilement une intégration mal préparée. WhatsApp permet désormais à un utilisateur de se choisir un nom d'utilisateur et de masquer son numéro. Pour continuer à identifier la personne, Meta fournit à l'entreprise un identifiant propre à chaque couple utilisateur et portefeuille d'entreprise : le BSUID, pour « business-scoped user ID ».
+
+**Ce que dit la documentation de Meta** (lue le 16/12/2026, [page sur les identifiants BSUID](https://developers.facebook.com/documentation/business-messaging/whatsapp/business-scoped-user-ids)) :
+
+- Le BSUID a le format d'un code pays à deux lettres, d'un point, puis de 128 caractères alphanumériques au plus, par exemple `US.13491208655302741918`. Il faut utiliser la valeur entière dans les requêtes.
+- Il est unique pour un couple portefeuille d'entreprise et utilisateur : tous les numéros du même portefeuille peuvent s'en servir, ceux d'un autre portefeuille non.
+- Il est régénéré quand l'utilisateur change de numéro de téléphone.
+- Les webhooks de messages entrants contiennent le champ `user_id` (`from_user_id` sur les messages) que l'utilisateur ait ou non un nom d'utilisateur. Les webhooks de statut contiennent le BSUID dans `contacts` et `statuses` (`recipient_user_id`).
+- Si un utilisateur adopte un nom d'utilisateur, son numéro n'est plus transmis dans les webhooks, sauf si vous avez échangé avec ce numéro (message ou appel, dans un sens ou dans l'autre) dans les 30 derniers jours, évalué par numéro professionnel, ou si la personne figure dans votre carnet de contacts.
+- Un BSUID parent (format incluant `ENT`, par exemple `US.ENT.11815799212886844830`) est renvoyé dans `parent_user_id` pour les entreprises gérées éligibles qui inscrivent leurs portefeuilles.
+- Le carnet de contacts est une fonction hébergée par Meta qui stocke les numéros et les BSUID issus des interactions après son lancement, à l'échelle du portefeuille, sans rétroactivité. Vous pouvez supprimer des entrées ou désactiver la fonction.
+- Les changements d'identifiant arrivent sous forme de messages système dans le champ `messages` : `user_changed_number` quand le numéro est partagé, `user_changed_user_id` quand seul le changement de BSUID peut être indiqué. Le champ `previous_user_id` permet de relier l'ancien identifiant au nouveau.
+- Depuis juillet 2026, les API acceptent un BSUID comme destinataire. Vous pouvez envoyer avec un numéro, un BSUID ou les deux ; si les deux sont fournis, le numéro prévaut. Les BSUID ne peuvent pas être utilisés avec les modèles d'authentification à un toucher, zéro toucher ou copie de code, et l'erreur 131062 indique qu'un destinataire BSUID n'est pas pris en charge pour un message donné.
+- Un bouton `REQUEST_CONTACT_INFO` permet de demander à l'utilisateur de partager son numéro.
+
+**Le calendrier.** D'après la même documentation : les BSUID apparaissent dans les webhooks début avril 2026, la réservation des noms d'utilisateur d'entreprise ouvre le 29 juin 2026, l'envoi vers un BSUID est pris en charge en juillet 2026, le bouton de demande de coordonnées est disponible début juillet 2026, et à partir du 23 octobre 2026 une entreprise peut changer son nom d'utilisateur au plus deux fois sur toute période glissante de 14 jours. La page ne précise pas la date à laquelle tous les utilisateurs pourront adopter un nom d'utilisateur. Un partenaire de messagerie, Klaviyo, indique dans son aide que Meta prévoyait cette ouverture à tous les utilisateurs pour le 17 août 2026 ; traitez cette date comme indicative.
+
+**Pourquoi c'est risqué.** Meta recommande de prendre en charge les BSUID dès que possible, et la page précise que c'est exigé pour les partenaires, les entreprises à intégration directe et les annonceurs « Click to WhatsApp », sous peine de perdre la capacité de traiter des messages. La page signale aussi que les numéros et données associées sont conservés au plus 30 jours pour permettre la redistribution des messages, et qu'un retard dans la prise en charge des BSUID peut faire apparaître les messages d'utilisateurs existants comme de nouveaux fils de conversation. Autrement dit : le risque n'est pas un plantage visible, c'est un CRM qui crée des doublons et perd l'historique, sans message d'erreur.
+
+## Quelle checklist de préparation suivre pour 2027 ?
+
+Voici la liste en quatre blocs, dans l'ordre de dépendance. Elle n'est pas officielle : c'est notre synthèse des documentations lues pour cet article.
+
+**Bloc A : inventaire**
+1. Listez vos numéros professionnels, leurs portefeuilles d'entreprise et le prestataire ou l'API qui les gère.
+2. Listez chaque système qui lit les webhooks WhatsApp : CRM, outil de support, outil d'automatisation, entrepôt de données, mesure publicitaire.
+3. Listez chaque automatisation qui utilise le numéro de téléphone comme clé : recherche de client, déduplication, envoi de modèles, relances.
+4. Notez qui, chez vous et chez vos prestataires, répond de chaque point.
+
+**Bloc B : identifiants (BSUID)**
+5. Vérifiez que votre CRM a un champ dédié au BSUID, au format texte, de longueur suffisante, séparé du numéro de téléphone.
+6. Vérifiez que vos règles de rapprochement de contacts fonctionnent quand le numéro est absent.
+7. Gérez `user_changed_number` et `user_changed_user_id` : à réception, rattachez le nouvel identifiant au contact existant grâce à `previous_user_id`.
+8. Si vous avez besoin du numéro (appels, facturation, envoi de documents), prévoyez le parcours qui le demande avec le bouton de coordonnées et le cas où la personne refuse.
+9. Si vous avez plusieurs portefeuilles, décidez qui détient la vue d'ensemble des identifiants et testez la gestion des BSUID parents.
+10. Rejouez des scénarios dans l'outil de test de webhooks du tableau de bord de l'application Meta. Notre article sur [le test d'un webhook avant mise en production](/fr/blog/tester-webhook-whatsapp-production) décrit une recette complète.
+11. Vérifiez les modèles d'authentification : les BSUID ne fonctionnent pas avec certains formats.
+12. Décidez si vous réservez le nom d'utilisateur de la marque et qui l'administre.
+
+**Bloc C : facturation**
+13. Relevez, par numéro et sur un mois représentatif, S, U_f, U_h, M et A, comme dans la section sur le calcul.
+14. Appliquez la grille de Meta du 1er janvier 2027 pour votre marché et vos catégories, à la date de votre décision. Ne vous fiez pas à une grille recopiée dans un article ou un devis.
+15. Repérez les messages utilitaires envoyés dans la fenêtre de service et décidez s'ils sont nécessaires à l'expérience du client.
+16. Définissez une alerte de volume mensuel sur les messages de service au-delà de 1 000 par numéro.
+17. Si vous utilisez des publicités « Click to WhatsApp », vérifiez que votre outil reconnaît la fenêtre de point d'entrée gratuit de 7 jours et ne lance pas de modèles inutiles pendant cette période.
+
+**Bloc D : agent IA et conformité**
+18. Écrivez la finalité de votre agent en une phrase : quelles demandes il traite et lesquelles il refuse.
+19. Vérifiez que l'agent se présente comme une IA dès le premier message.
+20. Vérifiez le passage à un humain à tout moment, et la sortie « STOP » sur les messages marketing.
+21. Vérifiez que votre prestataire d'IA documente ses sous-traitants et ses lieux de traitement.
+22. Vérifiez la preuve d'opt-in de chaque contact auquel vous envoyez un modèle. Notre article sur le [modèle d'opt-in B2B](/fr/blog/modele-opt-in-whatsapp-b2b) donne un texte type.
+
+## Comment se répartit le travail sur trois mois ?
+
+Un plan réaliste pour une PME, à ajuster selon vos ressources :
+
+| Période | Objectif | Livrable |
+|---|---|---|
+| Semaines 1 et 2 | Inventaire et lecture de la documentation Meta | Tableau des numéros, systèmes, responsables |
+| Semaines 3 à 5 | Identifiants | CRM prêt à stocker le BSUID, tests de webhooks réussis |
+| Semaines 6 et 7 | Facturation | Relevé S, U_f, U_h, M, A, grille appliquée, alertes de volume |
+| Semaines 8 et 9 | Agent et conformité | Finalité écrite, annonce IA, parcours de transfert, preuve d'opt-in |
+| Semaines 10 à 12 | Recette et suivi | Rejeu de bout en bout, revue trimestrielle fixée |
+
+Ce rythme suppose un point mensuel avec la personne qui gère la plateforme chez votre prestataire. Si vous passez par un fournisseur de solution WhatsApp Business, demandez-lui de vous confirmer par écrit, avant la fin du premier mois, l'état de sa prise en charge des BSUID et la façon dont il refacture les messages.
+
+## Quelles erreurs voit-on le plus ?
+
+**Utiliser le numéro de téléphone comme clé unique.** C'était pratique, ce ne l'est plus. La clé doit pouvoir être un BSUID, un numéro, ou les deux, avec une règle de priorité.
+
+**Supposer que le webhook contient toujours le numéro.** La documentation de Meta dit explicitement que `wa_id` et `from` peuvent être absents. Un code qui lit ces champs sans test plante ou, pire, enregistre une valeur vide.
+
+**Découper les réponses en messages courts.** Chaque message de service au-delà du quota peut être facturé. Un message clair vaut mieux que cinq phrases isolées.
+
+**Copier une grille tarifaire.** Les grilles changent chaque trimestre et dépendent du pays du destinataire. Un chiffre recopié devient faux.
+
+**Confondre règle de Meta et règle légale.** Que Meta autorise un agent IA ne vous dispense pas d'informer vos clients qu'ils parlent à une IA, ni de respecter le RGPD.
+
+**Ne pas tester les cas limites.** Un utilisateur qui change de numéro, un utilisateur qui adopte un nom d'utilisateur en cours de conversation, un modèle envoyé à un BSUID non pris en charge : ce sont les cas que la recette doit rejouer.
+
+## Que reste-t-il incertain au 16 décembre 2026 ?
+
+Quatre points ne sont pas tranchés dans les sources lues.
+
+D'abord, la date d'ouverture des noms d'utilisateur à tous les utilisateurs, indiquée par un partenaire mais non confirmée dans la page de Meta que nous avons lue. Ensuite, le contenu précis de la mise à jour des grilles du 1er janvier 2027 pour votre marché : consultez le tableau de Meta à la date de votre calcul. Ensuite, l'évolution des enquêtes de concurrence sur les règles applicables aux fournisseurs d'IA, qui pourrait modifier la liste des marchés d'exception. Enfin, la possibilité que Meta étende, durcisse ou précise la catégorie Meta Business Agent. La documentation de Meta indique elle-même des mises à jour fréquentes : retenez que la date de lecture de cet article est le 16 décembre 2026.
+
+## Comment aborder la décision, concrètement ?
+
+Si vous gérez peu de conversations, une lecture attentive de cette checklist et un test des webhooks suffisent. Si votre agent IA traite des milliers de conversations par mois, intégrez trois réflexes : mesurer chaque mois le volume par catégorie, tester chaque mise à jour de la plateforme en préproduction, et garder une personne responsable du suivi des annonces de Meta. L'arbitrage entre un agent à règles, un agent IA ou un agent autonome est traité dans notre article [chatbot WhatsApp : règles, IA ou agent autonome](/fr/blog/chatbot-whatsapp-ia-vs-regles).
+
+Et si vous voulez un regard extérieur sur votre configuration, vous pouvez [demander un échange avec l'équipe d'Agentic WhatsUp](/fr/contact) : apportez la liste de vos numéros, de vos systèmes connectés et de vos modèles actifs, c'est la matière d'une revue utile.
+
+## Questions fréquentes
+
+### Quels changements WhatsApp Business faut-il anticiper pour 2027 ?
+Trois blocs : la facturation au message, avec des messages de service payants au-delà de 1 000 par mois et par numéro depuis le 1er octobre 2026 et une mise à jour des grilles au 1er janvier 2027 ; les règles sur les IA généralistes, appliquées depuis le 15 janvier 2026 ; les noms d'utilisateur et les identifiants BSUID, qui remplacent le numéro dans certains webhooks.
+
+### Qu'est-ce qu'un BSUID sur WhatsApp ?
+Le BSUID, ou business-scoped user ID, est un identifiant que Meta attribue à chaque utilisateur pour un portefeuille d'entreprise donné. Il prend la forme d'un code pays, d'un point puis de caractères alphanumériques. Il est présent dans les webhooks même quand le numéro est masqué, et il change si l'utilisateur change de numéro.
+
+### Mon chatbot WhatsApp d'entreprise est-il concerné par l'interdiction des IA généralistes ?
+La règle de Meta vise les fournisseurs d'IA dont l'assistant généraliste est la fonction principale offerte. Meta a indiqué à la presse qu'elle n'affecte pas les entreprises qui utilisent l'IA pour servir leurs propres clients, comme un support de voyages. Gardez un agent centré sur votre activité et documentez sa finalité.
+
+### Les messages de service sont-ils encore gratuits sur WhatsApp Business ?
+Pas entièrement depuis le 1er octobre 2026 : chaque numéro professionnel dispose de 1 000 messages de service gratuits par mois, sans report, au-delà desquels ils sont facturés selon la grille de Meta. Les organisations publiques et à but non lucratif éligibles gardent des messages de service gratuits jusqu'au 31 décembre 2027.
+
+### Que faire pour que mon CRM reste fiable avec les noms d'utilisateur ?
+Ajoutez un champ BSUID distinct du numéro, ne supposez plus que le numéro figure dans les webhooks, traitez les messages système de changement de numéro ou d'identifiant, et testez avec l'outil de test de webhooks de Meta. Prévoyez aussi un parcours pour demander le numéro quand il est nécessaire.
+
+### Où trouver les tarifs exacts de WhatsApp Business pour 2027 ?
+Dans la documentation de tarification de Meta, par pays et par catégorie. Meta ne change ses grilles que le premier jour d'un trimestre, avec préavis. Lisez la grille à la date de votre décision et ne vous appuyez pas sur des chiffres recopiés ailleurs, y compris dans cet article, qui n'en donne volontairement aucun.
+
+## Sources
+- [Meta, tarification de la plateforme WhatsApp Business](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing) — structure de facturation au message, catégories, fenêtre de service de 24 heures, fenêtre de point d'entrée gratuit, quota de 1 000 messages de service, catégorie Meta Business Agent, consulté le 16/12/2026
+- [Meta, calendrier des mises à jour de tarification](https://developers.facebook.com/docs/whatsapp/pricing/updates-to-pricing) — passage au message le 1er juillet 2025, changements du 1er octobre 2026, mises à jour du 1er janvier 2027, fin de la politique pour organisations éligibles le 31 décembre 2027, consulté le 16/12/2026
+- [Meta, tarification pour les fournisseurs d'IA](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers) — définition des fournisseurs d'IA, restriction aux assistants généralistes, marchés d'exception et dates, consulté le 16/12/2026
+- [Meta, identifiants BSUID](https://developers.facebook.com/documentation/business-messaging/whatsapp/business-scoped-user-ids) — format, présence dans les webhooks, numéro masqué, carnet de contacts, messages système, envoi vers un BSUID, calendrier 2026, consulté le 16/12/2026
+- [TechCrunch, WhatsApp et les chatbots généralistes](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) — annonce de la règle, effet au 15 janvier 2026, déclaration de Meta sur les entreprises qui utilisent l'IA pour leurs clients, enquêtes de concurrence, consulté le 16/12/2026
+- [Article 50 de l'AI Act](https://artificialintelligenceact.eu/article/50/) — obligation d'informer qu'une personne interagit avec une IA, consulté le 16/12/2026
